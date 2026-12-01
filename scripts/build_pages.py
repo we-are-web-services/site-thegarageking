@@ -305,7 +305,7 @@ SERVICE_AREA = "We serve all Greater Austin, Greater San Antonio and surrounding
 SERVICE_CTA = "Don't see your town? Complete our contact form for a consultation to see if we can provide for your needs and service area."
 
 # ---------- Overhead racks (current page copy) ----------
-body = page_hero("Overhead Storage Solutions", "Overhead storage racks",
+body = page_hero("Fixed Overhead Storage", "Overhead storage racks",
                  "Storage solution systems for large, bulky items, up and out of the way.", UP + "2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-Image.jpg")
 body += grp(
     cols([
@@ -410,9 +410,9 @@ FIN_LINKS = btns(btn("See financing options", "#financing", outline=True), cente
 
 
 def calc_block():
-    rows = [("motorized", "Motorized overhead storage racks", 4600, "each", "number"), ("racks", "Overhead storage racks (fixed)", 1480, "each", "number"),
-            ("slatwall", "Slatwall (case of four 12″ × 96″ panels)", 1480, "per case", "number"), ("floor", "Floor coating", 7, "per square foot (a one car garage is about 250)", "number"),
-            ("vent", "Garage climate control, two car garage", 3380, "each", "number"), ("deluxe", "Deluxe Cabinet Package", 8380, "each", "number"),
+    rows = [("motorized", "Motorized overhead storage", 4600, "each", "number"), ("racks", "Fixed overhead storage", 1480, "each", "number"),
+            ("slatwall", "Slatwall (case of four 12″ × 96″ panels)", 1480, "per case", "number"), ("deluxe", "Deluxe Cabinet Package", 8380, "each", "number"), ("floor", "Garage floors", 7, "per square foot (a one car garage is about 250)", "number"),
+            ("vent", "Garage climate control, two car garage", 3380, "each", "number"),
             ("hooks", "Deluxe hook bundle", 650, "each", "number")]
     out = "".join(f'<div class="gk-calc__row"><label for="gk-c-{k}">{e(n)}<span class="gk-calc__unit">${p:,} {e(u)}</span></label>'
                   f'<input id="gk-c-{k}" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="{p}"></div>' for k, n, p, u, _ in rows)
@@ -427,24 +427,36 @@ def start_card(title, price, text, href):
 
 
 body = page_hero("Garage Storage Pricing", "Pricing and offers", "Clear starting prices, a simple estimate tool, then a free design consultation to plan your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
+def group_head(title):
+    return hd(3, title, color="amber")
+
+
 body += grp(hd(2, "Starting prices", color="white")
             + pa("Regular prices for a conventional garage, professional installation included.", "muted")
-            + card_row([start_card("Motorized overhead storage solutions", "Starting at $4,600", "Press a button and the platform lowers to you.", "/motorized-overhead-racks"),
-                        start_card("Overhead storage racks", "Starting at $1,480", "Nine sizes, for all ceiling heights.", "/overhead-racks"),
-                        start_card("Slatwall", "Starting at $1,480 per case", "Four 12″ × 96″ panels per case.", "/slatwall")])
-            + card_row([start_card("Garage cabinets", "Deluxe package $8,380", "Custom quotes also available.", "/steel-cabinets"),
-                        start_card("Floor coatings", "Starting at $7 per sq ft", "A one car garage is about 250 square feet.", "/garage-floor-coatings"),
-                        start_card("Garage climate control", "Starting at $3,380", "Two car garage, thermostat controlled.", "/garage-exhaust-fans")]),
+            + group_head("Garage Storage")
+            + card_row([start_card("Motorized Overhead Storage", "Starting at $4,600", "Press a button and the platform lowers to you.", "/motorized-overhead-racks"),
+                        start_card("Fixed Overhead Storage", "Starting at $1,480", "Nine sizes, for all ceiling heights.", "/overhead-racks"),
+                        start_card("Slatwall", "Starting at $1,480 per case", "Four 12\u2033 \u00d7 96\u2033 panels per case.", "/slatwall"),
+                        start_card("Steel Cabinets", "Deluxe package $8,380", "Custom quotes also available.", "/steel-cabinets")])
+            + card_row([start_card("Garage Floors", "Starting at $7 per sq ft", "A one car garage is about 250 square feet.", "/garage-floor-coatings"),
+                        start_card("Motorized Attic Lifts", "Custom quote", "Book a consultation for a written price.", "/lifts"),
+                        start_card("Motorized Attic Stairs", "Custom quote", "Book a consultation for a written price.", "/attic-stairs"),
+                        start_card("Garage Climate Control", "Starting at $3,380", "Two car garage, thermostat controlled.", "/garage-exhaust-fans")])
+            + group_head("Garage Doors")
+            + card_row([start_card("Garage Doors", "Custom quote", "Repair, replacement and new installation.", "/garage-door-installation-repairs"),
+                        start_card("Garage Screens", "Custom quote", "Book a consultation for a written price.", "/garage-screens")])
+            + group_head("Also offering")
+            + card_row([start_card("Full Garage Renovation", "Custom quote", "General contractor services for the whole garage.", "/full-garage-renovation")]),
             bg="ink", color="white")
 body += grp(hd(2, "Estimate your project", align="center") + pa("Add the products you are thinking about and see an estimate at regular prices.", align="center")
             + FIN_LINKS + calc_block() + FIN_LINKS
             + btns(btn("Book a Free Design Consultation", "/schedule-quote"), center=True), width="900px", pad="50")
 body += grp(hd(2, "Details") + details_long("What is included with each product", [
-                "Motorized overhead storage racks: a wireless remote with keyed lockout, super duty seat belt webbing with 1,500 lb. break strength per corner, and a four-point outside corner lift system for platform stability.",
-                "Overhead storage racks: nine sizes, mounted across multiple ceiling joists and bolted into your wall framing, or flush to the wall, for all ceiling heights.",
+                "Motorized overhead storage: a wireless remote with keyed lockout, super duty seat belt webbing with 1,500 lb. break strength per corner, and a four-point outside corner lift system for platform stability.",
+                "Fixed overhead storage: nine sizes, mounted across multiple ceiling joists and bolted into your wall framing, or flush to the wall, for all ceiling heights.",
                 "Slatwall: sold by the case of four 12″ × 96″ panels. Hidden fastening system, 300 lbs. per square foot at the surface, and it accepts heavy duty shelves and accessories.",
                 "Steel cabinets: powder coated steel, soft self-closing drawers and doors, 18 and 24 gauge available, 1,000 lb. capacity, 80″ tall lockers, mounted off the floor. The Deluxe Cabinet Package has two tall, two upper and two lower cabinets with a bamboo counter top.",
-                "Floor coatings: priced by the square foot.",
+                "Garage floors: priced by the square foot.",
                 "Garage climate control: cools your garage up to 20 degrees and the attic up to 40 degrees, with a thermostat and two premium aluminum intake vents with insect screens."])
             + details_long("Accessories and add-ons", [f"{a}: {b}" for a, b in EXTRAS])
             + details_long("What counts as a conventional garage", ["A 9′ ceiling height (typically no additional charge for ceilings under 11′)", "A flat ceiling, rather than cathedral, vaulted, gable or sloped", "A garage attached to a home built after 2004",
@@ -573,7 +585,7 @@ body += grp(draft_note("The client confirmed a workmanship guarantee, a product 
 body += pattern("cta-band")
 write("page-how-it-works", "Our process page", body)
 
-FAQ = [("How are you different from other companies that offer the same products?", "We are a specialist, not a franchise. The Garage King is independent and family owned, we focus on professional grade garage storage, and every installation is done by our own crew, who plan the right mix for your garage and stand behind the work."),
+FAQ = [("How are you different from other companies that offer the same products?", "We are independent, not a franchise. The Garage King is family owned and operated, we focus on luxury full garage renovations, and every installation is done by our own crew, who plan the right mix for your garage and stand behind the work."),
        ("Are you a franchise?", "No. The Garage King is an independent, family-owned and operated Central Texas business, and every installation is done by our own crew."),
        ("How long does an installation take?", "Most storage solution installations are completed within one day."),
        ("Do you offer a warranty?", "Yes: a workmanship guarantee and a product warranty. Details to be confirmed with the client."),
@@ -592,8 +604,8 @@ write("page-faq", "FAQ page", body)
 
 body = page_hero("About The Garage King", "Family owned and operated since 2004", "", UP + "2021/04/20101129-IMG_4456-scaled.jpg").replace("min-height:46vh", "min-height:36vh").replace('"minHeight":46', '"minHeight":36')
 body += grp(cols([
-    hd(2, "A specialist, not a franchise") + pa(POSITION)
-    + pa("We specialize in professional grade garage storage, including overhead storage racks and slatwall. We strive to offer the highest quality products and a luxury finish. As a specialist, we are experts at what we do and we will work with you to come up with the best solution for your garage organizational needs.")
+    hd(2, "Independent, not a franchise") + pa(POSITION)
+    + pa("We strive to offer the highest quality products and a luxury finish. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and floors to doors and a full renovation.")
     + badges(),
     im(UP + "2017/07/Garage-Organization-Garage-King-1.png", "The Garage King team under an overhead storage rack"),
 ]), width="1180px")
@@ -641,7 +653,7 @@ def simple_product(slug, title, eyebrow, lead, paras, bullets, img, pics=None, p
     write(slug, title, b)
 
 
-simple_product("page-motorized", "Motorized Overhead Storage Solutions", "Automated overhead storage solution", "Press a button, the platform lowers to you.",
+simple_product("page-motorized", "Motorized Overhead Storage", "Automated overhead storage solution", "Press a button, the platform lowers to you.",
                ["Are you in need of garage storage space but want to avoid having to climb up a ladder? Our automated, remote-controlled storage solution systems allow you to effortlessly lower the platform with the simple press of a button.",
                 "This feature makes it easy for you to load or unload the storage rack and safely return it to the ceiling where it will be out of the way."],
                ["Wireless remote with keyed lockout", "Super duty seat belt webbing with 1,500 lb. break strength per corner", "Four-point outside corner lift system for platform stability", "No ladder, no lifting heavy bins overhead", "A short captioned demo video will go here"],
@@ -711,8 +723,8 @@ body = grp(cols([
     pa("Organize your garage!", cls="gk-eyebrow")
     + hd(2, "Luxury garage renovations, from floors to storage")
     + pa(POSITION)
-    + pa("We specialize in garage overhead storage and slatwall. We offer the highest quality garage storage products, installed by our own crew.")
-    + pa("As a specialist, we are experts at what we do and we will work with you to come up with the best garage organization solution. Let us show you how we put our garage storage solutions to the test.")
+    + pa("We offer the highest quality garage products, installed by our own crew.")
+    + pa("We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage storage solutions to the test.")
     + pa(OFFER, cls="gk-offer") + badges(),
 ]), width="1180px", pad="60")
 write("welcome", "Welcome", body)
@@ -729,21 +741,61 @@ write("reviews-carousel", "Reviews carousel", body)
 
 # ---------- Draft pages: built from what the page needs; real content comes from the client ----------
 # Lifts. The client's notes only say "add Lifts as a product/service". The ads records say attic lifts are sold, so this draft assumes attic lifts.
-body = page_hero("Lifts", "Lifts", "Bring your storage down to you, and put the attic to work.", UP + "2021/04/20190227_103359-scaled.jpg")
+body = page_hero("Motorized Attic Lifts", "Attic lifts", "Bring your storage down to you, and put the attic to work.", UP + "2021/04/20190227_103359-scaled.jpg")
 body += grp(draft_note("This page assumes \"lifts\" means attic lifts, which lower storage from the attic to the garage floor. Justin needs to confirm what the product is and supply the details below.",
                        ["Which lift products The Garage King sells (attic lifts, other lifts)", "Sizes, weight capacity and attic opening requirements",
                         "Brands and warranty", "How long an installation takes and what the crew does", "Photos or a short video of a lift installed and working", "Price, or a custom quote"])
             + cols([pa("A lift raises and lowers stored items between your attic and your garage floor, so you are not carrying heavy bins up a ladder.")
                     + pa("It puts attic space you already have to work, and keeps seasonal and bulky items out of the way until you need them.")
                     + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
-                    ul(["No ladder and no carrying heavy items overhead", "Uses attic space that is hard to reach otherwise", "Pairs with overhead racks, slatwall and cabinets for a complete garage",
+                    ul(["No ladder and no carrying heavy items overhead", "Uses attic space that is hard to reach otherwise", "Pairs with motorized and fixed overhead storage, slatwall and steel cabinets for a complete garage",
                         "Professional installation by our own crew", "Sizes, capacity and requirements: details from the client"], cls="gk-checks")]),
             width="1180px", pad="60")
 body += pattern("cta-band")
-write("page-lifts", "Lifts", body)
+write("page-lifts", "Motorized Attic Lifts", body)
+
+
+# Motorized Attic Stairs, Garage Screens and Full Garage Renovation (Justin's hierarchy, 2026-12-01). Names only so far: no client content yet.
+body = page_hero("Motorized Attic Stairs", "Attic stairs", "Safe, easy access to the attic, at the press of a button.", UP + "2021/04/20190227_103359-scaled.jpg")
+body += grp(draft_note("Justin gave only the name, Motorized Attic Stairs. The text below is general and needs his real details.",
+                       ["What the product is, the brand and how it works", "Sizes, weight capacity and attic opening requirements", "Warranty", "How long an installation takes", "Photos or a short video of the stairs installed and working", "Price, or a custom quote"])
+            + cols([pa("Motorized attic stairs give you safe, easy access to the attic without a ladder or a pull-down stair.")
+                    + pa("They pair with motorized attic lifts and overhead storage for a garage and attic that are fully put to work.")
+                    + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
+                    ul(["Access to the attic without a ladder", "Operated at the press of a button", "Pairs with attic lifts, overhead storage and slatwall", "Professional installation by our own crew",
+                        "Details: from the client"], cls="gk-checks")]),
+            width="1180px", pad="60")
+body += pattern("cta-band")
+write("page-attic-stairs", "Motorized Attic Stairs", body)
+
+body = page_hero("Garage Screens", "Garage doors", "Fresh air and a bug free garage, with the door open.", UP + "2021/04/20190718_125822-scaled.jpg")
+body += grp(draft_note("Justin gave only the name, Garage Screens, under Garage Doors. The text below is general and needs his real details.",
+                       ["What the product is (retractable or fixed screens for the door opening), the brand and how it works", "Sizes and the doors it fits", "Warranty", "How long an installation takes",
+                        "Photos or a short video of a screen installed", "Price, or a custom quote"])
+            + cols([pa("A garage screen lets you open the garage door for air and light and keep insects and debris out.")
+                    + pa("It turns the garage into a space you can actually use, for a workshop, a gym or a hobby, and it pairs with our garage door work.")
+                    + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
+                    ul(["Open the door and keep the bugs out", "Pairs with new garage doors and ventilation", "Professional installation by our own crew",
+                        "Sizes and options: details from the client"], cls="gk-checks")]),
+            width="1180px", pad="60")
+body += pattern("cta-band")
+write("page-garage-screens", "Garage Screens", body)
+
+body = page_hero("Full Garage Renovation", "General contractor services", "One crew, one plan and one written price for the whole garage.", "gk-local:garage-complete-2.jpg")
+body += grp(draft_note("Justin gave only the line: Full Garage Renovation General Contractor Services. The text below is general and needs his real details.",
+                       ["What work The Garage King manages as general contractor (electrical, drywall, painting, concrete, insulation and others)", "Whether the crew does the work or subcontracts it",
+                        "License and insurance details", "Photos of a full renovation, start to finish", "How a project is priced and scheduled"])
+            + cols([pa("A full garage renovation brings the storage, floors, doors and finishes together in one plan, managed by The Garage King as your general contractor.")
+                    + pa("Instead of coordinating several companies, you work with one team that plans the whole garage, schedules the work and stands behind the result.")
+                    + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
+                    ul(["One team and one plan for the whole garage", "Storage, floors, doors and finishes planned together", "General contractor services",
+                        "Scope of work: details from the client"], cls="gk-checks")]),
+            width="1180px", pad="60")
+body += pattern("cta-band")
+write("page-full-renovation", "Full Garage Renovation", body)
 
 # Garage door installation and repairs. The client's notes only say "bookmark a page for Garage Door Installation and Repairs".
-body = page_hero("Garage Door Installation and Repairs", "Garage doors", "Repair, replacement and new installation, from a team that already knows your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
+body = page_hero("Garage Doors", "Garage doors", "Repair, replacement and new installation, from a team that already knows your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
 body += grp(hd(2, "Three ways we can help", color="white")
             + card_row([card("Repair and service", "A door that is noisy, slow, off its track or uneven. We find the cause and fix it, including springs, cables, rollers, openers and weather seals."),
                         card("Replacement", "An older, damaged or worn door replaced with a new one, installed and tested by our crew."),
@@ -760,7 +812,7 @@ body += pattern("cta-band")
 write("page-garage-doors", "Garage doors", body)
 
 # Floor coatings. Price from the client's public Latest Deals document; the steps are the generic ones in the client's Website Content Outline.
-body = page_hero("Garage Floor Coatings", "Floor coatings", "Finish the floor.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
+body = page_hero("Garage Floors", "Garage floors", "Finish the floor.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
 body += grp(draft_note("The steps and comparison below are generic, from the client's Website Content Outline. Justin needs to confirm how The Garage King actually does floors and supply the details below.",
                        ["The coating system used (epoxy, polyaspartic, polyurea, a combination)", "The real installation steps and how long the job takes", "Colour and flake options, with photos of finished floors",
                         "Cure time, durability and warranty", "Why the coating beats a hardware-store kit, in the client's words"])

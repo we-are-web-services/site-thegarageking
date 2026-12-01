@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Lifts
+ * Title: Motorized Attic Lifts
  * Slug: garage-king/page-lifts
  * Categories: garage-king
  * Inserter: no
@@ -8,10 +8,10 @@
 ?>
 <!-- wp:cover {"url":"<?php echo gk_placeholder( '2021/04/20190227_103359-scaled.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2021/04/20190227_103359-scaled.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Lifts</p>
+<p class="gk-eyebrow has-amber-color has-text-color">Attic lifts</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
-<h1 class="wp-block-heading has-white-color has-text-color">Lifts</h1>
+<h1 class="wp-block-heading has-white-color has-text-color">Motorized Attic Lifts</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted", "fontSize": "medium"} -->
 <p class="has-muted-color has-text-color has-medium-font-size">Bring your storage down to you, and put the attic to work.</p>
@@ -74,7 +74,7 @@
 <li>Uses attic space that is hard to reach otherwise</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Pairs with overhead racks, slatwall and cabinets for a complete garage</li>
+<li>Pairs with motorized and fixed overhead storage, slatwall and steel cabinets for a complete garage</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li>Professional installation by our own crew</li>

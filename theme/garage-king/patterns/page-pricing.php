@@ -25,10 +25,13 @@
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Regular prices for a conventional garage, professional installation included.</p>
 <!-- /wp:paragraph -->
+<!-- wp:heading {"level": 3, "textColor": "amber"} -->
+<h3 class="wp-block-heading has-amber-color has-text-color">Garage Storage</h3>
+<!-- /wp:heading -->
 <!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
 <div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color"><a href="/motorized-overhead-racks">Motorized overhead storage solutions</a></h3>
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/motorized-overhead-racks">Motorized Overhead Storage</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Press a button and the platform lowers to you.</p>
@@ -40,7 +43,7 @@
 <!-- /wp:column -->
 <!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color"><a href="/overhead-racks">Overhead storage racks</a></h3>
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/overhead-racks">Fixed Overhead Storage</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Nine sizes, for all ceiling heights.</p>
@@ -62,12 +65,9 @@
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
-</div>
-<!-- /wp:columns -->
-<!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
-<div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
+<!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color"><a href="/steel-cabinets">Garage cabinets</a></h3>
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/steel-cabinets">Steel Cabinets</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Custom quotes also available.</p>
@@ -77,9 +77,12 @@
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
-<!-- wp:column {"className":"gk-card"} -->
+</div>
+<!-- /wp:columns -->
+<!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
+<div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-floor-coatings">Floor coatings</a></h3>
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-floor-coatings">Garage Floors</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">A one car garage is about 250 square feet.</p>
@@ -91,13 +94,85 @@
 <!-- /wp:column -->
 <!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-exhaust-fans">Garage climate control</a></h3>
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/lifts">Motorized Attic Lifts</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"textColor": "muted"} -->
+<p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
+<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column {"className":"gk-card"} -->
+<div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/attic-stairs">Motorized Attic Stairs</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"textColor": "muted"} -->
+<p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
+<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column {"className":"gk-card"} -->
+<div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-exhaust-fans">Garage Climate Control</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Two car garage, thermostat controlled.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Starting at $3,380</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+<!-- wp:heading {"level": 3, "textColor": "amber"} -->
+<h3 class="wp-block-heading has-amber-color has-text-color">Garage Doors</h3>
+<!-- /wp:heading -->
+<!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
+<div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
+<div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-door-installation-repairs">Garage Doors</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"textColor": "muted"} -->
+<p class="has-muted-color has-text-color">Repair, replacement and new installation.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
+<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+<!-- wp:column {"className":"gk-card"} -->
+<div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-screens">Garage Screens</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"textColor": "muted"} -->
+<p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
+<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+<!-- wp:heading {"level": 3, "textColor": "amber"} -->
+<h3 class="wp-block-heading has-amber-color has-text-color">Also offering</h3>
+<!-- /wp:heading -->
+<!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
+<div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
+<div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
+<h3 class="wp-block-heading has-white-color has-text-color"><a href="/full-garage-renovation">Full Garage Renovation</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"textColor": "muted"} -->
+<p class="has-muted-color has-text-color">General contractor services for the whole garage.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
+<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -119,7 +194,7 @@
 </div>
 <!-- /wp:buttons -->
 <!-- wp:html -->
-<div class="gk-calc" data-gk-calc><div class="gk-calc__rows"><div class="gk-calc__row"><label for="gk-c-motorized">Motorized overhead storage racks<span class="gk-calc__unit">$4,600 each</span></label><input id="gk-c-motorized" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="4600"></div><div class="gk-calc__row"><label for="gk-c-racks">Overhead storage racks (fixed)<span class="gk-calc__unit">$1,480 each</span></label><input id="gk-c-racks" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="1480"></div><div class="gk-calc__row"><label for="gk-c-slatwall">Slatwall (case of four 12″ × 96″ panels)<span class="gk-calc__unit">$1,480 per case</span></label><input id="gk-c-slatwall" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="1480"></div><div class="gk-calc__row"><label for="gk-c-floor">Floor coating<span class="gk-calc__unit">$7 per square foot (a one car garage is about 250)</span></label><input id="gk-c-floor" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="7"></div><div class="gk-calc__row"><label for="gk-c-vent">Garage climate control, two car garage<span class="gk-calc__unit">$3,380 each</span></label><input id="gk-c-vent" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="3380"></div><div class="gk-calc__row"><label for="gk-c-deluxe">Deluxe Cabinet Package<span class="gk-calc__unit">$8,380 each</span></label><input id="gk-c-deluxe" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="8380"></div><div class="gk-calc__row"><label for="gk-c-hooks">Deluxe hook bundle<span class="gk-calc__unit">$650 each</span></label><input id="gk-c-hooks" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="650"></div></div><div class="gk-calc__total"><span>Estimated total at regular prices</span><strong data-gk-calc-total>$0</strong></div><p class="gk-calc__note">An estimate only, at regular prices, for a conventional garage, with professional installation included. Current offers and combination packages are applied when you book, and your written price is confirmed after your free design consultation.</p></div>
+<div class="gk-calc" data-gk-calc><div class="gk-calc__rows"><div class="gk-calc__row"><label for="gk-c-motorized">Motorized overhead storage<span class="gk-calc__unit">$4,600 each</span></label><input id="gk-c-motorized" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="4600"></div><div class="gk-calc__row"><label for="gk-c-racks">Fixed overhead storage<span class="gk-calc__unit">$1,480 each</span></label><input id="gk-c-racks" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="1480"></div><div class="gk-calc__row"><label for="gk-c-slatwall">Slatwall (case of four 12″ × 96″ panels)<span class="gk-calc__unit">$1,480 per case</span></label><input id="gk-c-slatwall" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="1480"></div><div class="gk-calc__row"><label for="gk-c-deluxe">Deluxe Cabinet Package<span class="gk-calc__unit">$8,380 each</span></label><input id="gk-c-deluxe" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="8380"></div><div class="gk-calc__row"><label for="gk-c-floor">Garage floors<span class="gk-calc__unit">$7 per square foot (a one car garage is about 250)</span></label><input id="gk-c-floor" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="7"></div><div class="gk-calc__row"><label for="gk-c-vent">Garage climate control, two car garage<span class="gk-calc__unit">$3,380 each</span></label><input id="gk-c-vent" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="3380"></div><div class="gk-calc__row"><label for="gk-c-hooks">Deluxe hook bundle<span class="gk-calc__unit">$650 each</span></label><input id="gk-c-hooks" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="650"></div></div><div class="gk-calc__total"><span>Estimated total at regular prices</span><strong data-gk-calc-total>$0</strong></div><p class="gk-calc__note">An estimate only, at regular prices, for a conventional garage, with professional installation included. Current offers and combination packages are applied when you book, and your written price is confirmed after your free design consultation.</p></div>
 <!-- /wp:html -->
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
@@ -141,10 +216,10 @@
 <!-- /wp:heading -->
 <!-- wp:details -->
 <details class="wp-block-details"><summary>What is included with each product</summary><!-- wp:paragraph -->
-<p>Motorized overhead storage racks: a wireless remote with keyed lockout, super duty seat belt webbing with 1,500 lb. break strength per corner, and a four-point outside corner lift system for platform stability.</p>
+<p>Motorized overhead storage: a wireless remote with keyed lockout, super duty seat belt webbing with 1,500 lb. break strength per corner, and a four-point outside corner lift system for platform stability.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Overhead storage racks: nine sizes, mounted across multiple ceiling joists and bolted into your wall framing, or flush to the wall, for all ceiling heights.</p>
+<p>Fixed overhead storage: nine sizes, mounted across multiple ceiling joists and bolted into your wall framing, or flush to the wall, for all ceiling heights.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>Slatwall: sold by the case of four 12″ × 96″ panels. Hidden fastening system, 300 lbs. per square foot at the surface, and it accepts heavy duty shelves and accessories.</p>
@@ -153,7 +228,7 @@
 <p>Steel cabinets: powder coated steel, soft self-closing drawers and doors, 18 and 24 gauge available, 1,000 lb. capacity, 80″ tall lockers, mounted off the floor. The Deluxe Cabinet Package has two tall, two upper and two lower cabinets with a bamboo counter top.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Floor coatings: priced by the square foot.</p>
+<p>Garage floors: priced by the square foot.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>Garage climate control: cools your garage up to 20 degrees and the attic up to 40 degrees, with a thermostat and two premium aluminum intake vents with insect screens.</p>

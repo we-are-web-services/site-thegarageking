@@ -25,10 +25,10 @@
 <p>The boutique, family owned and operated expert in luxury full garage renovations, including floors, doors and storage solution systems.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>We specialize in garage overhead storage and slatwall. We offer the highest quality garage storage products, installed by our own crew.</p>
+<p>We offer the highest quality garage products, installed by our own crew.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>As a specialist, we are experts at what we do and we will work with you to come up with the best garage organization solution. Let us show you how we put our garage storage solutions to the test.</p>
+<p>We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage storage solutions to the test.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className": "gk-offer"} -->
 <p class="gk-offer">Complete our contact form to book your free design consultation and hear our current offers.</p>
