@@ -33,7 +33,8 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 <!-- /wp:group --></div></div>
 <!-- /wp:cover -->
 <!-- wp:group {"align":"full","backgroundColor":"black","className":"gk-hero__details gk-hero__details--mobile","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull gk-hero__details gk-hero__details--mobile has-black-background-color has-background"><!-- wp:paragraph {"textColor":"muted","fontSize":"medium","style":{"layout":{"selfStretch":"fixed","flexSize":"36rem"}}} -->
+<div class="wp-block-group alignfull gk-hero__details gk-hero__details--mobile has-black-background-color has-background"><p class="gk-hero__title" aria-hidden="true">Park in your <mark style="background-color:rgba(0,0,0,0)" class="has-inline-color has-amber-color">garage</mark> again.</p>
+<!-- wp:paragraph {"textColor":"muted","fontSize":"medium","style":{"layout":{"selfStretch":"fixed","flexSize":"36rem"}}} -->
 <p class="has-muted-color has-text-color has-medium-font-size">Luxury full garage renovations, including floors, doors and storage solution systems, professionally installed for Greater Austin and Greater San Antonio homeowners. Most storage installations are finished in a single day.</p>
 <!-- /wp:paragraph -->
 

@@ -213,13 +213,17 @@
 .gk-hero--home .gk-hero__details--desktop { max-width: 34rem; }
 .gk-hero--home .gk-hero__details--desktop .has-muted-color { color: #fff !important; }
 .gk-hero__details--mobile { display: none; }
+.gk-hero__title { display: none; }
 @media (max-width: 781px) {
 	.gk-hero--home { min-height: 70vw !important; align-items: flex-end; }
 	.gk-hero--home .gk-eyebrow { display: none; }
-	.gk-hero--home .wp-block-cover__background.has-background-dim { background: linear-gradient(0deg, rgba(0,0,0,.8) 0%, rgba(0,0,0,.45) 38%, rgba(0,0,0,0) 70%) !important; }
+	.gk-hero--home .wp-block-cover__background.has-background-dim { background: none !important; }
 	.gk-hero--home .wp-block-cover__image-background { object-position: 62% 50%; }
-	.gk-hero--home h1 { font-size: clamp(1.9rem, 8vw, 2.6rem); max-width: none; margin-block: 0.25rem 0.75rem; }
+	/* The real h1 stays for screen readers; the visible heading moves into the band under the photo, just above the paragraph. */
+	.gk-hero--home h1 { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+	.gk-hero__title { margin: 0 0 1rem; color: #fff; font-family: var(--wp--preset--font-family--poppins); font-style: italic; font-weight: 800; text-transform: uppercase; line-height: 1.05; font-size: clamp(2rem, 9vw, 2.9rem); }
 	.gk-hero__details--desktop { display: none; }
+	.gk-hero__title { display: block; }
 	.gk-hero__details--mobile { display: block; padding: 1.25rem 1.5rem 1.75rem; }
 	.gk-hero__details--mobile p { max-width: none; }
 }
