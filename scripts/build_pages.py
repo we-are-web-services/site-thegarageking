@@ -748,7 +748,7 @@ body += grp(draft_note("This page assumes \"lifts\" means attic lifts, which low
             + cols([pa("A lift raises and lowers stored items between your attic and your garage floor, so you are not carrying heavy bins up a ladder.")
                     + pa("It puts attic space you already have to work, and keeps seasonal and bulky items out of the way until you need them.")
                     + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
-                    ul(["No ladder and no carrying heavy items overhead", "Uses attic space that is hard to reach otherwise", "Pairs with overhead racks, slatwall and cabinets for a complete garage",
+                    ul(["No ladder and no carrying heavy items overhead", "Uses attic space that is hard to reach otherwise", "Pairs with motorized and fixed overhead storage, slatwall and steel cabinets for a complete garage",
                         "Professional installation by our own crew", "Sizes, capacity and requirements: details from the client"], cls="gk-checks")]),
             width="1180px", pad="60")
 body += pattern("cta-band")

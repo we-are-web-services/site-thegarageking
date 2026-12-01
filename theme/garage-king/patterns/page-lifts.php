@@ -74,7 +74,7 @@
 <li>Uses attic space that is hard to reach otherwise</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Pairs with overhead racks, slatwall and cabinets for a complete garage</li>
+<li>Pairs with motorized and fixed overhead storage, slatwall and steel cabinets for a complete garage</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li>Professional installation by our own crew</li>
