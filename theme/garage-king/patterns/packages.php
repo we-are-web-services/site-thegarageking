@@ -43,3 +43,5 @@ $pk = array(
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/garage-storage-pricing">See regular pricing</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
