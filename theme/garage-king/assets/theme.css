@@ -204,3 +204,23 @@
 .gk-calc__total { display: flex; justify-content: space-between; align-items: baseline; padding-top: 1rem; font-size: 1.1rem; }
 .gk-calc__total strong { font-size: 1.8rem; }
 .gk-calc__note { font-size: 0.85rem; color: #55554f; margin-bottom: 0; }
+
+/* Home hero (David, 2026-12-01): lighter overlay so the photo shows; text sits on a soft left-hand gradient.
+   On phones the photo is shown with only the heading on it, and the text, button and rating sit in a band below. */
+.gk-hero--home .wp-block-cover__background.has-background-dim { opacity: 1 !important; background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.6) 38%, rgba(0,0,0,.22) 58%, rgba(0,0,0,0) 78%) !important; }
+.gk-hero--home .wp-block-cover__image-background { object-position: 70% 50%; }
+.gk-hero--home h1, .gk-hero--home .gk-eyebrow, .gk-hero--home .gk-hero__details p { text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+.gk-hero--home .gk-hero__details--desktop { max-width: 34rem; }
+.gk-hero--home .gk-hero__details--desktop .has-muted-color { color: #fff !important; }
+.gk-hero__details--mobile { display: none; }
+@media (max-width: 781px) {
+	.gk-hero--home { min-height: 70vw !important; align-items: flex-end; }
+	.gk-hero--home .gk-eyebrow { display: none; }
+	.gk-hero--home .wp-block-cover__background.has-background-dim { background: linear-gradient(0deg, rgba(0,0,0,.8) 0%, rgba(0,0,0,.45) 38%, rgba(0,0,0,0) 70%) !important; }
+	.gk-hero--home .wp-block-cover__image-background { object-position: 62% 50%; }
+	.gk-hero--home h1 { font-size: clamp(1.9rem, 8vw, 2.6rem); max-width: none; margin-block: 0.25rem 0.75rem; }
+	.gk-hero__details--desktop { display: none; }
+	.gk-hero__details--mobile { display: block; padding: 1.25rem 1.5rem 1.75rem; }
+	.gk-hero__details--mobile p { max-width: none; }
+}
+.gk-hero--home .gk-eyebrow { text-shadow: 0 0 8px rgba(0,0,0,.9), 0 1px 3px rgba(0,0,0,.9); }
