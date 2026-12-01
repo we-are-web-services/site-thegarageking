@@ -4,16 +4,24 @@
  * Slug: garage-king/solutions
  * Categories: garage-king
  */
-$cards = array(
-	array( '01', 'Garage Door Installation and Repairs', 'Repair, replacement and new installation, from a team that already knows your garage.', '/garage-door-installation-repairs' ),
-array( '02', 'Overhead Storage Solutions', 'Heavy duty overhead storage racks in nine sizes, to get your seasonal items up and out of the way.', '/overhead-racks' ),
-	array( '03', 'Motorized Overhead Storage Solutions', 'Automated, remote controlled storage: press a button and the platform lowers to you. No ladders.', '/motorized-overhead-racks' ),
-	array( '04', 'Slatwall', 'A heavy duty storage solution system with a dust free, durable surface and a full accessory system.', '/slatwall' ),
-	array( '05', 'Garage Cabinets', 'Fully welded steel cabinets. A new line is on the way.', '/steel-cabinets' ),
-	array( '06', 'Floor Coatings', 'A finished floor that looks like a showroom.', '/garage-floor-coatings' ),
-	array( '07', 'Garage Climate Control', 'Cool the garage down so you can actually use it.', '/garage-exhaust-fans' ),
-	array( '08', 'Lifts', 'Part of a complete garage renovation.', '/lifts' ),
-
+$groups = array(
+	'Garage Storage' => array(
+		array( '01', 'Motorized Overhead Storage', 'Automated, remote controlled storage: press a button and the platform lowers to you. No ladders.', '/motorized-overhead-racks' ),
+		array( '02', 'Fixed Overhead Storage', 'Heavy duty overhead storage racks in nine sizes, to get your seasonal items up and out of the way.', '/overhead-racks' ),
+		array( '03', 'Slatwall', 'A heavy duty storage solution system with a dust free, durable surface and a full accessory system.', '/slatwall' ),
+		array( '04', 'Steel Cabinets', 'Fully welded steel cabinets. A new line is on the way.', '/steel-cabinets' ),
+		array( '05', 'Garage Floors', 'A finished floor that looks like a showroom.', '/garage-floor-coatings' ),
+		array( '06', 'Motorized Attic Lifts', 'Bring your storage down from the attic at the press of a button.', '/lifts' ),
+		array( '07', 'Motorized Attic Stairs', 'Safe, easy access to the attic, without a ladder.', '/attic-stairs' ),
+		array( '08', 'Garage Climate Control', 'Cool the garage down so you can actually use it.', '/garage-exhaust-fans' ),
+	),
+	'Garage Doors' => array(
+		array( '01', 'Garage Doors', 'Repair, replacement and new installation, from a team that already knows your garage.', '/garage-door-installation-repairs' ),
+		array( '02', 'Garage Screens', 'Open the door for fresh air and keep the bugs out.', '/garage-screens' ),
+	),
+	'Also offering' => array(
+		array( '01', 'Full Garage Renovation', 'General contractor services: one crew, one plan and one written price for the whole garage.', '/full-garage-renovation' ),
+	),
 );
 ?>
 <!-- wp:group {"align":"full","backgroundColor":"black","textColor":"white","className":"gk-section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
@@ -22,6 +30,10 @@ array( '02', 'Overhead Storage Solutions', 'Heavy duty overhead storage racks in
 <!-- /wp:paragraph -->
 <!-- wp:heading {"textColor":"white"} -->
 <h2 class="wp-block-heading has-white-color has-text-color">Storage solution systems, built for the Texas heat</h2>
+<!-- /wp:heading -->
+<?php foreach ( $groups as $group_title => $cards ) : ?>
+<!-- wp:heading {"level":3,"textColor":"amber"} -->
+<h3 class="wp-block-heading has-amber-color has-text-color"><?php echo esc_html( $group_title ); ?></h3>
 <!-- /wp:heading -->
 <?php foreach ( array_chunk( $cards, 4 ) as $row ) : ?>
 <!-- wp:columns {"className":"gk-cards","style":{"spacing":{"blockGap":{"top":"1.25rem","left":"1.25rem"}}}} -->
@@ -41,6 +53,6 @@ array( '02', 'Overhead Storage Solutions', 'Heavy duty overhead storage racks in
 <?php endforeach; ?>
 </div>
 <!-- /wp:columns -->
-<?php endforeach; ?>
+<?php endforeach; endforeach; ?>
 </div>
 <!-- /wp:group -->

@@ -19,15 +19,18 @@ raw = f"https://raw.githubusercontent.com/{repo}/{ref}/theme/garage-king"
 
 # slug: (title, pattern, template, parent slug)
 PAGES = {
-    "overhead-racks": ("Overhead Storage Solutions", "page-overhead-racks", "", ""),
+    "overhead-racks": ("Fixed Overhead Storage", "page-overhead-racks", "", ""),
     "slatwall": ("Slatwall", "page-slatwall", "", ""),
     "steel-cabinets": ("Steel Cabinets", "page-steel-cabinets", "", ""),
     "garage-storage-solutions": ("Garage Storage Solutions", "page-solutions", "", ""),
-    "motorized-overhead-racks": ("Motorized Overhead Storage Solutions", "page-motorized", "", ""),
-    "garage-floor-coatings": ("Garage Floor Coatings", "page-floor-coatings", "", ""),
+    "motorized-overhead-racks": ("Motorized Overhead Storage", "page-motorized", "", ""),
+    "garage-floor-coatings": ("Garage Floors", "page-floor-coatings", "", ""),
     "garage-exhaust-fans": ("Garage Climate Control", "page-ventilation", "", ""),
-    "lifts": ("Lifts", "page-lifts", "", ""),
-    "garage-door-installation-repairs": ("Garage Door Installation and Repairs", "page-garage-doors", "", ""),
+    "lifts": ("Motorized Attic Lifts", "page-lifts", "", ""),
+    "attic-stairs": ("Motorized Attic Stairs", "page-attic-stairs", "", ""),
+    "garage-screens": ("Garage Screens", "page-garage-screens", "", ""),
+    "full-garage-renovation": ("Full Garage Renovation", "page-full-renovation", "", ""),
+    "garage-door-installation-repairs": ("Garage Doors", "page-garage-doors", "", ""),
     "garage-storage-photos": ("Our Work", "page-gallery", "", ""),
     "project-stories": ("Project Stories", "page-project-stories", "", "garage-storage-photos"),
     "how-it-works": ("Our Process", "page-how-it-works", "", ""),

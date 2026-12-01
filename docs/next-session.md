@@ -1,5 +1,10 @@
 # Pick up here (written 2026-10-23)
 
+## Latest (2026-12-01, Central; read this first)
+- **Justin's notes (2026-12-01), built on branch `claude/justin-hierarchy-wording`, not merged:** menu, hub page and footer follow his hierarchy. Garage Storage: Motorized Overhead Storage, Fixed Overhead Storage, Slatwall, Steel Cabinets, Garage Floors, Motorized Attic Lifts, Motorized Attic Stairs (Garage Climate Control kept after them; his list left it out). Garage Doors: Garage Doors, Garage Screens. Also offering: Full Garage Renovation (general contractor services). URLs unchanged for existing pages; new draft pages `/attic-stairs`, `/garage-screens`, `/full-garage-renovation` (names only, dashed boxes list what Justin must supply).
+- **Wording:** "we specialize in overhead storage and slatwall" removed (Welcome, About); "A specialist, not a franchise" is now "Independent, not a franchise" (About, FAQ). The Pricing page still says "We specialize in tall ceilings" (left alone).
+- **Not done yet:** the better hero background. Justin suggests the photo of himself on the workbench and asks whether the "Marketing Photos" and "Job Photos" links he shared (Drive or Google Photos) were reviewed. Those folders are not in David's Drive search; needs the links.
+
 ## Latest (2026-11-23, Central; read this first)
 - **GHL trial tested** (David's own HighLevel Starter trial, not the client's): forms, calendar and workflows cover the plan in `docs/lead-capture-and-ghl-plan.md`. A value in the page address reaches an inline embedded form, and the redirect after a booking replaces the whole window, so the booking conversion can fire on a "booked" page. The plan's section 4 and 6 are corrected (no multi-step form needed; offline conversions to Google Ads unconfirmed).
 - **Still unproven:** the Google Ads conversion on the booked page, the hidden click-ID field, page speed with the embeds, the sending-domain setup.

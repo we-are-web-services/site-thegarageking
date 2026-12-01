@@ -11,7 +11,7 @@
 <p class="gk-eyebrow has-amber-color has-text-color">Garage doors</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
-<h1 class="wp-block-heading has-white-color has-text-color">Garage Door Installation and Repairs</h1>
+<h1 class="wp-block-heading has-white-color has-text-color">Garage Doors</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted", "fontSize": "medium"} -->
 <p class="has-muted-color has-text-color has-medium-font-size">Repair, replacement and new installation, from a team that already knows your garage.</p>
