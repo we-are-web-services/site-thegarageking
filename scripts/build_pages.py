@@ -410,9 +410,9 @@ FIN_LINKS = btns(btn("See financing options", "#financing", outline=True), cente
 
 
 def calc_block():
-    rows = [("motorized", "Motorized overhead storage racks", 4600, "each", "number"), ("racks", "Overhead storage racks (fixed)", 1480, "each", "number"),
-            ("slatwall", "Slatwall (case of four 12″ × 96″ panels)", 1480, "per case", "number"), ("floor", "Floor coating", 7, "per square foot (a one car garage is about 250)", "number"),
-            ("vent", "Garage climate control, two car garage", 3380, "each", "number"), ("deluxe", "Deluxe Cabinet Package", 8380, "each", "number"),
+    rows = [("motorized", "Motorized overhead storage", 4600, "each", "number"), ("racks", "Fixed overhead storage", 1480, "each", "number"),
+            ("slatwall", "Slatwall (case of four 12″ × 96″ panels)", 1480, "per case", "number"), ("deluxe", "Deluxe Cabinet Package", 8380, "each", "number"), ("floor", "Garage floors", 7, "per square foot (a one car garage is about 250)", "number"),
+            ("vent", "Garage climate control, two car garage", 3380, "each", "number"),
             ("hooks", "Deluxe hook bundle", 650, "each", "number")]
     out = "".join(f'<div class="gk-calc__row"><label for="gk-c-{k}">{e(n)}<span class="gk-calc__unit">${p:,} {e(u)}</span></label>'
                   f'<input id="gk-c-{k}" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="{p}"></div>' for k, n, p, u, _ in rows)
@@ -427,24 +427,36 @@ def start_card(title, price, text, href):
 
 
 body = page_hero("Garage Storage Pricing", "Pricing and offers", "Clear starting prices, a simple estimate tool, then a free design consultation to plan your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
+def group_head(title):
+    return hd(3, title, color="amber")
+
+
 body += grp(hd(2, "Starting prices", color="white")
             + pa("Regular prices for a conventional garage, professional installation included.", "muted")
-            + card_row([start_card("Motorized overhead storage solutions", "Starting at $4,600", "Press a button and the platform lowers to you.", "/motorized-overhead-racks"),
-                        start_card("Overhead storage racks", "Starting at $1,480", "Nine sizes, for all ceiling heights.", "/overhead-racks"),
-                        start_card("Slatwall", "Starting at $1,480 per case", "Four 12″ × 96″ panels per case.", "/slatwall")])
-            + card_row([start_card("Garage cabinets", "Deluxe package $8,380", "Custom quotes also available.", "/steel-cabinets"),
-                        start_card("Floor coatings", "Starting at $7 per sq ft", "A one car garage is about 250 square feet.", "/garage-floor-coatings"),
-                        start_card("Garage climate control", "Starting at $3,380", "Two car garage, thermostat controlled.", "/garage-exhaust-fans")]),
+            + group_head("Garage Storage")
+            + card_row([start_card("Motorized Overhead Storage", "Starting at $4,600", "Press a button and the platform lowers to you.", "/motorized-overhead-racks"),
+                        start_card("Fixed Overhead Storage", "Starting at $1,480", "Nine sizes, for all ceiling heights.", "/overhead-racks"),
+                        start_card("Slatwall", "Starting at $1,480 per case", "Four 12\u2033 \u00d7 96\u2033 panels per case.", "/slatwall"),
+                        start_card("Steel Cabinets", "Deluxe package $8,380", "Custom quotes also available.", "/steel-cabinets")])
+            + card_row([start_card("Garage Floors", "Starting at $7 per sq ft", "A one car garage is about 250 square feet.", "/garage-floor-coatings"),
+                        start_card("Motorized Attic Lifts", "Custom quote", "Book a consultation for a written price.", "/lifts"),
+                        start_card("Motorized Attic Stairs", "Custom quote", "Book a consultation for a written price.", "/attic-stairs"),
+                        start_card("Garage Climate Control", "Starting at $3,380", "Two car garage, thermostat controlled.", "/garage-exhaust-fans")])
+            + group_head("Garage Doors")
+            + card_row([start_card("Garage Doors", "Custom quote", "Repair, replacement and new installation.", "/garage-door-installation-repairs"),
+                        start_card("Garage Screens", "Custom quote", "Book a consultation for a written price.", "/garage-screens")])
+            + group_head("Also offering")
+            + card_row([start_card("Full Garage Renovation", "Custom quote", "General contractor services for the whole garage.", "/full-garage-renovation")]),
             bg="ink", color="white")
 body += grp(hd(2, "Estimate your project", align="center") + pa("Add the products you are thinking about and see an estimate at regular prices.", align="center")
             + FIN_LINKS + calc_block() + FIN_LINKS
             + btns(btn("Book a Free Design Consultation", "/schedule-quote"), center=True), width="900px", pad="50")
 body += grp(hd(2, "Details") + details_long("What is included with each product", [
-                "Motorized overhead storage racks: a wireless remote with keyed lockout, super duty seat belt webbing with 1,500 lb. break strength per corner, and a four-point outside corner lift system for platform stability.",
-                "Overhead storage racks: nine sizes, mounted across multiple ceiling joists and bolted into your wall framing, or flush to the wall, for all ceiling heights.",
+                "Motorized overhead storage: a wireless remote with keyed lockout, super duty seat belt webbing with 1,500 lb. break strength per corner, and a four-point outside corner lift system for platform stability.",
+                "Fixed overhead storage: nine sizes, mounted across multiple ceiling joists and bolted into your wall framing, or flush to the wall, for all ceiling heights.",
                 "Slatwall: sold by the case of four 12″ × 96″ panels. Hidden fastening system, 300 lbs. per square foot at the surface, and it accepts heavy duty shelves and accessories.",
                 "Steel cabinets: powder coated steel, soft self-closing drawers and doors, 18 and 24 gauge available, 1,000 lb. capacity, 80″ tall lockers, mounted off the floor. The Deluxe Cabinet Package has two tall, two upper and two lower cabinets with a bamboo counter top.",
-                "Floor coatings: priced by the square foot.",
+                "Garage floors: priced by the square foot.",
                 "Garage climate control: cools your garage up to 20 degrees and the attic up to 40 degrees, with a thermostat and two premium aluminum intake vents with insect screens."])
             + details_long("Accessories and add-ons", [f"{a}: {b}" for a, b in EXTRAS])
             + details_long("What counts as a conventional garage", ["A 9′ ceiling height (typically no additional charge for ceilings under 11′)", "A flat ceiling, rather than cathedral, vaulted, gable or sloped", "A garage attached to a home built after 2004",
