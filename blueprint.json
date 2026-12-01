@@ -188,6 +188,14 @@
     },
     {
       "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/garage-king/assets/images/hero-justin-workbench.jpg",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/hero-justin-workbench.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/motorized-rack-lowered.jpg",
       "data": {
         "resource": "url",

@@ -4,10 +4,10 @@
  * Slug: garage-king/home-hero
  * Categories: garage-king
  */
-$img = gk_placeholder( '2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg' );
+$img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) );
 ?>
-<!-- wp:cover {"url":"<?php echo $img; ?>","dimRatio":75,"overlayColor":"black","minHeight":86,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero" style="min-height:86vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-75 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo $img; ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"gk-eyebrow","textColor":"amber"} -->
+<!-- wp:cover {"url":"<?php echo $img; ?>","dimRatio":60,"overlayColor":"black","minHeight":86,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero" style="min-height:86vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-60 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo $img; ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"gk-eyebrow","textColor":"amber"} -->
 <p class="gk-eyebrow has-amber-color has-text-color">Boutique, family owned and operated</p>
 <!-- /wp:paragraph -->
 
