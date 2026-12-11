@@ -12,7 +12,7 @@ $ph = array(
 ?>
 <!-- wp:group {"align":"full","className":"gk-section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"textAlign":"center"} -->
-<h2 class="wp-block-heading has-text-align-center">See the transformation</h2>
+<h2 class="wp-block-heading has-text-align-center">See the Transformation</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align":"center"} -->
 <p class="has-text-align-center">Drag the slider to compare a slatwall wall before and after.</p>

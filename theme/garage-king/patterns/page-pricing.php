@@ -8,7 +8,7 @@
 ?>
 <!-- wp:cover {"url":"<?php echo gk_placeholder( '2021/04/20190718_125822-scaled.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2021/04/20190718_125822-scaled.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Pricing and offers</p>
+<p class="gk-eyebrow has-amber-color has-text-color">Pricing and Offers</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
 <h1 class="wp-block-heading has-white-color has-text-color">Garage Pricing</h1>
@@ -20,7 +20,7 @@
 <!-- /wp:cover -->
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained"}, "align": "full", "backgroundColor": "ink", "textColor": "white", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-ink-background-color has-background has-white-color has-text-color" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"level": 2, "textColor": "white"} -->
-<h2 class="wp-block-heading has-white-color has-text-color">Starting prices</h2>
+<h2 class="wp-block-heading has-white-color has-text-color">Starting Prices</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Regular prices for a conventional garage, professional installation included.</p>
@@ -61,7 +61,7 @@
 <p class="has-muted-color has-text-color">Four 12″ × 96″ Panels per Case</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
-<p class="gk-offer-price has-amber-color has-text-color">Starting at $1,480 per case</p>
+<p class="gk-offer-price has-amber-color has-text-color">Starting at $1,480 per Case</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -88,7 +88,7 @@
 <p class="has-muted-color has-text-color">A one car garage is about 250 square feet.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
-<p class="gk-offer-price has-amber-color has-text-color">Starting at $7 per sq ft</p>
+<p class="gk-offer-price has-amber-color has-text-color">Starting at $7 per Sq Ft</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -161,7 +161,7 @@
 </div>
 <!-- /wp:columns -->
 <!-- wp:heading {"level": 3, "textColor": "amber"} -->
-<h3 class="wp-block-heading has-amber-color has-text-color">Also offering</h3>
+<h3 class="wp-block-heading has-amber-color has-text-color">Also Offering</h3>
 <!-- /wp:heading -->
 <!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
 <div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
@@ -182,7 +182,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "900px"}, "align": "full", "style": {"spacing": {"padding": {"top": "var:preset|spacing|50", "bottom": "var:preset|spacing|50"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"level": 2, "textAlign": "center"} -->
-<h2 class="wp-block-heading has-text-align-center">Estimate your project</h2>
+<h2 class="wp-block-heading has-text-align-center">Estimate Your Project</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align": "center"} -->
 <p class="has-text-align-center">Add the products you are thinking about and see an estimate at regular prices.</p>
@@ -215,7 +215,7 @@
 <h2 class="wp-block-heading">Details</h2>
 <!-- /wp:heading -->
 <!-- wp:details -->
-<details class="wp-block-details"><summary>What is included with each product</summary><!-- wp:paragraph -->
+<details class="wp-block-details"><summary>What Is Included with Each Product</summary><!-- wp:paragraph -->
 <p>Motorized overhead storage: a wireless remote with keyed lockout, super duty seat belt webbing with 1,500 lb. break strength per corner, and a four-point outside corner lift system for platform stability.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
@@ -236,25 +236,25 @@
 </details>
 <!-- /wp:details -->
 <!-- wp:details -->
-<details class="wp-block-details"><summary>Accessories and add-ons</summary><!-- wp:paragraph -->
-<p>Deluxe hook bundle: $650</p>
+<details class="wp-block-details"><summary>Accessories and Add-Ons</summary><!-- wp:paragraph -->
+<p>Deluxe Hook Bundle: $650</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Basic hook bundle: $350</p>
+<p>Basic Hook Bundle: $350</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Three 30″ metal shelves: $720</p>
+<p>Three 30″ Metal Shelves: $720</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Reflective garage door insulation, standard 16′ two car door (sold with ventilation only): $570</p>
+<p>Reflective Garage Door Insulation, Standard 16′ Two Car Door (Sold with Ventilation Only): $570</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Reflective garage door insulation, 16′ two car door and 8′ one car door (sold with ventilation only): $750</p>
+<p>Reflective Garage Door Insulation, 16′ Two Car Door and 8′ One Car Door (Sold with Ventilation Only): $750</p>
 <!-- /wp:paragraph -->
 </details>
 <!-- /wp:details -->
 <!-- wp:details -->
-<details class="wp-block-details"><summary>What counts as a conventional garage</summary><!-- wp:paragraph -->
+<details class="wp-block-details"><summary>What Counts as a Conventional Garage</summary><!-- wp:paragraph -->
 <p>A 9′ ceiling height (typically no additional charge for ceilings under 11′)</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
@@ -269,23 +269,23 @@
 </details>
 <!-- /wp:details -->
 <!-- wp:details -->
-<details class="wp-block-details"><summary>Full regular price list</summary><!-- wp:paragraph -->
-<p>Motorized overhead storage racks: $4,600 each</p>
+<details class="wp-block-details"><summary>Full Regular Price List</summary><!-- wp:paragraph -->
+<p>Motorized Overhead Storage Racks: $4,600 Each</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Overhead storage racks (fixed): $1,480 each</p>
+<p>Overhead Storage Racks (Fixed): $1,480 Each</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Slatwall, per case of four 12″ × 96″ panels: $1,480 per case</p>
+<p>Slatwall, per Case of Four 12″ × 96″ Panels: $1,480 per Case</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Floor coatings: $7 per square foot</p>
+<p>Floor Coatings: $7 per Square Foot</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Garage ventilation, two car garage: $3,380</p>
+<p>Garage Ventilation, Two Car Garage: $3,380</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Steel cabinets: Custom quote; the Deluxe Cabinet Package is $8,380</p>
+<p>Steel Cabinets: Custom Quote; the Deluxe Cabinet Package Is $8,380</p>
 <!-- /wp:paragraph -->
 </details>
 <!-- /wp:details -->
@@ -293,7 +293,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "1000px"}, "align": "full", "backgroundColor": "black", "textColor": "white", "style": {"spacing": {"padding": {"top": "var:preset|spacing|50", "bottom": "var:preset|spacing|50"}}}} -->
 <div class="wp-block-group alignfull gk-section has-black-background-color has-background has-white-color has-text-color" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"level": 2, "textAlign": "center", "textColor": "white"} -->
-<h2 class="wp-block-heading has-text-align-center has-white-color has-text-color">Current offers</h2>
+<h2 class="wp-block-heading has-text-align-center has-white-color has-text-color">Current Offers</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align": "center", "textColor": "muted"} -->
 <p class="has-text-align-center has-muted-color has-text-color">Limited-time offers on racks, slatwall and cabinet packages. Book your free design consultation to claim them.</p>
@@ -301,10 +301,10 @@
 <!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
 <div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card gk-offer-card"} -->
 <div class="wp-block-column gk-card gk-offer-card"><!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-tag"} -->
-<p class="gk-offer-tag has-amber-color has-text-color">Sample offer</p>
+<p class="gk-offer-tag has-amber-color has-text-color">Sample Offer</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color">Buy one motor rack, get 50% off the second</h3>
+<h3 class="wp-block-heading has-white-color has-text-color">Buy One Motor Rack, Get 50% off the Second</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Two Motor Racks</p>
@@ -316,10 +316,10 @@
 <!-- /wp:column -->
 <!-- wp:column {"className":"gk-card gk-offer-card"} -->
 <div class="wp-block-column gk-card gk-offer-card"><!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-tag"} -->
-<p class="gk-offer-tag has-amber-color has-text-color">Sample offer</p>
+<p class="gk-offer-tag has-amber-color has-text-color">Sample Offer</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color">Buy two fixed racks, get one free</h3>
+<h3 class="wp-block-heading has-white-color has-text-color">Buy Two Fixed Racks, Get One Free</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Three Fixed Racks</p>
@@ -334,10 +334,10 @@
 <!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
 <div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card gk-offer-card"} -->
 <div class="wp-block-column gk-card gk-offer-card"><!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-tag"} -->
-<p class="gk-offer-tag has-amber-color has-text-color">Sample offer</p>
+<p class="gk-offer-tag has-amber-color has-text-color">Sample Offer</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color">Buy two cases of slatwall, get the third free</h3>
+<h3 class="wp-block-heading has-white-color has-text-color">Buy Two Cases of Slatwall, Get the Third Free</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Three Cases of Slatwall</p>
@@ -349,10 +349,10 @@
 <!-- /wp:column -->
 <!-- wp:column {"className":"gk-card gk-offer-card"} -->
 <div class="wp-block-column gk-card gk-offer-card"><!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-tag"} -->
-<p class="gk-offer-tag has-amber-color has-text-color">Sample offer</p>
+<p class="gk-offer-tag has-amber-color has-text-color">Sample Offer</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color">The Deluxe Cabinet Package, 7-piece set</h3>
+<h3 class="wp-block-heading has-white-color has-text-color">The Deluxe Cabinet Package, 7-Piece Set</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Two Tall, Two Upper and Two Lower Cabinets with a Bamboo Counter Top</p>
@@ -379,7 +379,7 @@
 
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained"}, "align": "full", "backgroundColor": "ink", "textColor": "white", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-ink-background-color has-background has-white-color has-text-color" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"level": 2, "textColor": "white"} -->
-<h2 class="wp-block-heading has-white-color has-text-color">Popular packages</h2>
+<h2 class="wp-block-heading has-white-color has-text-color">Popular Packages</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">Three popular combinations. Ask about them when you book your free design consultation.</p>
@@ -417,7 +417,7 @@
 <p class="has-muted-color has-text-color">Contents and price are confirmed when you book your free design consultation.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "white", "fontSize": "small"} -->
-<p class="has-white-color has-text-color has-small-font-size">Ask us</p>
+<p class="has-white-color has-text-color has-small-font-size">Ask Us</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -451,7 +451,7 @@
 </div>
 <!-- /wp:group -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Compare to off-site storage</h2>
+<h2 class="wp-block-heading">Compare to Off-Site Storage</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>A garage that stores your things costs less than renting a storage unit month after month.</p>

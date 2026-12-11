@@ -8,7 +8,7 @@
 ?>
 <!-- wp:cover {"url":"<?php echo gk_placeholder( '2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Garage floors</p>
+<p class="gk-eyebrow has-amber-color has-text-color">Garage Floors</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
 <h1 class="wp-block-heading has-white-color has-text-color">Garage Floors</h1>
@@ -64,7 +64,7 @@
 <!-- /wp:column -->
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">How a floor coating goes in</h3>
+<h3 class="wp-block-heading">How a Floor Coating Goes in</h3>
 <!-- /wp:heading -->
 <!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
@@ -94,7 +94,7 @@
 
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "820px"}, "align": "full", "style": {"spacing": {"padding": {"top": "var:preset|spacing|40", "bottom": "var:preset|spacing|40"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:heading -->
-<h2 class="wp-block-heading">Why professional installation matters</h2>
+<h2 class="wp-block-heading">Why Professional Installation Matters</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>A coating is only as good as the surface under it. Professional preparation and materials are what make a floor last, and what a hardware-store kit usually leaves out.</p>

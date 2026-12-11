@@ -15,10 +15,10 @@ $img = gk_placeholder( '2021/04/20210212_101134-scaled.jpg' );
 <!-- /wp:column -->
 <!-- wp:column {"verticalAlignment":"center"} -->
 <div class="wp-block-column is-vertically-aligned-center"><!-- wp:paragraph {"className":"gk-eyebrow"} -->
-<p class="gk-eyebrow">The King difference</p>
+<p class="gk-eyebrow">The King Difference</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">A family business, not a franchise</h2>
+<h2 class="wp-block-heading">A Family Business, Not a Franchise</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>We are the professional, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home. You work directly with the people who own the business, and every installation is handled by our own local crew.</p>

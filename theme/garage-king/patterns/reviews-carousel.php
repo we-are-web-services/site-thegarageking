@@ -9,7 +9,7 @@
 <?php if ( is_page( array( 'schedule-quote', 'ga-thank-you-page-garage-talk', 'contact-us', 'ga', 'ma', 'nextdoor', 'sael', 'testimonials' ) ) ) { return; } ?>
 <!-- wp:group {"className": "gk-section gk-review-carousel", "layout": {"type": "constrained", "contentSize": "1180px"}, "align": "full", "backgroundColor": "grey", "style": {"spacing": {"padding": {"top": "var:preset|spacing|50", "bottom": "var:preset|spacing|50"}}}} -->
 <div class="wp-block-group alignfull gk-section gk-review-carousel has-grey-background-color has-background" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"level": 2, "textAlign": "center"} -->
-<h2 class="wp-block-heading has-text-align-center">What our customers say</h2>
+<h2 class="wp-block-heading has-text-align-center">What Our Customers Say</h2>
 <!-- /wp:heading -->
 <!-- wp:html -->
 <div class="gk-carousel" data-gk-carousel data-autoplay role="region" aria-roledescription="carousel" aria-label="Customer reviews"><ul class="gk-carousel__track"><li class="gk-carousel__slide"><!-- wp:paragraph -->

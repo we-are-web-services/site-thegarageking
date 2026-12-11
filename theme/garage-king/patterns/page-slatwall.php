@@ -47,12 +47,12 @@
 </div>
 <!-- /wp:columns -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Current options</h2>
+<h2 class="wp-block-heading">Current Options</h2>
 <!-- /wp:heading -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "2rem", "left": "2rem"}}}} -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Standard duty wall panel, 8 feet</h3>
+<h3 class="wp-block-heading">Standard Duty Wall Panel, 8 Feet</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Standard duty wall panels are ideal for most conventional slatwall garage organization applications. Each panel is 8 feet in length by 12 inches in height by 0.66 inches thick. All panels are sturdy and waterproof.</p>
@@ -76,7 +76,7 @@
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "2rem", "left": "2rem"}}}} -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Heavy duty wall panel, 8 feet</h3>
+<h3 class="wp-block-heading">Heavy Duty Wall Panel, 8 Feet</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Heavy duty wall panels are an extremely strong and versatile garage organization solution. Each panel is 8 feet in length by 15 inches in height by 0.7 inches thick.</p>
@@ -95,7 +95,7 @@
 </div>
 <!-- /wp:columns -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Recent slatwall work</h2>
+<h2 class="wp-block-heading">Recent Slatwall Work</h2>
 <!-- /wp:heading -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-gallery"} -->
 <div class="wp-block-columns gk-gallery"><!-- wp:column -->

@@ -22,7 +22,7 @@
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "2rem", "left": "2rem"}}}} -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading -->
-<h2 class="wp-block-heading">Your details</h2>
+<h2 class="wp-block-heading">Your Details</h2>
 <!-- /wp:heading -->
 <!-- wp:shortcode -->
 [gk_quote_form source="quote"]
@@ -31,7 +31,7 @@
 <!-- /wp:column -->
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading -->
-<h2 class="wp-block-heading">What happens next</h2>
+<h2 class="wp-block-heading">What Happens Next</h2>
 <!-- /wp:heading -->
 <!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->

@@ -8,7 +8,7 @@
 ?>
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "1180px"}, "align": "full", "backgroundColor": "grey", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-grey-background-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"level": 2, "textAlign": "center"} -->
-<h2 class="wp-block-heading has-text-align-center">Trusted across Central Texas</h2>
+<h2 class="wp-block-heading has-text-align-center">Trusted Across Central Texas</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align": "center"} -->
 <p class="has-text-align-center">4.9 Google rating. A few words from our customers.</p>

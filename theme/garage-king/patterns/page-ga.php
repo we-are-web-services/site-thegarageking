@@ -56,7 +56,7 @@
 <h2 class="wp-block-heading has-text-align-center">Transforming garages for over 20 years</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align": "center"} -->
-<p class="has-text-align-center">4.9 Google rating</p>
+<p class="has-text-align-center">4.9 Google Rating</p>
 <!-- /wp:paragraph -->
 <!-- wp:columns {"className":"gk-reviews"} -->
 <div class="wp-block-columns gk-reviews"><!-- wp:column {"className":"gk-review"} -->
@@ -133,7 +133,7 @@
 <!-- /wp:column -->
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Garage cabinets</h3>
+<h3 class="wp-block-heading">Garage Cabinets</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Durable, fully welded steel cabinets designed to fit any garage, to organize your tools, equipment and accessories.</p>

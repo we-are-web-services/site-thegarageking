@@ -8,7 +8,7 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 ?>
 <!-- wp:cover {"url":"<?php echo $img; ?>","dimRatio":100,"overlayColor":"black","minHeight":86,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--home","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--home" style="min-height:86vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-100 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo $img; ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"gk-eyebrow","textColor":"amber"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Professional, family owned and operated</p>
+<p class="gk-eyebrow has-amber-color has-text-color">Professional, Family Owned and Operated</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"textColor":"white"} -->
@@ -27,7 +27,7 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 <!-- wp:paragraph {"textColor":"white","className":"gk-rating"} -->
-<p class="gk-rating has-white-color has-text-color">★★★★★ <strong>4.9</strong> Google rating</p>
+<p class="gk-rating has-white-color has-text-color">★★★★★ <strong>4.9</strong> Google Rating</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div></div>
@@ -44,7 +44,7 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 <!-- wp:paragraph {"textColor":"white","className":"gk-rating"} -->
-<p class="gk-rating has-white-color has-text-color">★★★★★ <strong>4.9</strong> Google rating</p>
+<p class="gk-rating has-white-color has-text-color">★★★★★ <strong>4.9</strong> Google Rating</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

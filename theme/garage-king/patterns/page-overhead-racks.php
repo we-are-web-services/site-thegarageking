@@ -8,7 +8,7 @@
 ?>
 <!-- wp:cover {"url":"<?php echo gk_placeholder( '2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-Image.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-Image.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Overhead storage racks</p>
+<p class="gk-eyebrow has-amber-color has-text-color">Overhead Storage Racks</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
 <h1 class="wp-block-heading has-white-color has-text-color">Fixed Overhead Storage</h1>
@@ -50,10 +50,10 @@
 </div>
 <!-- /wp:columns -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Layout options for our steel overhead racks</h2>
+<h2 class="wp-block-heading">Layout Options for Our Steel Overhead Racks</h2>
 <!-- /wp:heading -->
 <!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">One car layout</h3>
+<h3 class="wp-block-heading">One Car Layout</h3>
 <!-- /wp:heading -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-gallery"} -->
 <div class="wp-block-columns gk-gallery"><!-- wp:column -->
@@ -83,7 +83,7 @@
 </div>
 <!-- /wp:columns -->
 <!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Two car layout</h3>
+<h3 class="wp-block-heading">Two Car Layout</h3>
 <!-- /wp:heading -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-gallery"} -->
 <div class="wp-block-columns gk-gallery"><!-- wp:column -->
@@ -113,7 +113,7 @@
 </div>
 <!-- /wp:columns -->
 <!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Tall and vaulted ceilings</h3>
+<h3 class="wp-block-heading">Tall and Vaulted Ceilings</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>We accommodate all ceiling heights, including vaulted and high ceilings.</p>
@@ -140,7 +140,7 @@
 </div>
 <!-- /wp:columns -->
 <!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Recent installs</h3>
+<h3 class="wp-block-heading">Recent Installs</h3>
 <!-- /wp:heading -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-gallery"} -->
 <div class="wp-block-columns gk-gallery"><!-- wp:column -->
@@ -158,7 +158,7 @@
 </div>
 <!-- /wp:columns -->
 <!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Sizes available</h3>
+<h3 class="wp-block-heading">Sizes Available</h3>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gk-chips gk-chips--light","layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"0.6rem"}}} -->
 <div class="wp-block-group gk-chips gk-chips--light"><!-- wp:paragraph {"className": "gk-chip"} -->

@@ -19,17 +19,17 @@ $groups = array(
 		array( '01', 'Garage Doors', 'Repair, replacement and new installation, from a team that already knows your garage.', '/garage-door-installation-repairs' ),
 		array( '02', 'Garage Screens', 'Open the door for fresh air and keep the bugs out.', '/garage-screens' ),
 	),
-	'Also offering' => array(
+	'Also Offering' => array(
 		array( '01', 'Full Garage Renovation', 'General contractor services: one crew, one plan and one written price for the whole garage.', '/full-garage-renovation' ),
 	),
 );
 ?>
 <!-- wp:group {"align":"full","backgroundColor":"black","textColor":"white","className":"gk-section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-white-color has-black-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"className":"gk-eyebrow","textColor":"amber"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Our solutions</p>
+<p class="gk-eyebrow has-amber-color has-text-color">Our Solutions</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"textColor":"white"} -->
-<h2 class="wp-block-heading has-white-color has-text-color">Everything your garage needs, from storage to garage doors</h2>
+<h2 class="wp-block-heading has-white-color has-text-color">Everything Your Garage Needs, From Storage to Garage Doors</h2>
 <!-- /wp:heading -->
 <?php foreach ( $groups as $group_title => $cards ) : ?>
 <!-- wp:heading {"level":3,"textColor":"amber"} -->
