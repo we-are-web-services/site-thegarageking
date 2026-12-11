@@ -3,6 +3,39 @@
  * The Garage King block theme.
  */
 
+// Logo: Justin's crown "G" mark (traced to a vector from his logo files, assets/images/logo/gk-mark.svg) with the name and
+// tagline as live text in the site's own fonts. Variants follow his logo set: "mid" (text centred on the mark), "top",
+// "bottom" (text aligned to the top or bottom of the mark), "text" (no mark) and "mark" (the G alone).
+function gk_logo( $variant = 'mid', $tagline = true ) {
+	$variant = in_array( $variant, array( 'mid', 'top', 'bottom', 'text', 'mark' ), true ) ? $variant : 'mid';
+	$svg     = '';
+	if ( 'text' !== $variant ) {
+		$file = get_theme_file_path( 'assets/images/logo/gk-mark.svg' );
+		$svg  = file_exists( $file ) ? preg_replace( '/<svg /', '<svg class="gk-logo__mark" aria-hidden="true" focusable="false" ', trim( file_get_contents( $file ) ), 1 ) : '';
+		$svg  = preg_replace( '/ role="img" aria-label="[^"]*"/', '', $svg );
+	}
+	$html  = '<a class="gk-logo gk-logo--' . esc_attr( $variant ) . '" href="' . esc_url( home_url( '/' ) ) . '" aria-label="' . esc_attr( get_bloginfo( 'name' ) ) . ' home">' . $svg;
+	if ( 'mark' !== $variant ) {
+		$html .= '<span class="gk-logo__text"><span class="gk-logo__name">The Garage King</span>';
+		if ( $tagline ) {
+			$html .= '<span class="gk-logo__rule"><span class="gk-logo__bar"></span><span class="gk-logo__tag">Your Leader in Organization</span></span>';
+		}
+		$html .= '</span>';
+	}
+	return $html . '</a>';
+}
+add_shortcode( 'gk_logo', function ( $atts ) {
+	$atts = shortcode_atts( array( 'variant' => 'mid', 'tagline' => 'yes' ), $atts, 'gk_logo' );
+	return gk_logo( $atts['variant'], 'no' !== $atts['tagline'] );
+} );
+
+// Browser-tab icon: the crown G, unless a Site Icon is set in the dashboard.
+add_action( 'wp_head', function () {
+	if ( ! has_site_icon() ) {
+		echo '<link rel="icon" type="image/svg+xml" href="' . esc_url( get_theme_file_uri( 'assets/images/logo/gk-mark.svg' ) ) . '">' . "\n";
+	}
+}, 1 );
+
 // Photos that used to be linked from the client's current public site now live in the theme (assets/images/old-site, resized),
 // so they keep working when the old site is replaced. Falls back to the old address only for a file that is not in the theme.
 function gk_placeholder( $path ) {

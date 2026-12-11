@@ -111,6 +111,24 @@
 
 .gk-anchor { scroll-margin-top: 7rem; }
 
+/* Logo lockup (see gk_logo() in functions.php). Sized by font-size: change --gk-logo-size on a wrapper to scale it. */
+.gk-logo { --s: var(--gk-logo-size, 1.45rem); display: inline-flex; align-items: center; gap: calc(var(--s) * 0.7); color: #fff; text-decoration: none; line-height: 1; }
+.gk-logo--top { align-items: flex-start; }
+.gk-logo--bottom { align-items: flex-end; }
+.gk-logo__mark { flex: none; height: calc(var(--s) * 2.5); width: auto; border-radius: calc(var(--s) * 0.18); box-shadow: 0 0 0 1px #2d2d2d; }
+.gk-logo__mark path { fill: var(--gk-amber); }
+.gk-logo__text { display: flex; flex-direction: column; gap: calc(var(--s) * 0.28); }
+.gk-logo--top .gk-logo__text { padding-top: calc(var(--s) * 0.05); }
+.gk-logo--bottom .gk-logo__text { padding-bottom: calc(var(--s) * 0.05); }
+.gk-logo__name { font-family: var(--wp--preset--font-family--poppins), Poppins, 'Helvetica Neue', Arial, sans-serif; font-style: italic; font-weight: 800; text-transform: uppercase; font-size: var(--s); letter-spacing: 0.02em; white-space: nowrap; }
+.gk-logo__rule { display: flex; align-items: center; gap: calc(var(--s) * 0.3); }
+.gk-logo__bar { flex: 1 1 auto; min-width: calc(var(--s) * 1.5); height: calc(var(--s) * 0.34); background: var(--gk-amber); }
+.gk-logo__tag { font-family: var(--wp--preset--font-family--inter), Inter, system-ui, sans-serif; font-size: calc(var(--s) * 0.44); font-weight: 500; letter-spacing: 0.01em; white-space: nowrap; }
+.gk-logo--onlight { color: #0b0b0b; }
+.gk-logo:hover .gk-logo__name { color: var(--gk-amber); }
+.gk-logo--text .gk-logo__text { gap: calc(var(--s) * 0.35); }
+@media (max-width: 600px) { .gk-header .gk-logo { --gk-logo-size: 1rem; } .gk-header .gk-logo__rule { display: none; } .gk-header .gk-logo__mark { height: calc(var(--s) * 2.6); } }
+
 /* Keep the header on one row on laptop widths */
 @media (min-width: 782px) and (max-width: 1400px) {
 	.gk-header__bar { flex-wrap: nowrap; gap: 1rem; padding-left: 1.25rem !important; padding-right: 1.25rem !important; }
