@@ -116,7 +116,13 @@
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
-<!-- wp:column {"className":"gk-card"} -->
+</div>
+<!-- /wp:columns -->
+<!-- wp:heading {"level": 3, "textColor": "amber"} -->
+<h3 class="wp-block-heading has-amber-color has-text-color">Also Offering</h3>
+<!-- /wp:heading -->
+<!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
+<div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-exhaust-fans">Garage Climate Control</a></h3>
 <!-- /wp:heading -->
@@ -128,13 +134,7 @@
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
-</div>
-<!-- /wp:columns -->
-<!-- wp:heading {"level": 3, "textColor": "amber"} -->
-<h3 class="wp-block-heading has-amber-color has-text-color">Garage Doors</h3>
-<!-- /wp:heading -->
-<!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
-<div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
+<!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-door-installation-repairs">Garage Doors</a></h3>
 <!-- /wp:heading -->
@@ -158,13 +158,7 @@
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
-</div>
-<!-- /wp:columns -->
-<!-- wp:heading {"level": 3, "textColor": "amber"} -->
-<h3 class="wp-block-heading has-amber-color has-text-color">Also Offering</h3>
-<!-- /wp:heading -->
-<!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
-<div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
+<!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/full-garage-renovation">Full Garage Renovation</a></h3>
 <!-- /wp:heading -->

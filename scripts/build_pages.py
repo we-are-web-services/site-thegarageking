@@ -492,13 +492,12 @@ body += grp(hd(2, "Starting Prices", color="white")
                         start_card("Steel Cabinets", "Deluxe Package $8,380", "Custom quotes also available", "/steel-cabinets")])
             + card_row([start_card("Garage Floors", "Starting at $7 per Sq Ft", "A one car garage is about 250 square feet.", "/garage-floor-coatings"),
                         start_card("Motorized Attic Lifts", "Custom Quote", "Book a consultation for a written price.", "/lifts"),
-                        start_card("Motorized Attic Stairs", "Custom Quote", "Book a consultation for a written price.", "/attic-stairs"),
-                        start_card("Garage Climate Control", "Starting at $3,380", "Two car garage, thermostat controlled", "/garage-exhaust-fans")])
-            + group_head("Garage Doors")
-            + card_row([start_card("Garage Doors", "Custom Quote", "Repair, replacement and new installation", "/garage-door-installation-repairs"),
-                        start_card("Garage Screens", "Custom Quote", "Book a consultation for a written price.", "/garage-screens")])
+                        start_card("Motorized Attic Stairs", "Custom Quote", "Book a consultation for a written price.", "/attic-stairs")])
             + group_head("Also Offering")
-            + card_row([start_card("Full Garage Renovation", "Custom Quote", "General contractor services for the whole garage", "/full-garage-renovation")]),
+            + card_row([start_card("Garage Climate Control", "Starting at $3,380", "Two car garage, thermostat controlled", "/garage-exhaust-fans"),
+                        start_card("Garage Doors", "Custom Quote", "Repair, replacement and new installation", "/garage-door-installation-repairs"),
+                        start_card("Garage Screens", "Custom Quote", "Book a consultation for a written price.", "/garage-screens"),
+                        start_card("Full Garage Renovation", "Custom Quote", "General contractor services for the whole garage", "/full-garage-renovation")]),
             bg="ink", color="white")
 body += grp(hd(2, "Estimate Your Project", align="center") + pa("Add the products you are thinking about and see an estimate at regular prices.", align="center")
             + FIN_LINKS + calc_block() + FIN_LINKS

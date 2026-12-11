@@ -13,14 +13,12 @@ $groups = array(
 		array( '05', 'Garage Floors', 'A finished floor that looks like a showroom.', '/garage-floor-coatings' ),
 		array( '06', 'Motorized Attic Lifts', 'Bring your storage down from the attic at the press of a button.', '/lifts' ),
 		array( '07', 'Motorized Attic Stairs', 'Safe, easy access to the attic, without a ladder.', '/attic-stairs' ),
-		array( '08', 'Garage Climate Control', 'Cool the garage down so you can actually use it.', '/garage-exhaust-fans' ),
-	),
-	'Garage Doors' => array(
-		array( '01', 'Garage Doors', 'Repair, replacement and new installation, from a team that already knows your garage.', '/garage-door-installation-repairs' ),
-		array( '02', 'Garage Screens', 'Open the door for fresh air and keep the bugs out.', '/garage-screens' ),
 	),
 	'Also Offering' => array(
-		array( '01', 'Full Garage Renovation', 'General contractor services: one crew, one plan and one written price for the whole garage.', '/full-garage-renovation' ),
+		array( '01', 'Garage Climate Control', 'Cool the garage down so you can actually use it.', '/garage-exhaust-fans' ),
+		array( '02', 'Garage Doors', 'Repair, replacement and new installation, from a team that already knows your garage.', '/garage-door-installation-repairs' ),
+		array( '03', 'Garage Screens', 'Open the door for fresh air and keep the bugs out.', '/garage-screens' ),
+		array( '04', 'Full Garage Renovation', 'General contractor services: one crew, one plan and one written price for the whole garage.', '/full-garage-renovation' ),
 	),
 );
 ?>
