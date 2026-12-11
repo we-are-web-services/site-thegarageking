@@ -34,7 +34,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/motorized-overhead-racks">Motorized Overhead Storage</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Press a button and the platform lowers to you</p>
+<p class="has-muted-color has-text-color">Press a button and the platform lowers to you.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Starting at $4,600</p>
@@ -46,7 +46,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/overhead-racks">Fixed Overhead Storage</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Nine sizes, for all ceiling heights</p>
+<p class="has-muted-color has-text-color">Nine sizes, for all ceiling heights.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Starting at $1,480</p>
@@ -58,7 +58,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/slatwall">Slatwall</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Four 12″ × 96″ panels per case</p>
+<p class="has-muted-color has-text-color">Four 12″ × 96″ panels per case.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Starting at $1,480 per case</p>
@@ -70,7 +70,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/steel-cabinets">Steel Cabinets</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Custom quotes also available</p>
+<p class="has-muted-color has-text-color">Custom quotes also available.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Deluxe Package $8,380</p>
@@ -85,7 +85,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-floor-coatings">Garage Floors</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">A one car garage is about 250 square feet</p>
+<p class="has-muted-color has-text-color">A one car garage is about 250 square feet.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Starting at $7 per sq ft</p>
@@ -97,7 +97,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/lifts">Motorized Attic Lifts</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Book a consultation for a written price</p>
+<p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
@@ -109,7 +109,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/attic-stairs">Motorized Attic Stairs</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Book a consultation for a written price</p>
+<p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
@@ -121,7 +121,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-exhaust-fans">Garage Climate Control</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Two car garage, thermostat controlled</p>
+<p class="has-muted-color has-text-color">Two car garage, thermostat controlled.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Starting at $3,380</p>
@@ -139,7 +139,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-door-installation-repairs">Garage Doors</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Repair, replacement and new installation</p>
+<p class="has-muted-color has-text-color">Repair, replacement and new installation.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
@@ -151,7 +151,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/garage-screens">Garage Screens</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Book a consultation for a written price</p>
+<p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
@@ -169,7 +169,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color"><a href="/full-garage-renovation">Full Garage Renovation</a></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">General contractor services for the whole garage</p>
+<p class="has-muted-color has-text-color">General contractor services for the whole garage.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
