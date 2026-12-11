@@ -50,7 +50,7 @@
 <li>No ladder, no lifting heavy bins overhead</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>A short captioned demo video will go here</li>
+<li>Backed by our workmanship guarantee and product warranty</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

@@ -465,19 +465,19 @@ def group_head(title):
 body += grp(hd(2, "Starting prices", color="white")
             + pa("Regular prices for a conventional garage, professional installation included.", "muted")
             + group_head("Garage Storage")
-            + card_row([start_card("Motorized Overhead Storage", "Starting at $4,600", "Press a button and the platform lowers to you.", "/motorized-overhead-racks"),
-                        start_card("Fixed Overhead Storage", "Starting at $1,480", "Nine sizes, for all ceiling heights.", "/overhead-racks"),
-                        start_card("Slatwall", "Starting at $1,480 per case", "Four 12\u2033 \u00d7 96\u2033 panels per case.", "/slatwall"),
-                        start_card("Steel Cabinets", "Deluxe Package $8,380", "Custom quotes also available.", "/steel-cabinets")])
-            + card_row([start_card("Garage Floors", "Starting at $7 per sq ft", "A one car garage is about 250 square feet.", "/garage-floor-coatings"),
-                        start_card("Motorized Attic Lifts", "Custom Quote", "Book a consultation for a written price.", "/lifts"),
-                        start_card("Motorized Attic Stairs", "Custom Quote", "Book a consultation for a written price.", "/attic-stairs"),
-                        start_card("Garage Climate Control", "Starting at $3,380", "Two car garage, thermostat controlled.", "/garage-exhaust-fans")])
+            + card_row([start_card("Motorized Overhead Storage", "Starting at $4,600", "Press a button and the platform lowers to you", "/motorized-overhead-racks"),
+                        start_card("Fixed Overhead Storage", "Starting at $1,480", "Nine sizes, for all ceiling heights", "/overhead-racks"),
+                        start_card("Slatwall", "Starting at $1,480 per case", "Four 12\u2033 \u00d7 96\u2033 panels per case", "/slatwall"),
+                        start_card("Steel Cabinets", "Deluxe Package $8,380", "Custom quotes also available", "/steel-cabinets")])
+            + card_row([start_card("Garage Floors", "Starting at $7 per sq ft", "A one car garage is about 250 square feet", "/garage-floor-coatings"),
+                        start_card("Motorized Attic Lifts", "Custom Quote", "Book a consultation for a written price", "/lifts"),
+                        start_card("Motorized Attic Stairs", "Custom Quote", "Book a consultation for a written price", "/attic-stairs"),
+                        start_card("Garage Climate Control", "Starting at $3,380", "Two car garage, thermostat controlled", "/garage-exhaust-fans")])
             + group_head("Garage Doors")
-            + card_row([start_card("Garage Doors", "Custom Quote", "Repair, replacement and new installation.", "/garage-door-installation-repairs"),
-                        start_card("Garage Screens", "Custom Quote", "Book a consultation for a written price.", "/garage-screens")])
+            + card_row([start_card("Garage Doors", "Custom Quote", "Repair, replacement and new installation", "/garage-door-installation-repairs"),
+                        start_card("Garage Screens", "Custom Quote", "Book a consultation for a written price", "/garage-screens")])
             + group_head("Also offering")
-            + card_row([start_card("Full Garage Renovation", "Custom Quote", "General contractor services for the whole garage.", "/full-garage-renovation")]),
+            + card_row([start_card("Full Garage Renovation", "Custom Quote", "General contractor services for the whole garage", "/full-garage-renovation")]),
             bg="ink", color="white")
 body += grp(hd(2, "Estimate your project", align="center") + pa("Add the products you are thinking about and see an estimate at regular prices.", align="center")
             + FIN_LINKS + calc_block() + FIN_LINKS
@@ -687,7 +687,7 @@ def simple_product(slug, title, eyebrow, lead, paras, bullets, img, pics=None, p
 simple_product("page-motorized", "Motorized Overhead Storage", "Automated overhead storage solution", "Press a button, the platform lowers to you.",
                ["Are you in need of garage storage space but want to avoid having to climb up a ladder? Our automated, remote-controlled storage solution systems allow you to effortlessly lower the platform with the simple press of a button.",
                 "This feature makes it easy for you to load or unload the storage rack and safely return it to the ceiling where it will be out of the way."],
-               ["Wireless remote with keyed lockout", "Super duty seat belt webbing with 1,500 lb. break strength per corner", "Four-point outside corner lift system for platform stability", "No ladder, no lifting heavy bins overhead", "A short captioned demo video will go here"],
+               ["Wireless remote with keyed lockout", "Super duty seat belt webbing with 1,500 lb. break strength per corner", "Four-point outside corner lift system for platform stability", "No ladder, no lifting heavy bins overhead", "Backed by our workmanship guarantee and product warranty"],
                UP + "2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg",
                pics=[("motorized-rack-net-long.jpg", "A motorized overhead rack with a safety net, lowered in a garage"),
                      ("motorized-racks-pair-white.jpg", "Two white motorized overhead racks above a garage"),
