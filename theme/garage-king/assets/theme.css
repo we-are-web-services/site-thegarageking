@@ -30,6 +30,9 @@
 .gk-rating { margin: 0; font-size: 0.9rem; }
 .gk-rating strong { color: var(--gk-amber); }
 
+/* Side spacing on phones and tablets: full-width sections keep their text off the screen edge */
+.wp-block-group.alignfull:not(.gk-header__bar):not(.gk-trust):not(.gk-hero__details) { padding-left: clamp(1.25rem, 5vw, 2.5rem); padding-right: clamp(1.25rem, 5vw, 2.5rem); }
+
 /* Trust bar */
 .gk-trust p { margin: 0; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; }
 .gk-trust { justify-content: center !important; text-align: center; gap: 0 !important; }
