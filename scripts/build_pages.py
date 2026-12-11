@@ -144,9 +144,9 @@ TOP_FOCUS = ' style="object-position:50% 30%"'
 
 def page_hero(title, eyebrow, lead, img):
     inner = ((pa(eyebrow, "amber", cls="gk-eyebrow") if eyebrow else "") + hd(1, title, "white") + (pa(lead, "muted", size="medium") if lead else ""))
-    return (f'<!-- wp:cover {{"url":"{ea(img)}","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh",'
+    return (f'<!-- wp:cover {{"url":"{ea(img)}","dimRatio":72,"overlayColor":"black","minHeight":50,"minHeightUnit":"vh",'
             f'"contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{{"type":"constrained"}}}} -->\n'
-            f'<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh">'
+            f'<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:50vh">'
             f'<span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span>'
             f'<img class="wp-block-cover__image-background" alt="" src="{ea(img)}" data-object-fit="cover"{TOP_FOCUS if "IMG_4456" in img else (TOP_FOCUS.replace("30%", "42%") if "IMG_4462" in img else (TOP_FOCUS.replace("30%", "78%") if "steel-cabinets-workbench" in img else ""))}/>'
             f'<div class="wp-block-cover__inner-container">{inner}</div></div>\n<!-- /wp:cover -->\n')
@@ -620,7 +620,6 @@ def privacy_blocks(blocks):
 
 
 body = (page_hero("Privacy Policy", "Legal", "", UP + "2021/04/Copy-of-20170623_122354-scaled.jpg")
-        .replace("min-height:46vh", "min-height:28vh").replace('"minHeight":46', '"minHeight":28')
         + grp(privacy_blocks(priv), width="820px"))
 write("page-privacy", "Privacy policy page", body)
 
@@ -650,12 +649,12 @@ FAQ = [("How are you different from other companies that offer the same products
        ("How do I know if my garage door needs repair or replacement?", "A door that is noisy, off its track, slow to open or uneven is often a repair. An older, damaged or badly worn door is often better replaced. We will look at it with you and give a written price either way."),
        ("Can you add a garage door to my storage or renovation project?", "Yes. A garage door is part of a complete garage renovation, so we can plan it together with your storage, cabinets and floor."),
        ("How do I get a price?", "Our regular pricing is on the Pricing page. For a plan and written price for your garage, complete our contact form and book a free consultation, by phone or video.")]
-body = page_hero("Frequently Asked Questions", "FAQ", "", "gk-local:slatwall-whitewood-hooks.jpg").replace("min-height:46vh", "min-height:30vh").replace('"minHeight":46', '"minHeight":30')
+body = page_hero("Frequently Asked Questions", "FAQ", "", "gk-local:slatwall-whitewood-hooks.jpg")
 body += grp("".join(details(q, a) for q, a in FAQ), width="820px")
 body += pattern("cta-band")
 write("page-faq", "FAQ page", body)
 
-body = page_hero("About The Garage King", "Family Owned and Operated Since 2004", "", UP + "2021/04/20101129-IMG_4462-1-scaled.jpg").replace("min-height:46vh", "min-height:36vh").replace('"minHeight":46', '"minHeight":36')
+body = page_hero("About The Garage King", "Family Owned and Operated Since 2004", "", UP + "2021/04/20101129-IMG_4462-1-scaled.jpg")
 body += grp(cols([
     hd(2, "Independent, Not a Franchise") + pa(POSITION)
     + pa("We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and cabinets to floors, garage doors and a full renovation.")
@@ -672,7 +671,7 @@ body = page_hero("Service Areas", "Greater Austin and Greater San Antonio", SERV
 body += pattern("service-area") + cta()
 write("page-service-areas", "Service areas page", body)
 
-body = page_hero("Book a Free Design Consultation", "Step 1 of 2", "Tell us about your garage. After you submit, you pick a time for your free consultation, by phone or video.", "gk-local:slatwall-graphite-panel.jpg").replace("min-height:46vh", "min-height:34vh").replace('"minHeight":46', '"minHeight":34')
+body = page_hero("Book a Free Design Consultation", "Step 1 of 2", "Tell us about your garage. After you submit, you pick a time for your free consultation, by phone or video.", "gk-local:slatwall-graphite-panel.jpg")
 body += grp(cols([
     hd(2, "Your Details") + "<!-- wp:shortcode -->\n[gk_quote_form source=\"quote\"]\n<!-- /wp:shortcode -->\n",
     hd(2, "What Happens Next")
@@ -914,7 +913,6 @@ TERMS = [("h", "Terms of Use"),
  ("h", "Contact"),
  ("p", "The Garage King LLC, info@thegarageking.com, 844-694-5464.")]
 body = (page_hero("Terms of Use and SMS Terms", "Legal", "", UP + "2021/04/20190227_141618-scaled.jpg")
-        .replace("min-height:46vh", "min-height:28vh").replace('"minHeight":46', '"minHeight":28')
         + grp(draft_note("These are standard website terms and text-message terms, written as a draft. This is not legal advice. Justin (or his attorney) must review and approve them before launch.",
                          ["Confirm The Garage King LLC is the right legal name and Texas the right governing law", "Confirm the business sends the text messages described (appointment confirmations)",
                           "Confirm the statement that mobile numbers are not shared with third parties for their marketing", "Add the last-updated date once approved"])
