@@ -48,8 +48,8 @@ function gk_placeholder( $path ) {
 }
 
 add_action( 'wp_enqueue_scripts', function () {
-	wp_enqueue_style( 'gk-fonts', get_theme_file_uri( 'assets/fonts/fonts.css' ), array(), wp_get_theme()->get( 'Version' ) );
-	wp_enqueue_style( 'garage-king', get_theme_file_uri( 'assets/theme.css' ), array(), wp_get_theme()->get( 'Version' ) );
+	wp_enqueue_style( 'gk-fonts', get_theme_file_uri( 'assets/fonts/fonts.css' ), array(), filemtime( get_theme_file_path( 'assets/fonts/fonts.css' ) ) );
+	wp_enqueue_style( 'garage-king', get_theme_file_uri( 'assets/theme.css' ), array(), filemtime( get_theme_file_path( 'assets/theme.css' ) ) );
 	wp_enqueue_script( 'gk-carousel', get_theme_file_uri( 'assets/carousel.js' ), array(), wp_get_theme()->get( 'Version' ), true );
 	wp_enqueue_script( 'gk-calc', get_theme_file_uri( 'assets/calc.js' ), array(), wp_get_theme()->get( 'Version' ), true );
 	if ( gk_popup_enabled() ) {
