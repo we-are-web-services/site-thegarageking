@@ -32,6 +32,10 @@
     },
     {
       "step": "mkdir",
+      "path": "/wordpress/wp-content/themes/garage-king/assets/images/logo"
+    },
+    {
+      "step": "mkdir",
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03"
     },
     {
@@ -71,7 +75,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/before-after.js",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/before-after.js"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/before-after.js"
       }
     },
     {
@@ -79,7 +83,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/calc.js",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/calc.js"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/calc.js"
       }
     },
     {
@@ -87,7 +91,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/carousel.js",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/carousel.js"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/carousel.js"
       }
     },
     {
@@ -95,7 +99,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/fonts/fonts.css",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/fonts/fonts.css"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/fonts/fonts.css"
       }
     },
     {
@@ -103,7 +107,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/fonts/inter-normal-400.woff2",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/fonts/inter-normal-400.woff2"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/fonts/inter-normal-400.woff2"
       }
     },
     {
@@ -111,7 +115,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/fonts/poppins-italic-700.woff2",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/fonts/poppins-italic-700.woff2"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/fonts/poppins-italic-700.woff2"
       }
     },
     {
@@ -119,7 +123,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/fonts/poppins-italic-800.woff2",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/fonts/poppins-italic-800.woff2"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/fonts/poppins-italic-800.woff2"
       }
     },
     {
@@ -127,7 +131,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/garage-complete-1.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/garage-complete-1.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/garage-complete-1.jpg"
       }
     },
     {
@@ -135,7 +139,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/garage-complete-2.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/garage-complete-2.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/garage-complete-2.jpg"
       }
     },
     {
@@ -143,7 +147,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/garage-complete-3.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/garage-complete-3.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/garage-complete-3.jpg"
       }
     },
     {
@@ -151,7 +155,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/garage-complete-4.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/garage-complete-4.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/garage-complete-4.jpg"
       }
     },
     {
@@ -159,7 +163,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/garage-door-vent-closeup.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/garage-door-vent-closeup.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/garage-door-vent-closeup.jpg"
       }
     },
     {
@@ -167,7 +171,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/garage-door-vent-inside.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/garage-door-vent-inside.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/garage-door-vent-inside.jpg"
       }
     },
     {
@@ -175,7 +179,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/garage-door-vent-louver.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/garage-door-vent-louver.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/garage-door-vent-louver.jpg"
       }
     },
     {
@@ -183,7 +187,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/garage-door-vents-stone.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/garage-door-vents-stone.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/garage-door-vents-stone.jpg"
       }
     },
     {
@@ -191,7 +195,15 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/hero-justin-workbench.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/hero-justin-workbench.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/hero-justin-workbench.jpg"
+      }
+    },
+    {
+      "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/garage-king/assets/images/logo/gk-mark.svg",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/logo/gk-mark.svg"
       }
     },
     {
@@ -199,7 +211,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/motorized-rack-lowered.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/motorized-rack-lowered.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/motorized-rack-lowered.jpg"
       }
     },
     {
@@ -207,7 +219,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/motorized-rack-net-closeup.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/motorized-rack-net-closeup.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/motorized-rack-net-closeup.jpg"
       }
     },
     {
@@ -215,7 +227,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/motorized-rack-net-long.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/motorized-rack-net-long.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/motorized-rack-net-long.jpg"
       }
     },
     {
@@ -223,7 +235,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/motorized-racks-pair-dark.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/motorized-racks-pair-dark.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/motorized-racks-pair-dark.jpg"
       }
     },
     {
@@ -231,7 +243,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/motorized-racks-pair-white.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/motorized-racks-pair-white.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/motorized-racks-pair-white.jpg"
       }
     },
     {
@@ -239,7 +251,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/motorized-two-racks-dark.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/motorized-two-racks-dark.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/motorized-two-racks-dark.jpg"
       }
     },
     {
@@ -247,7 +259,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-One-Care-Layout-351x247.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-One-Care-Layout-351x247.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-One-Care-Layout-351x247.jpg"
       }
     },
     {
@@ -255,7 +267,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg"
       }
     },
     {
@@ -263,7 +275,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-Image.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-Image.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-Image.jpg"
       }
     },
     {
@@ -271,7 +283,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Overhead-Garage-Storage-Racks.jpg"
       }
     },
     {
@@ -279,7 +291,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Overhead-Racks-One-Car-Garage-Layout-High-Ceiling.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Overhead-Racks-One-Car-Garage-Layout-High-Ceiling.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Overhead-Racks-One-Car-Garage-Layout-High-Ceiling.jpg"
       }
     },
     {
@@ -287,7 +299,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Overhead-Racks-One-Car-Garage-Layout.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Overhead-Racks-One-Car-Garage-Layout.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Overhead-Racks-One-Car-Garage-Layout.jpg"
       }
     },
     {
@@ -295,7 +307,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Overhead-Racks-Two-Car-Garage-Layout-High-Ceilings.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Overhead-Racks-Two-Car-Garage-Layout-High-Ceilings.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Overhead-Racks-Two-Car-Garage-Layout-High-Ceilings.jpg"
       }
     },
     {
@@ -303,7 +315,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Overhead-Racks-Two-Car-Garage-Layout.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Overhead-Racks-Two-Car-Garage-Layout.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Overhead-Racks-Two-Car-Garage-Layout.jpg"
       }
     },
     {
@@ -311,7 +323,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA010394.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA010394.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA010394.jpg"
       }
     },
     {
@@ -319,7 +331,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020395.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020395.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020395.jpg"
       }
     },
     {
@@ -327,7 +339,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020396.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020396.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020396.jpg"
       }
     },
     {
@@ -335,7 +347,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020397.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020397.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020397.jpg"
       }
     },
     {
@@ -343,7 +355,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020398.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020398.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020398.jpg"
       }
     },
     {
@@ -351,7 +363,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020399.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020399.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020399.jpg"
       }
     },
     {
@@ -359,7 +371,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020401.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020401.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020401.jpg"
       }
     },
     {
@@ -367,7 +379,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020402.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020402.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020402.jpg"
       }
     },
     {
@@ -375,7 +387,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020403.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020403.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020403.jpg"
       }
     },
     {
@@ -383,7 +395,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020404.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020404.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020404.jpg"
       }
     },
     {
@@ -391,7 +403,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020405.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020405.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020405.jpg"
       }
     },
     {
@@ -399,7 +411,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020406.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020406.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020406.jpg"
       }
     },
     {
@@ -407,7 +419,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020408.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020408.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020408.jpg"
       }
     },
     {
@@ -415,7 +427,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020409.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020409.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020409.jpg"
       }
     },
     {
@@ -423,7 +435,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/PA020410.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/PA020410.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/PA020410.jpg"
       }
     },
     {
@@ -431,7 +443,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg"
       }
     },
     {
@@ -439,7 +451,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-King-621x1000.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-King-621x1000.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-King-621x1000.jpg"
       }
     },
     {
@@ -447,7 +459,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-King-882x563.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-King-882x563.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-King-882x563.jpg"
       }
     },
     {
@@ -455,7 +467,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-Panels-433x149.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-Panels-433x149.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/Slatwall-Garage-Panels-433x149.jpg"
       }
     },
     {
@@ -463,7 +475,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2012/03/The-Garage-King-Better-Business-Bureau-Accredited-A-Plus-Rating-191x60.png",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2012/03/The-Garage-King-Better-Business-Bureau-Accredited-A-Plus-Rating-191x60.png"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2012/03/The-Garage-King-Better-Business-Bureau-Accredited-A-Plus-Rating-191x60.png"
       }
     },
     {
@@ -471,7 +483,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2013/01/12-slatwall.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2013/01/12-slatwall.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2013/01/12-slatwall.jpg"
       }
     },
     {
@@ -479,7 +491,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2013/01/slatwall.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2013/01/slatwall.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2013/01/slatwall.jpg"
       }
     },
     {
@@ -487,7 +499,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2013/03/seal.png",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2013/03/seal.png"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2013/03/seal.png"
       }
     },
     {
@@ -495,7 +507,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2017/07/Garage-Organization-Garage-King-1.png",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2017/07/Garage-Organization-Garage-King-1.png"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2017/07/Garage-Organization-Garage-King-1.png"
       }
     },
     {
@@ -503,7 +515,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20101129-IMG_4456-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20101129-IMG_4456-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20101129-IMG_4456-scaled.jpg"
       }
     },
     {
@@ -511,7 +523,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20101129-IMG_4462-1-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20101129-IMG_4462-1-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20101129-IMG_4462-1-scaled.jpg"
       }
     },
     {
@@ -519,7 +531,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20101129-IMG_4491-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20101129-IMG_4491-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20101129-IMG_4491-scaled.jpg"
       }
     },
     {
@@ -527,7 +539,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20170303_180905-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20170303_180905-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20170303_180905-scaled.jpg"
       }
     },
     {
@@ -535,7 +547,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190225_134757-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190225_134757-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190225_134757-scaled.jpg"
       }
     },
     {
@@ -543,7 +555,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190225_134936-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190225_134936-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190225_134936-scaled.jpg"
       }
     },
     {
@@ -551,7 +563,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190225_135004-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190225_135004-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190225_135004-scaled.jpg"
       }
     },
     {
@@ -559,7 +571,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190225_135201-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190225_135201-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190225_135201-scaled.jpg"
       }
     },
     {
@@ -567,7 +579,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190227_103359-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190227_103359-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190227_103359-scaled.jpg"
       }
     },
     {
@@ -575,7 +587,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190227_141618-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190227_141618-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190227_141618-scaled.jpg"
       }
     },
     {
@@ -583,7 +595,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190227_141838-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190227_141838-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190227_141838-scaled.jpg"
       }
     },
     {
@@ -591,7 +603,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190718_125822-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190718_125822-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190718_125822-scaled.jpg"
       }
     },
     {
@@ -599,7 +611,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20190828_134644-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20190828_134644-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20190828_134644-scaled.jpg"
       }
     },
     {
@@ -607,7 +619,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20210212_101134-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20210212_101134-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20210212_101134-scaled.jpg"
       }
     },
     {
@@ -615,7 +627,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/20210329_134101-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/20210329_134101-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/20210329_134101-scaled.jpg"
       }
     },
     {
@@ -623,7 +635,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/Copy-of-20170522_132812-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/Copy-of-20170522_132812-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/Copy-of-20170522_132812-scaled.jpg"
       }
     },
     {
@@ -631,7 +643,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2021/04/Copy-of-20170623_122354-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2021/04/Copy-of-20170623_122354-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2021/04/Copy-of-20170623_122354-scaled.jpg"
       }
     },
     {
@@ -639,7 +651,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2023/01/20220712_175832-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2023/01/20220712_175832-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2023/01/20220712_175832-scaled.jpg"
       }
     },
     {
@@ -647,7 +659,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/old-site/2023/01/20220715_174055-scaled.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/old-site/2023/01/20220715_174055-scaled.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/old-site/2023/01/20220715_174055-scaled.jpg"
       }
     },
     {
@@ -655,7 +667,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/overhead-rack-high-ceiling.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/overhead-rack-high-ceiling.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/overhead-rack-high-ceiling.jpg"
       }
     },
     {
@@ -663,7 +675,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/overhead-rack-slatwall-door.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/overhead-rack-slatwall-door.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/overhead-rack-slatwall-door.jpg"
       }
     },
     {
@@ -671,7 +683,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/overhead-rack-vaulted-ceiling-2.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/overhead-rack-vaulted-ceiling-2.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/overhead-rack-vaulted-ceiling-2.jpg"
       }
     },
     {
@@ -679,7 +691,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/overhead-rack-vaulted-ceiling.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/overhead-rack-vaulted-ceiling.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/overhead-rack-vaulted-ceiling.jpg"
       }
     },
     {
@@ -687,7 +699,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/overhead-racks-long-run.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/overhead-racks-long-run.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/overhead-racks-long-run.jpg"
       }
     },
     {
@@ -695,7 +707,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/overhead-racks-two-car.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/overhead-racks-two-car.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/overhead-racks-two-car.jpg"
       }
     },
     {
@@ -703,7 +715,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/sample-after-slatwall.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/sample-after-slatwall.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/sample-after-slatwall.jpg"
       }
     },
     {
@@ -711,7 +723,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/sample-before-slatwall.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/sample-before-slatwall.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/sample-before-slatwall.jpg"
       }
     },
     {
@@ -719,7 +731,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/slatwall-barnwood-hooks.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/slatwall-barnwood-hooks.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/slatwall-barnwood-hooks.jpg"
       }
     },
     {
@@ -727,7 +739,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/slatwall-barnwood-panel.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/slatwall-barnwood-panel.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/slatwall-barnwood-panel.jpg"
       }
     },
     {
@@ -735,7 +747,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/slatwall-graphite-panel.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/slatwall-graphite-panel.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/slatwall-graphite-panel.jpg"
       }
     },
     {
@@ -743,7 +755,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/slatwall-graphite-shelves.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/slatwall-graphite-shelves.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/slatwall-graphite-shelves.jpg"
       }
     },
     {
@@ -751,7 +763,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/slatwall-gray-bike-hooks.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/slatwall-gray-bike-hooks.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/slatwall-gray-bike-hooks.jpg"
       }
     },
     {
@@ -759,7 +771,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/slatwall-gray-panel.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/slatwall-gray-panel.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/slatwall-gray-panel.jpg"
       }
     },
     {
@@ -767,7 +779,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/slatwall-whitewood-hooks.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/slatwall-whitewood-hooks.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/slatwall-whitewood-hooks.jpg"
       }
     },
     {
@@ -775,7 +787,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/slatwall-whitewood-shelves.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/slatwall-whitewood-shelves.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/slatwall-whitewood-shelves.jpg"
       }
     },
     {
@@ -783,7 +795,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/steel-cabinets-bamboo-counter.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/steel-cabinets-bamboo-counter.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/steel-cabinets-bamboo-counter.jpg"
       }
     },
     {
@@ -791,7 +803,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/steel-cabinets-open.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/steel-cabinets-open.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/steel-cabinets-open.jpg"
       }
     },
     {
@@ -799,7 +811,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/steel-cabinets-wall.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/steel-cabinets-wall.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/steel-cabinets-wall.jpg"
       }
     },
     {
@@ -807,7 +819,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/images/steel-cabinets-workbench.jpg",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/images/steel-cabinets-workbench.jpg"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/images/steel-cabinets-workbench.jpg"
       }
     },
     {
@@ -815,7 +827,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/popup.js",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/popup.js"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/popup.js"
       }
     },
     {
@@ -823,7 +835,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/assets/theme.css",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/assets/theme.css"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/assets/theme.css"
       }
     },
     {
@@ -831,7 +843,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/functions.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/functions.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/functions.php"
       }
     },
     {
@@ -839,7 +851,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/parts/footer.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/parts/footer.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/parts/footer.html"
       }
     },
     {
@@ -847,7 +859,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/parts/header-landing.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/parts/header-landing.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/parts/header-landing.html"
       }
     },
     {
@@ -855,7 +867,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/parts/header.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/parts/header.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/parts/header.html"
       }
     },
     {
@@ -863,7 +875,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/cta-band.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/cta-band.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/cta-band.php"
       }
     },
     {
@@ -871,7 +883,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/faq-preview.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/faq-preview.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/faq-preview.php"
       }
     },
     {
@@ -879,7 +891,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/home-hero.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/home-hero.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/home-hero.php"
       }
     },
     {
@@ -887,7 +899,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/how-it-works-preview.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/how-it-works-preview.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/how-it-works-preview.php"
       }
     },
     {
@@ -895,7 +907,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/king-difference.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/king-difference.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/king-difference.php"
       }
     },
     {
@@ -903,7 +915,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/offers-band.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/offers-band.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/offers-band.php"
       }
     },
     {
@@ -911,7 +923,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/packages.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/packages.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/packages.php"
       }
     },
     {
@@ -919,7 +931,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-about.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-about.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-about.php"
       }
     },
     {
@@ -927,7 +939,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-attic-stairs.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-attic-stairs.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-attic-stairs.php"
       }
     },
     {
@@ -935,7 +947,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-channel-landing.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-channel-landing.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-channel-landing.php"
       }
     },
     {
@@ -943,7 +955,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-contact.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-contact.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-contact.php"
       }
     },
     {
@@ -951,7 +963,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-faq.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-faq.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-faq.php"
       }
     },
     {
@@ -959,7 +971,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-floor-coatings.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-floor-coatings.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-floor-coatings.php"
       }
     },
     {
@@ -967,7 +979,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-full-renovation.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-full-renovation.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-full-renovation.php"
       }
     },
     {
@@ -975,7 +987,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-ga.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-ga.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-ga.php"
       }
     },
     {
@@ -983,7 +995,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-gallery.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-gallery.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-gallery.php"
       }
     },
     {
@@ -991,7 +1003,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-garage-doors.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-garage-doors.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-garage-doors.php"
       }
     },
     {
@@ -999,7 +1011,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-garage-screens.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-garage-screens.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-garage-screens.php"
       }
     },
     {
@@ -1007,7 +1019,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-how-it-works.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-how-it-works.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-how-it-works.php"
       }
     },
     {
@@ -1015,7 +1027,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-lifts.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-lifts.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-lifts.php"
       }
     },
     {
@@ -1023,7 +1035,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-motorized.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-motorized.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-motorized.php"
       }
     },
     {
@@ -1031,7 +1043,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-overhead-racks.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-overhead-racks.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-overhead-racks.php"
       }
     },
     {
@@ -1039,7 +1051,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-pricing.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-pricing.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-pricing.php"
       }
     },
     {
@@ -1047,7 +1059,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-privacy.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-privacy.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-privacy.php"
       }
     },
     {
@@ -1055,7 +1067,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-project-stories.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-project-stories.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-project-stories.php"
       }
     },
     {
@@ -1063,7 +1075,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-schedule-quote.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-schedule-quote.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-schedule-quote.php"
       }
     },
     {
@@ -1071,7 +1083,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-service-areas.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-service-areas.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-service-areas.php"
       }
     },
     {
@@ -1079,7 +1091,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-slatwall.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-slatwall.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-slatwall.php"
       }
     },
     {
@@ -1087,7 +1099,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-solutions.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-solutions.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-solutions.php"
       }
     },
     {
@@ -1095,7 +1107,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-steel-cabinets.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-steel-cabinets.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-steel-cabinets.php"
       }
     },
     {
@@ -1103,7 +1115,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-stub.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-stub.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-stub.php"
       }
     },
     {
@@ -1111,7 +1123,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-terms.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-terms.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-terms.php"
       }
     },
     {
@@ -1119,7 +1131,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-testimonials.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-testimonials.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-testimonials.php"
       }
     },
     {
@@ -1127,7 +1139,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-thank-you.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-thank-you.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-thank-you.php"
       }
     },
     {
@@ -1135,7 +1147,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/page-ventilation.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/page-ventilation.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/page-ventilation.php"
       }
     },
     {
@@ -1143,7 +1155,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/projects.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/projects.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/projects.php"
       }
     },
     {
@@ -1151,7 +1163,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/reviews-carousel.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/reviews-carousel.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/reviews-carousel.php"
       }
     },
     {
@@ -1159,7 +1171,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/reviews.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/reviews.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/reviews.php"
       }
     },
     {
@@ -1167,7 +1179,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/service-area.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/service-area.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/service-area.php"
       }
     },
     {
@@ -1175,7 +1187,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/solutions.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/solutions.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/solutions.php"
       }
     },
     {
@@ -1183,7 +1195,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/sound-familiar.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/sound-familiar.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/sound-familiar.php"
       }
     },
     {
@@ -1191,7 +1203,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/trust-bar.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/trust-bar.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/trust-bar.php"
       }
     },
     {
@@ -1199,7 +1211,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/patterns/welcome.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/patterns/welcome.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/welcome.php"
       }
     },
     {
@@ -1207,7 +1219,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/style.css",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/style.css"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/style.css"
       }
     },
     {
@@ -1215,7 +1227,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/templates/404.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/templates/404.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/templates/404.html"
       }
     },
     {
@@ -1223,7 +1235,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/templates/archive.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/templates/archive.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/templates/archive.html"
       }
     },
     {
@@ -1231,7 +1243,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/templates/front-page.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/templates/front-page.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/templates/front-page.html"
       }
     },
     {
@@ -1239,7 +1251,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/templates/index.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/templates/index.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/templates/index.html"
       }
     },
     {
@@ -1247,7 +1259,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/templates/page-landing.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/templates/page-landing.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/templates/page-landing.html"
       }
     },
     {
@@ -1255,7 +1267,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/templates/page.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/templates/page.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/templates/page.html"
       }
     },
     {
@@ -1263,7 +1275,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/templates/single.html",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/templates/single.html"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/templates/single.html"
       }
     },
     {
@@ -1271,7 +1283,7 @@
       "path": "/wordpress/wp-content/themes/garage-king/theme.json",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/theme/garage-king/theme.json"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/theme.json"
       }
     },
     {
@@ -1283,7 +1295,7 @@
       "path": "/wordpress/wp-content/plugins/gk-leads/assets/quote-form.css",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/plugins/gk-leads/assets/quote-form.css"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/plugins/gk-leads/assets/quote-form.css"
       }
     },
     {
@@ -1295,7 +1307,7 @@
       "path": "/wordpress/wp-content/plugins/gk-leads/gk-leads.php",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/plugins/gk-leads/gk-leads.php"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/plugins/gk-leads/gk-leads.php"
       }
     },
     {
@@ -1307,7 +1319,7 @@
       "path": "/wordpress/gk-posts.json",
       "data": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/main/content/posts.json"
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/content/posts.json"
       }
     },
     {
