@@ -18,7 +18,7 @@ function gk_logo( $variant = 'mid', $tagline = true ) {
 	if ( 'mark' !== $variant ) {
 		$html .= '<span class="gk-logo__text"><span class="gk-logo__name">The Garage King</span>';
 		if ( $tagline ) {
-			$html .= '<span class="gk-logo__rule"><span class="gk-logo__bar"></span><span class="gk-logo__tag">Your Garage Organization Authority</span></span>';
+			$html .= '<span class="gk-logo__rule"><span class="gk-logo__bar"></span><span class="gk-logo__tag">Your Garage Authority</span></span>';
 		}
 		$html .= '</span>';
 	}

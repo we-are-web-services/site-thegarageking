@@ -5,7 +5,7 @@
 - **Where it shows:** `gk_logo()` / `[gk_logo variant="mid|top|bottom|text|mark"]` in `functions.php`; "mid" in the header and landing header, "bottom" in the footer, the mark alone as the tab icon (unless a Site Icon is set). Tagline hides on phones. CSS: "Logo lockup" in `assets/theme.css`.
 - **Checked** in Chromium on a static copy with the theme CSS (desktop 1440 and phone 390), not in WordPress. **Look at it in Playground first.**
 - **Before merging:** `blueprint.json` on this branch points at the branch so the preview works; regenerate it for `main` after merge (`python3 scripts/make-blueprint.py we-are-web-services/site-thegarageking main`).
-- **Added 2026-12-11 (later):** tagline "Your Garage Organization Authority"; "luxury" replaced by investment wording; brand sign-off band mid-page on each standard page and Home; Justin's Dec 3 decisions in `docs/site-notes.md`; quality checklist, Rank Math launch plan and Storage vs Garage Doors idea in `docs/follow-ups.md` section H. Ask Justin at the 1 PM meeting: Raynor or Ranier.
+- **Added 2026-12-11 (later):** tagline "Your Garage Authority"; "luxury" replaced by investment wording; brand sign-off band mid-page on each standard page and Home; Justin's Dec 3 decisions in `docs/site-notes.md`; quality checklist, Rank Math launch plan and Storage vs Garage Doors idea in `docs/follow-ups.md` section H. Ask Justin at the 1 PM meeting: Raynor or Ranier.
 - **Not done:** letterhead, stickers and social images are Justin's print files and were not changed; a light-background (dark text) version exists as the `gk-logo--onlight` class but is not used anywhere yet; no PNG/SVG full-lockup export files made.
 
 ## Latest (2026-12-01, Central; read this first)
