@@ -77,12 +77,6 @@
 <!-- /wp:paragraph -->
 <!-- wp:gallery {"linkTo":"none","className":"gk-gallery-grid"} -->
 <figure class="wp-block-gallery has-nested-images columns-default is-cropped gk-gallery-grid"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20170303_180905-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20210212_101134-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
 <figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20101129-IMG_4462-1-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
 <!-- /wp:image -->
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
@@ -123,57 +117,6 @@
 <!-- /wp:image -->
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
 <figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20190225_134757-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20190225_134936-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20190225_135004-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA010394.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020395.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020396.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020397.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020398.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020399.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020401.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020402.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020403.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020404.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020405.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020406.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020408.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020409.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2012/03/PA020410.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
 <!-- /wp:image -->
 </figure>
 <!-- /wp:gallery -->

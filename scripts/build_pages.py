@@ -527,14 +527,11 @@ body += grp(hd(2, "Financing") + draft_note("The client ticked \"planning to off
 body += grp(badges(), width="900px", pad="40") + pattern("cta-band")
 write("page-pricing", "Pricing page", body)
 
-# ---------- Photo gallery (34 photos on the current page) ----------
-GAL = """2021/04/20170303_180905-scaled.jpg 2021/04/20210212_101134-scaled.jpg 2021/04/20101129-IMG_4462-1-scaled.jpg 2021/04/20101129-IMG_4456-scaled.jpg
-2021/04/20101129-IMG_4491-scaled.jpg 2021/04/20210329_134101-scaled.jpg 2021/04/Copy-of-20170623_122354-scaled.jpg
-2021/04/20190227_103359-scaled.jpg 2021/04/Copy-of-20170522_132812-scaled.jpg 2021/04/20190227_141838-scaled.jpg 2021/04/20190227_141618-scaled.jpg
-2023/01/20220715_174055-scaled.jpg 2023/01/20220712_175832-scaled.jpg 2021/04/20190718_125822-scaled.jpg 2021/04/20190828_134644-scaled.jpg
-2021/04/20190225_134757-scaled.jpg 2021/04/20190225_134936-scaled.jpg 2021/04/20190225_135004-scaled.jpg 2012/03/PA010394.jpg 2012/03/PA020395.jpg
-2012/03/PA020396.jpg 2012/03/PA020397.jpg 2012/03/PA020398.jpg 2012/03/PA020399.jpg 2012/03/PA020401.jpg 2012/03/PA020402.jpg 2012/03/PA020403.jpg
-2012/03/PA020404.jpg 2012/03/PA020405.jpg 2012/03/PA020406.jpg 2012/03/PA020408.jpg 2012/03/PA020409.jpg 2012/03/PA020410.jpg""".split()
+# ---------- Photo gallery (34 photos on the current page; 14 kept: trucks, tape measures, selfie and trade-show booth photos dropped 2026-12-11) ----------
+GAL = """2021/04/20101129-IMG_4462-1-scaled.jpg 2021/04/20101129-IMG_4456-scaled.jpg 2021/04/20101129-IMG_4491-scaled.jpg 2021/04/20210329_134101-scaled.jpg
+2021/04/Copy-of-20170623_122354-scaled.jpg 2021/04/20190227_103359-scaled.jpg 2021/04/Copy-of-20170522_132812-scaled.jpg 2021/04/20190227_141838-scaled.jpg
+2021/04/20190227_141618-scaled.jpg 2023/01/20220715_174055-scaled.jpg 2023/01/20220712_175832-scaled.jpg 2021/04/20190718_125822-scaled.jpg
+2021/04/20190828_134644-scaled.jpg 2021/04/20190225_134757-scaled.jpg""".split()
 body = page_hero("Our Work", "Photo Gallery", "Photos of our team and installations in Greater Austin and San Antonio.", UP + "2021/04/20101129-IMG_4456-scaled.jpg")
 body += grp(hd(2, "Before and After")
             + pa("Drag the slider to see a slatwall wall before and after.")
