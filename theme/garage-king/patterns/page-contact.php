@@ -28,7 +28,7 @@
 <p>Complete the form and we will reach out within 24 hours. You can then schedule your free consultation, by phone or video.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>The boutique, family owned and operated expert in luxury full garage renovations, including floors, doors and storage solution systems.</p>
+<p>The boutique, family owned and operated expert in full garage renovations, including floors, doors and storage solution systems, built as a lasting investment in your home.</p>
 <!-- /wp:paragraph -->
 <!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->

@@ -19,4 +19,6 @@
 </div></div>
 <!-- /wp:cover -->
 <!-- wp:pattern {"slug":"garage-king/solutions"} /-->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:pattern {"slug":"garage-king/cta-band"} /-->

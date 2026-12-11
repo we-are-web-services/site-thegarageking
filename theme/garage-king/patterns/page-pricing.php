@@ -375,6 +375,8 @@
 <!-- /wp:buttons -->
 </div>
 <!-- /wp:group -->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained"}, "align": "full", "backgroundColor": "ink", "textColor": "white", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-ink-background-color has-background has-white-color has-text-color" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"level": 2, "textColor": "white"} -->
 <h2 class="wp-block-heading has-white-color has-text-color">Popular packages</h2>

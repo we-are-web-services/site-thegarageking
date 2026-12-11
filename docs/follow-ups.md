@@ -82,3 +82,21 @@ Compared against everything above. Items already built need no action; new reque
 - **Forms (David, 2026-11-20):** the quote, ads and contact forms on the new site are GHL forms embedded on the pages, not the `gk-leads` forms, so the website project swaps the form shortcodes for the GHL embeds and the contact form sends visitors to the booking page (the page with the GHL calendar), as the live Gravity Forms forms do. `gk-leads` stays in the repo, unused for these forms. Detail: `docs/lead-capture-and-ghl-plan.md`.
 - **Cautions:** keep `/ga` and the existing thank-you address; any new page that records a conversion needs the same tracking (form and booking) carried over and tested; the GHL move and the tracking clean-up come before launch (`docs/lead-capture-and-ghl-plan.md`).
 - **Which campaigns and pages, and the order:** the ad side is in `waws-ads` `clients/the-garage-king/decisions.md` (A-10). Scope and price are quoted per job (not in the rate card); not yet decided.
+
+## H. From Justin's Dec 3 notes (David, 2026-12-11)
+
+**Quality message checklist** (convey an investment in quality work without saying "budget"; most of it already has a place in the build, the details are what is missing):
+- [ ] Lead each page with the problem solved before the products (plan agreed with David 2026-12-11; see the home page and Garage Storage page first)
+- [ ] "Starting at" prices stay on the Pricing page (done); keep them, they filter by themselves
+- [ ] Our Process page: real steps, who comes to the house, how long, what you do not have to do (needs Justin's details)
+- [ ] Warranty and workmanship guarantee: terms and length (needs Justin)
+- [ ] Financing: provider and terms, worded as spreading the cost of an investment (needs Justin)
+- [ ] Project Stories with real before and after photos and named products and brands (needs Justin's photos)
+- [ ] Same crew start to finish, owner involved (already on the home page "King difference" band; add a photo of the team with permission)
+- [ ] Design consultation first, no quick-fix wording (done in the buttons; check new copy keeps it)
+- [ ] Garage doors: confirm the brand (Raynor or Ranier, asked at the Dec 11 meeting) and show it on the Garage Doors page
+- [ ] No "cheap", "budget", "affordable" or "luxury" anywhere (checked 2026-12-11 in the theme and build script)
+
+**Storage or Garage Doors (to build, David to confirm):** two clear choices near the top of Home, and the same question as the first field of the quote form, so the lead arrives already sorted (and tagged in Go High Level).
+
+**Rank Math at launch (David, 2026-12-11):** install Rank Math SEO at launch (standard for new builds, `waws-hub` `docs/standard-plugins.md`) and complete every page's SEO then, to match Justin's message: the hierarchy (Garage Organization Authority, then Garage Storage, Overhead Storage, Slatwall, Cabinets and Floors, with the sub-services under each), the investment wording, and the keyword "garage organization". For each page: title, meta description, focus keyword, social share image, and schema (LocalBusiness on Home and Contact, FAQ on the FAQ page, Review where real reviews exist). When Rank Math is active, turn off the theme's own description, share tags and LocalBusiness output in `functions.php` so nothing is duplicated. Not in the Playground build.

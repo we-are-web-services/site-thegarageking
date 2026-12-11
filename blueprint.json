@@ -872,6 +872,14 @@
     },
     {
       "step": "writeFile",
+      "path": "/wordpress/wp-content/themes/garage-king/patterns/brand-sign.php",
+      "data": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/we-are-web-services/site-thegarageking/claude/logo-lockup/theme/garage-king/patterns/brand-sign.php"
+      }
+    },
+    {
+      "step": "writeFile",
       "path": "/wordpress/wp-content/themes/garage-king/patterns/cta-band.php",
       "data": {
         "resource": "url",

@@ -18,7 +18,7 @@
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "820px"}, "align": "full", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:details -->
 <details class="wp-block-details"><summary>How are you different from other companies that offer the same products?</summary><!-- wp:paragraph -->
-<p>We are independent, not a franchise. The Garage King is family owned and operated, we focus on luxury full garage renovations, and every installation is done by our own crew, who plan the right mix for your garage and stand behind the work.</p>
+<p>We are independent, not a franchise. The Garage King is family owned and operated, we focus on full garage renovations built as a lasting investment, and every installation is done by our own crew, who plan the right mix for your garage and stand behind the work.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 <!-- wp:details -->
@@ -81,4 +81,6 @@
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:pattern {"slug":"garage-king/cta-band"} /-->

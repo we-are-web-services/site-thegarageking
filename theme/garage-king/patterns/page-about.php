@@ -22,10 +22,10 @@
 <h2 class="wp-block-heading">Independent, not a franchise</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>The boutique, family owned and operated expert in luxury full garage renovations, including floors, doors and storage solution systems.</p>
+<p>The boutique, family owned and operated expert in full garage renovations, including floors, doors and storage solution systems, built as a lasting investment in your home.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>We strive to offer the highest quality products and a luxury finish. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and floors to doors and a full renovation.</p>
+<p>We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and floors to doors and a full renovation.</p>
 <!-- /wp:paragraph -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-badges"} -->
 <div class="wp-block-columns gk-badges"><!-- wp:column -->
@@ -54,6 +54,8 @@
 <!-- /wp:columns -->
 </div>
 <!-- /wp:group -->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "820px"}, "align": "full", "style": {"spacing": {"padding": {"top": "var:preset|spacing|50", "bottom": "var:preset|spacing|50"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"className":"gk-draft","layout":{"type":"constrained"}} -->
 <div class="wp-block-group gk-draft"><!-- wp:paragraph {"className": "gk-draft__tag"} -->

@@ -182,11 +182,42 @@ def cta():
     return pattern("cta-band")
 
 
+# Pages that do not get the mid-page brand sign-off band (forms, thank-you, landing and legal pages, drafts).
+NO_SIGN = {"page-ga", "page-thank-you", "page-schedule-quote", "page-privacy", "page-terms", "page-stub",
+           "page-channel-landing", "page-contact", "page-testimonials", "page-project-stories"}
+
+
+def add_brand_sign(body):
+    """Insert the brand sign-off band (gold bar, name, tagline) after the middle top-level block of a page.
+    The first block (the hero) and a closing call-to-action band are not counted."""
+    tokens = list(re.finditer(r"<!-- (/?)wp:[\w/-]+[^\n]*?(/?)-->", body))
+    blocks, depth, start = [], 0, None
+    for t in tokens:
+        closing, selfclose = t.group(1) == "/", t.group(2) == "/"
+        if not closing and depth == 0:
+            start = t.start()
+        if selfclose and depth == 0:
+            blocks.append((start, t.end()))
+        elif closing:
+            depth -= 1
+            if depth == 0:
+                blocks.append((start, t.end()))
+        elif not selfclose:
+            depth += 1
+    inner = [b for b in blocks[1:] if "garage-king/cta-band" not in body[b[0]:b[1]]]
+    if len(inner) < 1:
+        return body
+    at = inner[(len(inner) - 1) // 2][1]
+    return body[:at] + "\n" + pattern("brand-sign") + body[at:]
+
+
 def write(slug, title, body):
     # "gk-local:name.jpg" points at a photo in theme/garage-king/assets/images (photos from the client's shared folder, resized, location data removed)
     body = re.sub(r"gk-local:([\w.\-]+)", lambda m: "<?php echo esc_url( get_theme_file_uri( 'assets/images/" + m.group(1) + "' ) ); ?>", body)
     # photos that were linked from the client's current site are served from the theme (see gk_placeholder in functions.php)
     body = re.sub(r"https://thegarageking\.com/wp-content/uploads/([A-Za-z0-9_./%()\-]+)", lambda m: "<?php echo gk_placeholder( '" + m.group(1) + "' ); ?>", body)
+    if slug.startswith("page-") and slug not in NO_SIGN:
+        body = add_brand_sign(body)
     head = f"<?php\n/**\n * Title: {title}\n * Slug: garage-king/{slug}\n * Categories: garage-king\n * Inserter: no\n */\n?>\n"
     (PAT / f"{slug}.php").write_text(head + body)
 
@@ -299,7 +330,7 @@ def offers_block(heading_color="white"):
 
 SIZES = ["8×4 Enduro Deck", "8×3", "8×2", "6×4", "6×3", "6×2", "4×4", "4×3", "4×2"]
 TAG = "Can't find a thing? Ask the Garage King!"
-POSITION = "The boutique, family owned and operated expert in luxury full garage renovations, including floors, doors and storage solution systems."
+POSITION = "The boutique, family owned and operated expert in full garage renovations, including floors, doors and storage solution systems, built as a lasting investment in your home."
 OFFER = "Complete our contact form to book your free design consultation and hear our current offers."
 SERVICE_AREA = "We serve all Greater Austin, Greater San Antonio and surrounding areas."
 SERVICE_CTA = "Don't see your town? Complete our contact form for a consultation to see if we can provide for your needs and service area."
@@ -585,7 +616,7 @@ body += grp(draft_note("The client confirmed a workmanship guarantee, a product 
 body += pattern("cta-band")
 write("page-how-it-works", "Our process page", body)
 
-FAQ = [("How are you different from other companies that offer the same products?", "We are independent, not a franchise. The Garage King is family owned and operated, we focus on luxury full garage renovations, and every installation is done by our own crew, who plan the right mix for your garage and stand behind the work."),
+FAQ = [("How are you different from other companies that offer the same products?", "We are independent, not a franchise. The Garage King is family owned and operated, we focus on full garage renovations built as a lasting investment, and every installation is done by our own crew, who plan the right mix for your garage and stand behind the work."),
        ("Are you a franchise?", "No. The Garage King is an independent, family-owned and operated Central Texas business, and every installation is done by our own crew."),
        ("How long does an installation take?", "Most storage solution installations are completed within one day."),
        ("Do you offer a warranty?", "Yes: a workmanship guarantee and a product warranty. Details to be confirmed with the client."),
@@ -605,7 +636,7 @@ write("page-faq", "FAQ page", body)
 body = page_hero("About The Garage King", "Family owned and operated since 2004", "", UP + "2021/04/20101129-IMG_4456-scaled.jpg").replace("min-height:46vh", "min-height:36vh").replace('"minHeight":46', '"minHeight":36')
 body += grp(cols([
     hd(2, "Independent, not a franchise") + pa(POSITION)
-    + pa("We strive to offer the highest quality products and a luxury finish. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and floors to doors and a full renovation.")
+    + pa("We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and floors to doors and a full renovation.")
     + badges(),
     im(UP + "2017/07/Garage-Organization-Garage-King-1.png", "The Garage King team under an overhead storage rack"),
 ]), width="1180px")
@@ -721,7 +752,7 @@ print("pages written:", len(list(PAT.glob("page-*.php"))))
 body = grp(cols([
     im(UP + "2017/07/Garage-Organization-Garage-King-1.png", "The Garage King team under an overhead storage rack"),
     pa("Organize your garage!", cls="gk-eyebrow")
-    + hd(2, "Luxury garage renovations, from floors to storage")
+    + hd(2, "Garage renovations built as an investment, from floors to storage")
     + pa(POSITION)
     + pa("We offer the highest quality garage products, installed by our own crew.")
     + pa("We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage storage solutions to the test.")

@@ -87,4 +87,6 @@
 <!-- /wp:columns -->
 </div>
 <!-- /wp:group -->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:pattern {"slug":"garage-king/cta-band"} /-->

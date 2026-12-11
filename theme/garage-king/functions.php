@@ -18,7 +18,7 @@ function gk_logo( $variant = 'mid', $tagline = true ) {
 	if ( 'mark' !== $variant ) {
 		$html .= '<span class="gk-logo__text"><span class="gk-logo__name">The Garage King</span>';
 		if ( $tagline ) {
-			$html .= '<span class="gk-logo__rule"><span class="gk-logo__bar"></span><span class="gk-logo__tag">Your Leader in Organization</span></span>';
+			$html .= '<span class="gk-logo__rule"><span class="gk-logo__bar"></span><span class="gk-logo__tag">Your Garage Organization Authority</span></span>';
 		}
 		$html .= '</span>';
 	}
@@ -136,7 +136,7 @@ add_action( 'template_redirect', function () {
  */
 function gk_seo_descriptions() {
 	return array(
-		'home'                             => 'The boutique, family owned and operated expert in luxury full garage renovations, including floors, doors and storage solution systems. Serving Greater Austin and Greater San Antonio.',
+		'home'                             => 'The boutique, family owned and operated expert in full garage renovations, including floors, doors and storage solution systems, built as a lasting investment in your home. Serving Greater Austin and Greater San Antonio.',
 		'overhead-racks'                   => 'Strong, lightweight steel overhead storage racks in nine sizes, installed by The Garage King for all ceiling heights.',
 		'motorized-overhead-racks'         => 'Motorized overhead storage racks that lower with the press of a button, with a wireless remote and safety net, installed by The Garage King.',
 		'slatwall'                         => 'Heavy duty slatwall garage organization in four finishes, installed by The Garage King in Greater Austin and Greater San Antonio.',
@@ -150,7 +150,7 @@ function gk_seo_descriptions() {
 		'garage-storage-solutions'         => 'Garage storage, garage doors and full garage renovation from The Garage King: motorized and fixed overhead storage, slatwall, steel cabinets, garage floors, attic lifts and stairs, doors and screens.',
 		'how-it-works'                     => 'How a garage renovation with The Garage King works, from your free design consultation to installation.',
 		'faq'                              => 'Answers to common questions about garage storage installations by The Garage King.',
-		'about'                            => 'The Garage King is a boutique, family owned and operated expert in luxury full garage renovations.',
+		'about'                            => 'The Garage King is a boutique, family owned and operated expert in full garage renovations, built as a lasting investment in your home.',
 		'testimonials'                     => 'Reviews from The Garage King customers in Greater Austin and Greater San Antonio.',
 		'service-areas'                    => 'The Garage King serves all Greater Austin, Greater San Antonio and surrounding areas.',
 		'contact-us'                       => 'Contact The Garage King to book a free design consultation for your garage.',
