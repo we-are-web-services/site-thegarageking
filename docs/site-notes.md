@@ -17,4 +17,4 @@
 - **Wording round, 2026-12-11 (David):** "boutique" is now "professional"; the "most storage installations are done in a day" line is gone everywhere (replaced by complete, professional work and a schedule in the written plan); text placeholders replaced; landing pages untouched. What was left for later is listed in `docs/follow-ups.md` section H, "Return to".
 
 ## Writing rule: sentences and phrases (David, 2026-12-11)
-Complete sentences always end with a period. Short phrases (bullets, captions, labels, buttons, card lines) are Title Case with no period. Never mix them in one list. `scripts/build_pages.py` applies this to bullet lists with `tc()`. Open: the Pricing card descriptions keep their periods by David's explicit say-so (2026-12-11), though several are phrases.
+Complete sentences always end with a period. Short phrases (bullets, captions, labels, buttons, card lines) are Title Case with no period. Never mix them in one list. `scripts/build_pages.py` applies this to bullet lists with `tc()`. Pricing card descriptions follow it too: the five full sentences keep periods, the six phrases are Title Case without.
