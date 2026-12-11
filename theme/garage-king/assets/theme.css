@@ -32,7 +32,21 @@
 
 /* Trust bar */
 .gk-trust p { margin: 0; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; }
-.gk-trust { justify-content: center !important; text-align: center; column-gap: 2.5rem; row-gap: 0.6rem; }
+.gk-trust { justify-content: center !important; text-align: center; gap: 0 !important; }
+.gk-trust p { padding: 0.15rem 1.75rem; text-align: center; }
+.gk-trust p + p { border-left: 1px solid rgba(0, 0, 0, 0.35); }
+@media (max-width: 1100px) {
+	.gk-trust { display: grid !important; grid-template-columns: 1fr 1fr; }
+	.gk-trust p, .gk-trust p + p { padding: 0.8rem 1rem; border-left: 0; border-top: 1px solid rgba(0, 0, 0, 0.35); }
+	.gk-trust p:nth-child(-n+2) { border-top: 0; }
+	.gk-trust p:nth-child(even) { border-left: 1px solid rgba(0, 0, 0, 0.35); }
+	.gk-trust p:last-child { grid-column: 1 / -1; border-left: 0; }
+}
+@media (max-width: 600px) {
+	.gk-trust { grid-template-columns: 1fr; }
+	.gk-trust p:nth-child(2) { border-top: 1px solid rgba(0, 0, 0, 0.35); }
+	.gk-trust p:nth-child(even) { border-left: 0; }
+}
 
 /* Problems strip */
 .gk-problems p { font-size: 1rem; }
@@ -247,5 +261,8 @@
 	.gk-hero__details--desktop { display: none; }
 	.gk-hero__details--mobile { display: block; padding: 1.25rem 1.5rem 1.75rem; }
 	.gk-hero__details--mobile p { max-width: none; }
+	.gk-hero__details--mobile .wp-block-group { flex-direction: column; align-items: center; justify-content: center; gap: 1rem; }
+	.gk-hero__details--mobile .wp-block-buttons { justify-content: center; }
+	.gk-hero__details--mobile .gk-rating { text-align: center; }
 }
 .gk-hero--home .gk-eyebrow { text-shadow: 0 0 8px rgba(0,0,0,.9), 0 1px 3px rgba(0,0,0,.9); }
