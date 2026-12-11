@@ -382,7 +382,7 @@
 <h2 class="wp-block-heading has-white-color has-text-color">Popular packages</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Three popular combinations. The client will supply what each includes and what it costs.</p>
+<p class="has-muted-color has-text-color">Three popular combinations. Ask about them when you book your free design consultation.</p>
 <!-- /wp:paragraph -->
 <!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
 <div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
@@ -414,10 +414,10 @@
 <h3 class="wp-block-heading has-white-color has-text-color">The Earl</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Contents and price to come from the client.</p>
+<p class="has-muted-color has-text-color">Contents and price are confirmed when you book your free design consultation.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "white", "fontSize": "small"} -->
-<p class="has-white-color has-text-color has-small-font-size">To be confirmed</p>
+<p class="has-white-color has-text-color has-small-font-size">Ask us</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->

@@ -28,12 +28,12 @@
 <!-- /wp:details -->
 <!-- wp:details -->
 <details class="wp-block-details"><summary>How long does an installation take?</summary><!-- wp:paragraph -->
-<p>Most storage solution installations are completed within one day.</p>
+<p>Installation time depends on the size and scope of your project, and it is confirmed in your written plan. We take the time to do the work completely and properly, and we do not rush work that has to last.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 <!-- wp:details -->
 <details class="wp-block-details"><summary>Do you offer a warranty?</summary><!-- wp:paragraph -->
-<p>Yes: a workmanship guarantee and a product warranty. Details to be confirmed with the client.</p>
+<p>Yes: a workmanship guarantee and a product warranty. We confirm exactly what is covered, in writing, for your project.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 <!-- wp:details -->
@@ -76,9 +76,6 @@
 <p>Our regular pricing is on the Pricing page. For a plan and written price for your garage, complete our contact form and book a free consultation, by phone or video.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
-<!-- wp:paragraph -->
-<p>Answers drafted from the current site and the client's questionnaire; the client approves the final text.</p>
-<!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->

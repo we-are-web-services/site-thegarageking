@@ -64,7 +64,7 @@
 <!-- /wp:column -->
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">How a floor coating goes in (draft)</h3>
+<h3 class="wp-block-heading">How a floor coating goes in</h3>
 <!-- /wp:heading -->
 <!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
@@ -94,10 +94,10 @@
 
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "820px"}, "align": "full", "style": {"spacing": {"padding": {"top": "var:preset|spacing|40", "bottom": "var:preset|spacing|40"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:heading -->
-<h2 class="wp-block-heading">Why professional installation matters (draft)</h2>
+<h2 class="wp-block-heading">Why professional installation matters</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>A coating is only as good as the surface under it. Professional preparation and materials are what make a floor last, and what a hardware-store kit usually leaves out. Details and proof points to come from the client.</p>
+<p>A coating is only as good as the surface under it. Professional preparation and materials are what make a floor last, and what a hardware-store kit usually leaves out.</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

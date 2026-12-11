@@ -330,7 +330,7 @@ def offers_block(heading_color="white"):
 
 SIZES = ["8×4 Enduro Deck", "8×3", "8×2", "6×4", "6×3", "6×2", "4×4", "4×3", "4×2"]
 TAG = "Can't find a thing? Ask the Garage King!"
-POSITION = "The boutique, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home."
+POSITION = "The professional, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home."
 OFFER = "Complete our contact form to book your free design consultation and hear our current offers."
 SERVICE_AREA = "We serve all Greater Austin, Greater San Antonio and surrounding areas."
 SERVICE_CTA = "Don't see your town? Complete our contact form for a consultation to see if we can provide for your needs and service area."
@@ -436,7 +436,7 @@ def price_table(rows, head=("Product", "Regular price")):
 # From the client's comments in the Website Content Outline (answer 3, "current Combination Packages as of right now"). The Earl was not listed; the client will tweak these later.
 PKG = [("The Emerson", "Buy two racks, get one case of slatwall free.", "$2,960"),
        ("The Duke", "Buy four cases of slatwall or four racks, get two cases of slatwall or two racks free.", "$5,920"),
-       ("The Earl", "Contents and price to come from the client.", "To be confirmed")]
+       ("The Earl", "Contents and price are confirmed when you book your free design consultation.", "Ask us")]
 FIN_LINKS = btns(btn("See financing options", "#financing", outline=True), center=True)
 
 
@@ -496,7 +496,7 @@ body += grp(hd(2, "Details") + details_long("What is included with each product"
 body += grp(hd(2, "Current offers", color="white", align="center")
             + pa("Limited-time offers on racks, slatwall and cabinet packages. Book your free design consultation to claim them.", "muted", align="center")
             + offers_block() + btns(btn("Book a call to claim current offers", "/schedule-quote"), center=True), bg="black", color="white", width="1000px", pad="50")
-body += grp(hd(2, "Popular packages", color="white") + pa("Three popular combinations. The client will supply what each includes and what it costs.", "muted")
+body += grp(hd(2, "Popular packages", color="white") + pa("Three popular combinations. Ask about them when you book your free design consultation.", "muted")
             + card_row([card(n, d, ).replace("</div>\n<!-- /wp:column -->", pa(x, "white", size="small") + "</div>\n<!-- /wp:column -->") for n, d, x in PKG]),
             bg="ink", color="white")
 body += '<!-- wp:html -->\n<div id="financing" class="gk-anchor"></div>\n<!-- /wp:html -->\n'
@@ -516,8 +516,8 @@ GAL = """2021/04/20170303_180905-scaled.jpg 2021/04/20210212_101134-scaled.jpg 2
 2012/03/PA020404.jpg 2012/03/PA020405.jpg 2012/03/PA020406.jpg 2012/03/PA020408.jpg 2012/03/PA020409.jpg 2012/03/PA020410.jpg""".split()
 body = page_hero("Our Work", "Photo gallery", "Photos of our team and installations in Greater Austin and San Antonio.", UP + "2021/04/20101129-IMG_4456-scaled.jpg")
 body += grp(hd(2, "Before and after")
-            + pa("Drag the slider to see a wall before and after. This is a sample pair of photos from a slatwall install, to preview how the sliders will work. Real before and after pairs come from the client.")
-            + before_after("sample-before-slatwall.jpg", "sample-after-slatwall.jpg", "A wall before and after slatwall was installed", "Sample: slatwall install"), width="1280px", pad="50")
+            + pa("Drag the slider to see a slatwall wall before and after.")
+            + before_after("sample-before-slatwall.jpg", "sample-after-slatwall.jpg", "A wall before and after slatwall was installed", "A slatwall wall, before and after"), width="1280px", pad="50")
 body += grp(hd(2, "Recent installs")
             + gallery(["gk-local:" + f for f in ["garage-complete-1.jpg", "garage-complete-2.jpg", "garage-complete-3.jpg", "overhead-racks-two-car.jpg", "garage-complete-4.jpg",
                                                   "motorized-two-racks-dark.jpg", "overhead-rack-slatwall-door.jpg", "steel-cabinets-wall.jpg", "steel-cabinets-workbench.jpg", "motorized-rack-net-closeup.jpg"]],
@@ -603,10 +603,10 @@ body = (page_hero("Privacy Policy", "Legal", "", UP + "2012/03/Slatwall-Garage-K
 write("page-privacy", "Privacy policy page", body)
 
 # ---------- Pages built from the client's Website Content Outline & Questionnaire (not on the current site) ----------
-body = page_hero("Our Process", "From first call to finished garage", "Four simple steps, and most installations are finished in a day.", "gk-local:garage-complete-2.jpg")
+body = page_hero("Our Process", "From first call to finished garage", "Four steps from first call to a complete, professionally finished garage.", "gk-local:garage-complete-2.jpg")
 steps = [("form", "Tell us about your garage", "Complete the short form and choose a time that suits you. The consultation is free and there is no obligation."),
          ("phone", "Get a plan and a written price", "On a phone or video call we look at your ceiling height, your space and what you want to store. You get a clear recommendation and a written price."),
-         ("wrench", "We install it, usually in one day", "Our own crew arrives in the window we give you, protects your home and finishes most storage installations in a single day."),
+         ("wrench", "We install it, and we do it right", "Our own crew arrives in the window we give you, protects your home and completes the work to a professional standard, taking the time it takes. The schedule for your project is confirmed in your written plan."),
          ("home", "Enjoy your garage", "We clean up, show you how everything works, and stay one phone call away after the install.")]
 body += grp(carousel([step_slide(ic, f"0{k + 1}", t, x) for k, (ic, t, x) in enumerate(steps)], "Our four-step process"), bg="black", color="white", cls="gk-section gk-steps-carousel")
 body += grp(draft_note("The client confirmed a workmanship guarantee, a product warranty, planning calls by phone or video, and sometimes an in-home visit before the install. The terms and the team are not supplied yet.",
@@ -618,8 +618,8 @@ write("page-how-it-works", "Our process page", body)
 
 FAQ = [("How are you different from other companies that offer the same products?", "We are independent, not a franchise. The Garage King is family owned and operated, we focus on full garage renovations built as a lasting investment, and every installation is done by our own crew, who plan the right mix for your garage and stand behind the work."),
        ("Are you a franchise?", "No. The Garage King is an independent, family-owned and operated Central Texas business, and every installation is done by our own crew."),
-       ("How long does an installation take?", "Most storage solution installations are completed within one day."),
-       ("Do you offer a warranty?", "Yes: a workmanship guarantee and a product warranty. Details to be confirmed with the client."),
+       ("How long does an installation take?", "Installation time depends on the size and scope of your project, and it is confirmed in your written plan. We take the time to do the work completely and properly, and we do not rush work that has to last."),
+       ("Do you offer a warranty?", "Yes: a workmanship guarantee and a product warranty. We confirm exactly what is covered, in writing, for your project."),
        ("What areas do you serve?", "We serve all Greater Austin, Greater San Antonio and surrounding areas. Don't see your town? Complete our contact form and we will let you know if we can provide for your needs and service area."),
        ("How do overhead racks attach?", "Our steel racks are assembled and installed directly into the base of the roof trusses, anywhere in the garage, even above garage doors."),
        ("What fits on an overhead rack?", "Seasonal and bulky items: holiday decorations, camping gear, bins, luggage and sports equipment. The open channel platform lets you see your belongings from below."),
@@ -629,7 +629,7 @@ FAQ = [("How are you different from other companies that offer the same products
        ("Can you add a garage door to my storage or renovation project?", "Yes. A garage door is part of a complete garage renovation, so we can plan it together with your storage, cabinets and floor."),
        ("How do I get a price?", "Our regular pricing is on the Pricing page. For a plan and written price for your garage, complete our contact form and book a free consultation, by phone or video.")]
 body = page_hero("Frequently Asked Questions", "FAQ", "", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg").replace("min-height:46vh", "min-height:30vh").replace('"minHeight":46', '"minHeight":30')
-body += grp("".join(details(q, a) for q, a in FAQ) + pa("Answers drafted from the current site and the client's questionnaire; the client approves the final text.", cls=""), width="820px")
+body += grp("".join(details(q, a) for q, a in FAQ), width="820px")
 body += pattern("cta-band")
 write("page-faq", "FAQ page", body)
 
@@ -698,7 +698,7 @@ simple_product("page-motorized", "Motorized Overhead Storage", "Automated overhe
 simple_product("page-ventilation", "Garage Climate Control", "Garage ventilation and cooling", "Cool the garage down so you can actually use it.",
                ["A garage that is too hot to use in the Texas summer is wasted space. Our garage ventilation system cools your garage up to 20 degrees and your attic up to 40 degrees.",
                 "Each system includes a thermostat and two premium aluminum intake vents with insect screens and an auxiliary frame for a double skin insulated door (insulation not included). Reflective garage door insulation is available as an add-on."],
-               ["Cools the garage up to 20 degrees, the attic up to 40", "Thermostat controlled", "Pairs with storage for a usable workshop or hobby space", "How the system is installed: details from the client"], UP + "2021/04/20190718_125822-scaled.jpg",
+               ["Cools the garage up to 20 degrees, the attic up to 40", "Thermostat controlled", "Pairs with storage for a usable workshop or hobby space", "Installed by our own crew and set up to suit your garage"], UP + "2021/04/20190718_125822-scaled.jpg",
                pics=[("garage-door-vents-stone.jpg", "A garage door with louvered intake vents at the bottom"),
                      ("garage-door-vent-louver.jpg", "A louvered intake vent on a garage door"),
                      ("garage-door-vent-closeup.jpg", "A close-up of a louvered garage door vent"),
@@ -780,7 +780,7 @@ body += grp(draft_note("This page assumes \"lifts\" means attic lifts, which low
                     + pa("It puts attic space you already have to work, and keeps seasonal and bulky items out of the way until you need them.")
                     + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
                     ul(["No ladder and no carrying heavy items overhead", "Uses attic space that is hard to reach otherwise", "Pairs with motorized and fixed overhead storage, slatwall and steel cabinets for a complete garage",
-                        "Professional installation by our own crew", "Sizes, capacity and requirements: details from the client"], cls="gk-checks")]),
+                        "Professional installation by our own crew", "Sized to your attic and what you store, confirmed in your written price"], cls="gk-checks")]),
             width="1180px", pad="60")
 body += pattern("cta-band")
 write("page-lifts", "Motorized Attic Lifts", body)
@@ -794,7 +794,7 @@ body += grp(draft_note("Justin gave only the name, Motorized Attic Stairs. The t
                     + pa("They pair with motorized attic lifts and overhead storage for a garage and attic that are fully put to work.")
                     + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
                     ul(["Access to the attic without a ladder", "Operated at the press of a button", "Pairs with attic lifts, overhead storage and slatwall", "Professional installation by our own crew",
-                        "Details: from the client"], cls="gk-checks")]),
+                        "Sized to your attic opening, confirmed in your written price"], cls="gk-checks")]),
             width="1180px", pad="60")
 body += pattern("cta-band")
 write("page-attic-stairs", "Motorized Attic Stairs", body)
@@ -807,7 +807,7 @@ body += grp(draft_note("Justin gave only the name, Garage Screens, under Garage 
                     + pa("It turns the garage into a space you can actually use, for a workshop, a gym or a hobby, and it pairs with our garage door work.")
                     + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
                     ul(["Open the door and keep the bugs out", "Pairs with new garage doors and ventilation", "Professional installation by our own crew",
-                        "Sizes and options: details from the client"], cls="gk-checks")]),
+                        "Sized to your door, confirmed in your written price"], cls="gk-checks")]),
             width="1180px", pad="60")
 body += pattern("cta-band")
 write("page-garage-screens", "Garage Screens", body)
@@ -820,7 +820,7 @@ body += grp(draft_note("Justin gave only the line: Full Garage Renovation Genera
                     + pa("Instead of coordinating several companies, you work with one team that plans the whole garage, schedules the work and stands behind the result.")
                     + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
                     ul(["One team and one plan for the whole garage", "Storage, cabinets, floors and garage doors planned together", "General contractor services",
-                        "Scope of work: details from the client"], cls="gk-checks")]),
+                        "Scope and price confirmed in writing before work begins"], cls="gk-checks")]),
             width="1180px", pad="60")
 body += pattern("cta-band")
 write("page-full-renovation", "Full Garage Renovation", body)
@@ -850,11 +850,11 @@ body += grp(draft_note("The steps and comparison below are generic, from the cli
             + cols([pa("A coated floor finishes the garage. It is priced by the square foot, and a one car garage is about 250 square feet.")
                     + pa("Regular price: $7 per square foot, for conventional garages.", cls="gk-offer")
                     + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
-                    hd(3, "How a floor coating goes in (draft)")
+                    hd(3, "How a floor coating goes in")
                     + ul(["Prepare the surface", "Repair cracks", "Apply the base coat", "Broadcast the colour flake", "Seal with a clear top coat"], cls="gk-checks")]),
             width="1180px", pad="60")
-body += grp(hd(2, "Why professional installation matters (draft)")
-            + pa("A coating is only as good as the surface under it. Professional preparation and materials are what make a floor last, and what a hardware-store kit usually leaves out. Details and proof points to come from the client."), width="820px", pad="40")
+body += grp(hd(2, "Why professional installation matters")
+            + pa("A coating is only as good as the surface under it. Professional preparation and materials are what make a floor last, and what a hardware-store kit usually leaves out."), width="820px", pad="40")
 body += pattern("cta-band")
 write("page-floor-coatings", "Floor coatings", body)
 

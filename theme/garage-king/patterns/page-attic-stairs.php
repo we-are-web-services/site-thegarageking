@@ -80,7 +80,7 @@
 <li>Professional installation by our own crew</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Details: from the client</li>
+<li>Sized to your attic opening, confirmed in your written price</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

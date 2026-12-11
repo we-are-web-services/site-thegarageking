@@ -22,7 +22,7 @@
 <h2 class="wp-block-heading">Complete Garage Solutions, Built as an Investment, from Storage to Garage Doors</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>The boutique, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home.</p>
+<p>The professional, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>We offer the highest quality garage products, installed by our own crew.</p>

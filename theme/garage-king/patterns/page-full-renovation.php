@@ -74,7 +74,7 @@
 <li>General contractor services</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Scope of work: details from the client</li>
+<li>Scope and price confirmed in writing before work begins</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

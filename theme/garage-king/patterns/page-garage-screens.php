@@ -77,7 +77,7 @@
 <li>Professional installation by our own crew</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Sizes and options: details from the client</li>
+<li>Sized to your door, confirmed in your written price</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

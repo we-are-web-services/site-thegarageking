@@ -10,5 +10,5 @@
 <!-- wp:paragraph --><p><strong>4.9 Google rating</strong></p><!-- /wp:paragraph -->
 <!-- wp:paragraph --><p><strong>BBB Accredited A+</strong></p><!-- /wp:paragraph -->
 <!-- wp:paragraph --><p><strong>HomeAdvisor Screened &amp; Approved</strong></p><!-- /wp:paragraph -->
-<!-- wp:paragraph --><p><strong>[ ] garages completed</strong></p><!-- /wp:paragraph --></div>
+<!-- wp:paragraph --><p><strong>Family owned and operated</strong></p><!-- /wp:paragraph --></div>
 <!-- /wp:group -->

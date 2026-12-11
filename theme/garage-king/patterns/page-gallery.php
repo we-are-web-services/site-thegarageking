@@ -23,10 +23,10 @@
 <h2 class="wp-block-heading">Before and after</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>Drag the slider to see a wall before and after. This is a sample pair of photos from a slatwall install, to preview how the sliders will work. Real before and after pairs come from the client.</p>
+<p>Drag the slider to see a slatwall wall before and after.</p>
 <!-- /wp:paragraph -->
 <!-- wp:html -->
-<?php echo gk_before_after( 'sample-before-slatwall.jpg', 'sample-after-slatwall.jpg', 'A wall before and after slatwall was installed', 'Sample: slatwall install' ); ?>
+<?php echo gk_before_after( 'sample-before-slatwall.jpg', 'sample-after-slatwall.jpg', 'A wall before and after slatwall was installed', 'A slatwall wall, before and after' ); ?>
 <!-- /wp:html -->
 </div>
 <!-- /wp:group -->

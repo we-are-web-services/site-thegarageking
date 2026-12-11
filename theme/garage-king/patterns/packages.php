@@ -8,7 +8,7 @@
 $pk = array(
 	array( 'The Emerson', 'Buy two racks, get one case of slatwall free.', '$2,960' ),
 	array( 'The Duke', 'Buy four cases of slatwall or four racks, get two cases of slatwall or two racks free.', '$5,920' ),
-	array( 'The Earl', 'Contents and price to come from the client.', 'To be confirmed' ),
+	array( 'The Earl', 'Contents and price are confirmed when you book your free design consultation.', 'Ask us' ),
 );
 ?>
 <!-- wp:group {"align":"full","backgroundColor":"ink","textColor":"white","className":"gk-section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->

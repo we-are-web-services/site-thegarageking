@@ -47,7 +47,7 @@
 <li>Pairs with storage for a usable workshop or hobby space</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>How the system is installed: details from the client</li>
+<li>Installed by our own crew and set up to suit your garage</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
