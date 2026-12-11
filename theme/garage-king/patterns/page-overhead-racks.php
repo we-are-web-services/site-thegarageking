@@ -199,6 +199,12 @@
 <!-- wp:paragraph {"className": "gk-offer"} -->
 <p class="gk-offer">Complete our contact form to book your free design consultation and hear our current offers.</p>
 <!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/schedule-quote">Book a Free Design Consultation</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-badges"} -->
 <div class="wp-block-columns gk-badges"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","className":"gk-badge"} -->

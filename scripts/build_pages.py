@@ -384,7 +384,7 @@ body += grp(
     + photos([("overhead-rack-slatwall-door.jpg", "An overhead rack and slatwall beside the garage door"),
               ("overhead-racks-long-run.jpg", "A long run of overhead racks along a garage wall")], per=2)
     + hd(3, "Sizes Available") + chips(SIZES) + pa("Nine sizes, including our exclusive 8′×4′ Enduro Deck rack.", cls="") + size_diagram()
-    + pa(OFFER, cls="gk-offer") + badges())
+    + pa(OFFER, cls="gk-offer") + btns(btn("Book a Free Design Consultation", "/schedule-quote")) + badges())
 body += pattern("cta-band")
 write("page-overhead-racks", "Overhead racks page", body)
 
@@ -776,7 +776,7 @@ body = grp(cols([
     + pa(POSITION)
     + pa("We offer the highest quality garage products, installed by our own crew.")
     + pa("We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage solutions to the test.")
-    + pa(OFFER, cls="gk-offer") + badges(),
+    + pa(OFFER, cls="gk-offer") + btns(btn("Book a Free Design Consultation", "/schedule-quote")) + badges(),
 ]), width="1180px", pad="60")
 write("welcome", "Welcome", body)
 
