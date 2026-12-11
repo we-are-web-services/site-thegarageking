@@ -11,7 +11,7 @@
 <p class="gk-eyebrow has-amber-color has-text-color">Garage storage and garage doors</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
-<h1 class="wp-block-heading has-white-color has-text-color">Garage Storage Solutions</h1>
+<h1 class="wp-block-heading has-white-color has-text-color">Garage Solutions</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted", "fontSize": "medium"} -->
 <p class="has-muted-color has-text-color has-medium-font-size">Everything for your garage in one place: storage solutions, cabinets, floors, climate control and garage doors.</p>

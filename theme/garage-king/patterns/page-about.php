@@ -25,7 +25,7 @@
 <p>The professional, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and floors to doors and a full renovation.</p>
+<p>We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and cabinets to floors, garage doors and a full renovation.</p>
 <!-- /wp:paragraph -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-badges"} -->
 <div class="wp-block-columns gk-badges"><!-- wp:column -->

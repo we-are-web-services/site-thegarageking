@@ -28,7 +28,7 @@
 <p>We offer the highest quality garage products, installed by our own crew.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage storage solutions to the test.</p>
+<p>We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage solutions to the test.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className": "gk-offer"} -->
 <p class="gk-offer">Complete our contact form to book your free design consultation and hear our current offers.</p>

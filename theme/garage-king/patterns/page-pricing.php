@@ -11,7 +11,7 @@
 <p class="gk-eyebrow has-amber-color has-text-color">Pricing and offers</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
-<h1 class="wp-block-heading has-white-color has-text-color">Garage Storage Pricing</h1>
+<h1 class="wp-block-heading has-white-color has-text-color">Garage Pricing</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted", "fontSize": "medium"} -->
 <p class="has-muted-color has-text-color has-medium-font-size">Clear starting prices, a simple estimate tool, then a free design consultation to plan your garage.</p>

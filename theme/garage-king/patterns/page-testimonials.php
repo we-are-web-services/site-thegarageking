@@ -11,7 +11,7 @@
 <p class="gk-eyebrow has-amber-color has-text-color">Reviews</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
-<h1 class="wp-block-heading has-white-color has-text-color">Garage Storage Testimonials</h1>
+<h1 class="wp-block-heading has-white-color has-text-color">Garage Testimonials</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted", "fontSize": "medium"} -->
 <p class="has-muted-color has-text-color has-medium-font-size">A few of the many testimonials from our happy clients.</p>
@@ -20,7 +20,7 @@
 <!-- /wp:cover -->
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "1180px"}, "align": "full", "backgroundColor": "grey", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-grey-background-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"align": "center"} -->
-<p class="has-text-align-center">The following are just a few of the many garage storage testimonials from our happy clients. We strive to provide best-in-class service to each and every one of our clients.</p>
+<p class="has-text-align-center">The following are just a few of the many testimonials from our happy clients. We strive to provide best-in-class service to each and every one of our clients.</p>
 <!-- /wp:paragraph -->
 <!-- wp:columns {"className":"gk-reviews"} -->
 <div class="wp-block-columns gk-reviews"><!-- wp:column {"className":"gk-review"} -->

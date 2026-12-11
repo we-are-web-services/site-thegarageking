@@ -457,7 +457,7 @@ def start_card(title, price, text, href):
     return card(title, text, href).replace("</div>\n<!-- /wp:column -->", pa(price, "amber", cls="gk-offer-price") + "</div>\n<!-- /wp:column -->")
 
 
-body = page_hero("Garage Storage Pricing", "Pricing and offers", "Clear starting prices, a simple estimate tool, then a free design consultation to plan your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
+body = page_hero("Garage Pricing", "Pricing and offers", "Clear starting prices, a simple estimate tool, then a free design consultation to plan your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
 def group_head(title):
     return hd(3, title, color="amber")
 
@@ -522,7 +522,7 @@ body += grp(hd(2, "Recent installs")
             + gallery(["gk-local:" + f for f in ["garage-complete-1.jpg", "garage-complete-2.jpg", "garage-complete-3.jpg", "overhead-racks-two-car.jpg", "garage-complete-4.jpg",
                                                   "motorized-two-racks-dark.jpg", "overhead-rack-slatwall-door.jpg", "steel-cabinets-wall.jpg", "steel-cabinets-workbench.jpg", "motorized-rack-net-closeup.jpg"]],
                        "A finished garage installation by The Garage King"), width="1280px", pad="50")
-body += grp(pa("Below are some photos of our team and installation packages. We enjoy installing our garage organizers for you in Greater Austin and San Antonio. If you are interested in finding the right garage storage solution for you, contact us to provide some information about your garage.", align="center")
+body += grp(pa("Below are some photos of our team and installation packages. We enjoy completing garage projects for you in Greater Austin and San Antonio. If you are interested in finding the right solution for your garage, contact us to provide some information about your garage.", align="center")
             + gallery([UP + g for g in GAL], "The Garage King installation photo")
             + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("Project stories", "/garage-storage-photos/project-stories", outline=True), center=True), width="1280px")
 body += pattern("cta-band")
@@ -564,8 +564,8 @@ def review_rows(items, per=3):
     return out
 
 
-body = page_hero("Garage Storage Testimonials", "Reviews", "A few of the many testimonials from our happy clients.", UP + "2021/04/20190225_134757-scaled.jpg")
-body += grp(pa("The following are just a few of the many garage storage testimonials from our happy clients. We strive to provide best-in-class service to each and every one of our clients.", align="center")
+body = page_hero("Garage Testimonials", "Reviews", "A few of the many testimonials from our happy clients.", UP + "2021/04/20190225_134757-scaled.jpg")
+body += grp(pa("The following are just a few of the many testimonials from our happy clients. We strive to provide best-in-class service to each and every one of our clients.", align="center")
             + review_rows(GREV) + hd(2, "From HomeAdvisor", align="center") + review_rows(REV) + badges(), bg="grey", width="1180px")
 body += pattern("cta-band")
 write("page-testimonials", "Testimonials page", body)
@@ -636,7 +636,7 @@ write("page-faq", "FAQ page", body)
 body = page_hero("About The Garage King", "Family owned and operated since 2004", "", UP + "2021/04/20101129-IMG_4456-scaled.jpg").replace("min-height:46vh", "min-height:36vh").replace('"minHeight":46', '"minHeight":36')
 body += grp(cols([
     hd(2, "Independent, not a franchise") + pa(POSITION)
-    + pa("We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and floors to doors and a full renovation.")
+    + pa("We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and cabinets to floors, garage doors and a full renovation.")
     + badges(),
     im(UP + "2017/07/Garage-Organization-Garage-King-1.png", "The Garage King team under an overhead storage rack"),
 ]), width="1180px")
@@ -669,7 +669,7 @@ body = grp(hd(1, "Almost there!", align="center")
 write("page-thank-you", "Thank you page", body)
 
 # ---------- Solutions hub and product pages without a page on the current site ----------
-body = page_hero("Garage Storage Solutions", "Garage storage and garage doors", "Everything for your garage in one place: storage solutions, cabinets, floors, climate control and garage doors.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
+body = page_hero("Garage Solutions", "Garage storage and garage doors", "Everything for your garage in one place: storage solutions, cabinets, floors, climate control and garage doors.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
 body += pattern("solutions") + cta()
 write("page-solutions", "Solutions hub page", body)
 
@@ -755,7 +755,7 @@ body = grp(cols([
     + hd(2, "Complete Garage Solutions, Built as an Investment, from Storage to Garage Doors")
     + pa(POSITION)
     + pa("We offer the highest quality garage products, installed by our own crew.")
-    + pa("We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage storage solutions to the test.")
+    + pa("We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage solutions to the test.")
     + pa(OFFER, cls="gk-offer") + badges(),
 ]), width="1180px", pad="60")
 write("welcome", "Welcome", body)

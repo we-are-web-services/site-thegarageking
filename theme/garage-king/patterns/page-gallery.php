@@ -73,7 +73,7 @@
 
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "1280px"}, "align": "full", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"align": "center"} -->
-<p class="has-text-align-center">Below are some photos of our team and installation packages. We enjoy installing our garage organizers for you in Greater Austin and San Antonio. If you are interested in finding the right garage storage solution for you, contact us to provide some information about your garage.</p>
+<p class="has-text-align-center">Below are some photos of our team and installation packages. We enjoy completing garage projects for you in Greater Austin and San Antonio. If you are interested in finding the right solution for your garage, contact us to provide some information about your garage.</p>
 <!-- /wp:paragraph -->
 <!-- wp:gallery {"linkTo":"none","className":"gk-gallery-grid"} -->
 <figure class="wp-block-gallery has-nested-images columns-default is-cropped gk-gallery-grid"><!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
