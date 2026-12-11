@@ -26,7 +26,7 @@
 <p>Drag the slider to see a slatwall wall before and after.</p>
 <!-- /wp:paragraph -->
 <!-- wp:html -->
-<?php echo gk_before_after( 'sample-before-slatwall.jpg', 'sample-after-slatwall.jpg', 'A wall before and after slatwall was installed', 'A slatwall wall, before and after' ); ?>
+<?php echo gk_before_after( 'sample-before-slatwall.jpg', 'sample-after-slatwall.jpg', 'A wall before and after slatwall was installed', 'A Slatwall Wall, Before and After' ); ?>
 <!-- /wp:html -->
 </div>
 <!-- /wp:group -->
@@ -185,7 +185,7 @@
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/schedule-quote">Book a Free Design Consultation</a></div>
 <!-- /wp:button -->
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/garage-storage-photos/project-stories">Project stories</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/garage-storage-photos/project-stories">Project Stories</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->

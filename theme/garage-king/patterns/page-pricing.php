@@ -73,7 +73,7 @@
 <p class="has-muted-color has-text-color">Custom quotes also available.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
-<p class="gk-offer-price has-amber-color has-text-color">Deluxe package $8,380</p>
+<p class="gk-offer-price has-amber-color has-text-color">Deluxe Package $8,380</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -100,7 +100,7 @@
 <p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
-<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -112,7 +112,7 @@
 <p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
-<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -142,7 +142,7 @@
 <p class="has-muted-color has-text-color">Repair, replacement and new installation.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
-<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -154,7 +154,7 @@
 <p class="has-muted-color has-text-color">Book a consultation for a written price.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
-<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -172,7 +172,7 @@
 <p class="has-muted-color has-text-color">General contractor services for the whole garage.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
-<p class="gk-offer-price has-amber-color has-text-color">Custom quote</p>
+<p class="gk-offer-price has-amber-color has-text-color">Custom Quote</p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:column -->
@@ -189,7 +189,7 @@
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#financing">See financing options</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#financing">See Financing Options</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->
@@ -198,7 +198,7 @@
 <!-- /wp:html -->
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#financing">See financing options</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#financing">See Financing Options</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->
@@ -307,7 +307,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color">Buy one motor rack, get 50% off the second</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Two motor racks</p>
+<p class="has-muted-color has-text-color">Two Motor Racks</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">$6,900</p>
@@ -322,7 +322,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color">Buy two fixed racks, get one free</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Three fixed racks</p>
+<p class="has-muted-color has-text-color">Three Fixed Racks</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">$2,960</p>
@@ -340,7 +340,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color">Buy two cases of slatwall, get the third free</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Three cases of slatwall</p>
+<p class="has-muted-color has-text-color">Three Cases of Slatwall</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">$2,960</p>
@@ -355,7 +355,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color">The Deluxe Cabinet Package, 7-piece set</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Two tall, two upper and two lower cabinets with a bamboo counter top</p>
+<p class="has-muted-color has-text-color">Two Tall, Two Upper and Two Lower Cabinets with a Bamboo Counter Top</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">$7,200 (normally $8,380)</p>
@@ -369,7 +369,7 @@
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/schedule-quote">Book a call to claim current offers</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/schedule-quote">Book a Call to Claim Current Offers</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->

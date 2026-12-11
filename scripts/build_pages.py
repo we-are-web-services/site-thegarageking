@@ -308,10 +308,10 @@ def size_diagram():
 # ---------- Offers (sample, from the client's public Latest Deals document) ----------
 # Read 2026-10-28 from the document the current site's pricing page links to (the "Your Special Deals" block). Promotional pricing in it ended 2026-10-19,
 # so the site shows these as SAMPLE offers to preview the layout. The client edits this section in the page editor.
-OFFERS = [("Buy one motor rack, get 50% off the second", "Two motor racks", "$6,900"),
-          ("Buy two fixed racks, get one free", "Three fixed racks", "$2,960"),
-          ("Buy two cases of slatwall, get the third free", "Three cases of slatwall", "$2,960"),
-          ("The Deluxe Cabinet Package, 7-piece set", "Two tall, two upper and two lower cabinets with a bamboo counter top", "$7,200 (normally $8,380)")]
+OFFERS = [("Buy one motor rack, get 50% off the second", "Two Motor Racks", "$6,900"),
+          ("Buy two fixed racks, get one free", "Three Fixed Racks", "$2,960"),
+          ("Buy two cases of slatwall, get the third free", "Three Cases of Slatwall", "$2,960"),
+          ("The Deluxe Cabinet Package, 7-piece set", "Two Tall, Two Upper and Two Lower Cabinets with a Bamboo Counter Top", "$7,200 (normally $8,380)")]
 OFFERS_NOTE = "Sample offers: the October promotion, which ended on October 19, 2026, shown here to preview how current offers will look. Offer pricing is for conventional garages."
 
 
@@ -343,7 +343,7 @@ body += grp(
         pa("Our overhead storage solutions are great for storing large bulky items up and out of the way. Typically these items are used seasonally and would otherwise take up valuable floor space preventing parking, walking, and cleaning.")
         + pa("Rather than building a cumbersome wood loft our strong yet lightweight steel overhead storage racks are assembled and installed directly into the base of the roof trusses anywhere in the garage, even above garage doors! The open channel platform allows you to see your belongings from below so nothing is lost or forgotten.")
         + pa("Nine sizes are available. We mount our stationary racks across multiple ceiling joists and bolt them into your wall framing, or flush to the wall, and we accommodate all ceiling heights.")
-        + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("See pricing", "/garage-storage-pricing", outline=True)),
+        + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("See Pricing", "/garage-storage-pricing", outline=True)),
         im(UP + "2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg", "Overhead storage racks above a garage door"),
     ]) + hd(2, "Layout options for our steel overhead racks")
     + hd(3, "One car layout")
@@ -373,7 +373,7 @@ body = page_hero("Slatwall Garage Storage and Organization", "Slatwall", "A full
 body += grp(
     cols([
         pa("Slatwall is a heavy duty storage and organization system designed to carry heavy loads of weight while providing a dust free durable surface. It will give your garage a fully finished look, with complete flexibility of storage. It quickly covers up messy drywall work or unsightly concrete block walls.")
-        + pa("Slatwall is sold by the case of four 12″ × 96″ panels, with a hidden fastening system, and it accepts heavy duty shelves and accessories. Complete our contact form to learn how we can help organize your garage.") + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("See pricing", "/garage-storage-pricing", outline=True)),
+        + pa("Slatwall is sold by the case of four 12″ × 96″ panels, with a hidden fastening system, and it accepts heavy duty shelves and accessories. Complete our contact form to learn how we can help organize your garage.") + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("See Pricing", "/garage-storage-pricing", outline=True)),
         im(UP + "2013/01/slatwall.jpg", "Slatwall panels with storage accessories"),
     ]) + hd(2, "Current options")
     + cols([
@@ -437,7 +437,7 @@ def price_table(rows, head=("Product", "Regular price")):
 PKG = [("The Emerson", "Buy two racks, get one case of slatwall free.", "$2,960"),
        ("The Duke", "Buy four cases of slatwall or four racks, get two cases of slatwall or two racks free.", "$5,920"),
        ("The Earl", "Contents and price are confirmed when you book your free design consultation.", "Ask us")]
-FIN_LINKS = btns(btn("See financing options", "#financing", outline=True), center=True)
+FIN_LINKS = btns(btn("See Financing Options", "#financing", outline=True), center=True)
 
 
 def calc_block():
@@ -468,16 +468,16 @@ body += grp(hd(2, "Starting prices", color="white")
             + card_row([start_card("Motorized Overhead Storage", "Starting at $4,600", "Press a button and the platform lowers to you.", "/motorized-overhead-racks"),
                         start_card("Fixed Overhead Storage", "Starting at $1,480", "Nine sizes, for all ceiling heights.", "/overhead-racks"),
                         start_card("Slatwall", "Starting at $1,480 per case", "Four 12\u2033 \u00d7 96\u2033 panels per case.", "/slatwall"),
-                        start_card("Steel Cabinets", "Deluxe package $8,380", "Custom quotes also available.", "/steel-cabinets")])
+                        start_card("Steel Cabinets", "Deluxe Package $8,380", "Custom quotes also available.", "/steel-cabinets")])
             + card_row([start_card("Garage Floors", "Starting at $7 per sq ft", "A one car garage is about 250 square feet.", "/garage-floor-coatings"),
-                        start_card("Motorized Attic Lifts", "Custom quote", "Book a consultation for a written price.", "/lifts"),
-                        start_card("Motorized Attic Stairs", "Custom quote", "Book a consultation for a written price.", "/attic-stairs"),
+                        start_card("Motorized Attic Lifts", "Custom Quote", "Book a consultation for a written price.", "/lifts"),
+                        start_card("Motorized Attic Stairs", "Custom Quote", "Book a consultation for a written price.", "/attic-stairs"),
                         start_card("Garage Climate Control", "Starting at $3,380", "Two car garage, thermostat controlled.", "/garage-exhaust-fans")])
             + group_head("Garage Doors")
-            + card_row([start_card("Garage Doors", "Custom quote", "Repair, replacement and new installation.", "/garage-door-installation-repairs"),
-                        start_card("Garage Screens", "Custom quote", "Book a consultation for a written price.", "/garage-screens")])
+            + card_row([start_card("Garage Doors", "Custom Quote", "Repair, replacement and new installation.", "/garage-door-installation-repairs"),
+                        start_card("Garage Screens", "Custom Quote", "Book a consultation for a written price.", "/garage-screens")])
             + group_head("Also offering")
-            + card_row([start_card("Full Garage Renovation", "Custom quote", "General contractor services for the whole garage.", "/full-garage-renovation")]),
+            + card_row([start_card("Full Garage Renovation", "Custom Quote", "General contractor services for the whole garage.", "/full-garage-renovation")]),
             bg="ink", color="white")
 body += grp(hd(2, "Estimate your project", align="center") + pa("Add the products you are thinking about and see an estimate at regular prices.", align="center")
             + FIN_LINKS + calc_block() + FIN_LINKS
@@ -495,7 +495,7 @@ body += grp(hd(2, "Details") + details_long("What is included with each product"
             + details_long("Full regular price list", [f"{a}: {b}" for a, b in PRICES]), width="900px", pad="50")
 body += grp(hd(2, "Current offers", color="white", align="center")
             + pa("Limited-time offers on racks, slatwall and cabinet packages. Book your free design consultation to claim them.", "muted", align="center")
-            + offers_block() + btns(btn("Book a call to claim current offers", "/schedule-quote"), center=True), bg="black", color="white", width="1000px", pad="50")
+            + offers_block() + btns(btn("Book a Call to Claim Current Offers", "/schedule-quote"), center=True), bg="black", color="white", width="1000px", pad="50")
 body += grp(hd(2, "Popular packages", color="white") + pa("Three popular combinations. Ask about them when you book your free design consultation.", "muted")
             + card_row([card(n, d, ).replace("</div>\n<!-- /wp:column -->", pa(x, "white", size="small") + "</div>\n<!-- /wp:column -->") for n, d, x in PKG]),
             bg="ink", color="white")
@@ -517,14 +517,14 @@ GAL = """2021/04/20170303_180905-scaled.jpg 2021/04/20210212_101134-scaled.jpg 2
 body = page_hero("Our Work", "Photo gallery", "Photos of our team and installations in Greater Austin and San Antonio.", UP + "2021/04/20101129-IMG_4456-scaled.jpg")
 body += grp(hd(2, "Before and after")
             + pa("Drag the slider to see a slatwall wall before and after.")
-            + before_after("sample-before-slatwall.jpg", "sample-after-slatwall.jpg", "A wall before and after slatwall was installed", "A slatwall wall, before and after"), width="1280px", pad="50")
+            + before_after("sample-before-slatwall.jpg", "sample-after-slatwall.jpg", "A wall before and after slatwall was installed", "A Slatwall Wall, Before and After"), width="1280px", pad="50")
 body += grp(hd(2, "Recent installs")
             + gallery(["gk-local:" + f for f in ["garage-complete-1.jpg", "garage-complete-2.jpg", "garage-complete-3.jpg", "overhead-racks-two-car.jpg", "garage-complete-4.jpg",
                                                   "motorized-two-racks-dark.jpg", "overhead-rack-slatwall-door.jpg", "steel-cabinets-wall.jpg", "steel-cabinets-workbench.jpg", "motorized-rack-net-closeup.jpg"]],
                        "A finished garage installation by The Garage King"), width="1280px", pad="50")
 body += grp(pa("Below are some photos of our team and installation packages. We enjoy completing garage projects for you in Greater Austin and San Antonio. If you are interested in finding the right solution for your garage, contact us to provide some information about your garage.", align="center")
             + gallery([UP + g for g in GAL], "The Garage King installation photo")
-            + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("Project stories", "/garage-storage-photos/project-stories", outline=True), center=True), width="1280px")
+            + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("Project Stories", "/garage-storage-photos/project-stories", outline=True), center=True), width="1280px")
 body += pattern("cta-band")
 write("page-gallery", "Gallery page", body)
 
@@ -665,7 +665,7 @@ body = grp(hd(1, "Almost there!", align="center")
            + pa("Choose a time now to hear your current offers. If you join from a computer we can review garage layouts and pricing with you, and if you would like, we can even take a look at your garage on video.", align="center")
            + "<!-- wp:shortcode -->\n[gk_scheduler]\n<!-- /wp:shortcode -->\n"
            + pa("For quality assurance, we are unable to install materials that were purchased independently.", align="center", size="small")
-           + btns(btn("See our work", "/garage-storage-photos"), center=True), width="900px", pad="60")
+           + btns(btn("See Our Work", "/garage-storage-photos"), center=True), width="900px", pad="60")
 write("page-thank-you", "Thank you page", body)
 
 # ---------- Solutions hub and product pages without a page on the current site ----------
@@ -709,7 +709,7 @@ simple_product("page-ventilation", "Garage Climate Control", "Garage ventilation
 body = page_hero("Project Stories", "Coming soon", "Before and after stories from real Greater Austin and Greater San Antonio garages.", UP + "2021/04/20101129-IMG_4456-scaled.jpg")
 body += grp(hd(2, "Coming soon", align="center")
             + pa("We are putting together project stories: the garage we started with, the plan, and the finished result. In the meantime, see photos of our work or complete our contact form to start planning yours.", align="center")
-            + btns(btn("See our photo gallery", "/garage-storage-photos"), btn("Book a Free Design Consultation", "/schedule-quote", outline=True), center=True), width="720px")
+            + btns(btn("See Our Photo Gallery", "/garage-storage-photos"), btn("Book a Free Design Consultation", "/schedule-quote", outline=True), center=True), width="720px")
 body += pattern("cta-band")
 write("page-project-stories", "Project stories page", body)
 
@@ -761,13 +761,13 @@ body = grp(cols([
 write("welcome", "Welcome", body)
 
 body = grp(hd(2, "Trusted across Central Texas", align="center") + pa("4.9 Google rating. A few words from our customers.", align="center")
-           + review_rows(GREV[:3]) + btns(btn("Read more reviews", "/testimonials"), center=True), bg="grey", width="1180px")
+           + review_rows(GREV[:3]) + btns(btn("Read More Reviews", "/testimonials"), center=True), bg="grey", width="1180px")
 write("reviews", "Reviews", body)
 
 slides = [pa("★★★★★") + pa(t) + pa(who, size="small", cls="gk-review__who") for t, who in GREV]
 body = ("<?php if ( is_page( array( 'schedule-quote', 'ga-thank-you-page-garage-talk', 'contact-us', 'ga', 'ma', 'nextdoor', 'sael', 'testimonials' ) ) ) { return; } ?>\n"
         + grp(hd(2, "What our customers say", align="center") + carousel(slides, "Customer reviews")
-              + btns(btn("Read more reviews", "/testimonials"), center=True), bg="grey", width="1180px", pad="50", cls="gk-section gk-review-carousel"))
+              + btns(btn("Read More Reviews", "/testimonials"), center=True), bg="grey", width="1180px", pad="50", cls="gk-section gk-review-carousel"))
 write("reviews-carousel", "Reviews carousel", body)
 
 # ---------- Draft pages: built from what the page needs; real content comes from the client ----------
@@ -901,5 +901,5 @@ write("page-terms", "Terms of Use and SMS Terms", body)
 
 # ---------- Home page: offers band ----------
 write("offers-band", "Offers band", grp(hd(2, "Current offers", color="white", align="center") + offers_block()
-      + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("See pricing", "/garage-storage-pricing", outline=True), center=True),
+      + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("See Pricing", "/garage-storage-pricing", outline=True), center=True),
       bg="black", color="white", pad="50"))

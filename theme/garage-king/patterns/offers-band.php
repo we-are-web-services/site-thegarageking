@@ -19,7 +19,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color">Buy one motor rack, get 50% off the second</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Two motor racks</p>
+<p class="has-muted-color has-text-color">Two Motor Racks</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">$6,900</p>
@@ -34,7 +34,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color">Buy two fixed racks, get one free</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Three fixed racks</p>
+<p class="has-muted-color has-text-color">Three Fixed Racks</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">$2,960</p>
@@ -52,7 +52,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color">Buy two cases of slatwall, get the third free</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Three cases of slatwall</p>
+<p class="has-muted-color has-text-color">Three Cases of Slatwall</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">$2,960</p>
@@ -67,7 +67,7 @@
 <h3 class="wp-block-heading has-white-color has-text-color">The Deluxe Cabinet Package, 7-piece set</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
-<p class="has-muted-color has-text-color">Two tall, two upper and two lower cabinets with a bamboo counter top</p>
+<p class="has-muted-color has-text-color">Two Tall, Two Upper and Two Lower Cabinets with a Bamboo Counter Top</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"textColor": "amber", "className": "gk-offer-price"} -->
 <p class="gk-offer-price has-amber-color has-text-color">$7,200 (normally $8,380)</p>
@@ -84,7 +84,7 @@
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/schedule-quote">Book a Free Design Consultation</a></div>
 <!-- /wp:button -->
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/garage-storage-pricing">See pricing</a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/garage-storage-pricing">See Pricing</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->

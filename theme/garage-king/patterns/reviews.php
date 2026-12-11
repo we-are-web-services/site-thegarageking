@@ -54,7 +54,7 @@
 <!-- /wp:columns -->
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/testimonials">Read more reviews</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/testimonials">Read More Reviews</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->
