@@ -819,7 +819,7 @@ body += grp(draft_note("Justin gave only the name, Motorized Attic Stairs. The t
 body += pattern("cta-band")
 write("page-attic-stairs", "Motorized Attic Stairs", body)
 
-body = page_hero("Garage Screens", "Garage Doors", "Fresh air and a bug free garage, with the door open.", UP + "2021/04/20190718_125822-scaled.jpg")
+body = page_hero("Garage Screens", "", "Fresh air and a bug free garage, with the door open.", UP + "2021/04/20190718_125822-scaled.jpg")
 body += grp(draft_note("Justin gave only the name, Garage Screens, under Garage Doors. The text below is general and needs his real details.",
                        ["What the product is (retractable or fixed screens for the door opening), the brand and how it works", "Sizes and the doors it fits", "Warranty", "How long an installation takes",
                         "Photos or a short video of a screen installed", "Price, or a custom quote"])
