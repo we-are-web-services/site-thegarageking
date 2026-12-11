@@ -148,7 +148,7 @@ def page_hero(title, eyebrow, lead, img):
             f'"contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{{"type":"constrained"}}}} -->\n'
             f'<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh">'
             f'<span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span>'
-            f'<img class="wp-block-cover__image-background" alt="" src="{ea(img)}" data-object-fit="cover"{TOP_FOCUS if "IMG_4456" in img else (TOP_FOCUS.replace("30%", "42%") if "IMG_4462" in img else "")}/>'
+            f'<img class="wp-block-cover__image-background" alt="" src="{ea(img)}" data-object-fit="cover"{TOP_FOCUS if "IMG_4456" in img else (TOP_FOCUS.replace("30%", "42%") if "IMG_4462" in img else (TOP_FOCUS.replace("30%", "78%") if "steel-cabinets-workbench" in img else ""))}/>'
             f'<div class="wp-block-cover__inner-container">{inner}</div></div>\n<!-- /wp:cover -->\n')
 
 
