@@ -92,9 +92,6 @@
 <figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20101129-IMG_4491-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
 <!-- /wp:image -->
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20190225_135201-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
-<!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
 <figure class="wp-block-image size-large"><img src="<?php echo gk_placeholder( '2021/04/20210329_134101-scaled.jpg' ); ?>" alt="The Garage King installation photo"/></figure>
 <!-- /wp:image -->
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
