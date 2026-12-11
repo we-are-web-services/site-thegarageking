@@ -29,7 +29,7 @@ $groups = array(
 <p class="gk-eyebrow has-amber-color has-text-color">Our solutions</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"textColor":"white"} -->
-<h2 class="wp-block-heading has-white-color has-text-color">Everything your garage needs, from storage to doors</h2>
+<h2 class="wp-block-heading has-white-color has-text-color">Everything your garage needs, from storage to garage doors</h2>
 <!-- /wp:heading -->
 <?php foreach ( $groups as $group_title => $cards ) : ?>
 <!-- wp:heading {"level":3,"textColor":"amber"} -->

@@ -136,7 +136,7 @@ add_action( 'template_redirect', function () {
  */
 function gk_seo_descriptions() {
 	return array(
-		'home'                             => 'The boutique, family owned and operated expert in full garage renovations, including floors, doors and storage solution systems, built as a lasting investment in your home. Serving Greater Austin and Greater San Antonio.',
+		'home'                             => 'The boutique, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home. Serving Greater Austin and Greater San Antonio.',
 		'overhead-racks'                   => 'Strong, lightweight steel overhead storage racks in nine sizes, installed by The Garage King for all ceiling heights.',
 		'motorized-overhead-racks'         => 'Motorized overhead storage racks that lower with the press of a button, with a wireless remote and safety net, installed by The Garage King.',
 		'slatwall'                         => 'Heavy duty slatwall garage organization in four finishes, installed by The Garage King in Greater Austin and Greater San Antonio.',

@@ -22,7 +22,7 @@
 <h2 class="wp-block-heading">Independent, not a franchise</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>The boutique, family owned and operated expert in full garage renovations, including floors, doors and storage solution systems, built as a lasting investment in your home.</p>
+<p>The boutique, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and floors to doors and a full renovation.</p>

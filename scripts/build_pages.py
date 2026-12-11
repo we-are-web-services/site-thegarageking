@@ -330,7 +330,7 @@ def offers_block(heading_color="white"):
 
 SIZES = ["8×4 Enduro Deck", "8×3", "8×2", "6×4", "6×3", "6×2", "4×4", "4×3", "4×2"]
 TAG = "Can't find a thing? Ask the Garage King!"
-POSITION = "The boutique, family owned and operated expert in full garage renovations, including floors, doors and storage solution systems, built as a lasting investment in your home."
+POSITION = "The boutique, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home."
 OFFER = "Complete our contact form to book your free design consultation and hear our current offers."
 SERVICE_AREA = "We serve all Greater Austin, Greater San Antonio and surrounding areas."
 SERVICE_CTA = "Don't see your town? Complete our contact form for a consultation to see if we can provide for your needs and service area."
@@ -669,7 +669,7 @@ body = grp(hd(1, "Almost there!", align="center")
 write("page-thank-you", "Thank you page", body)
 
 # ---------- Solutions hub and product pages without a page on the current site ----------
-body = page_hero("Garage Storage Solutions", "Garage doors and storage", "Everything for your garage in one place: garage doors, storage solutions, cabinets, floors and climate control.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
+body = page_hero("Garage Storage Solutions", "Garage storage and garage doors", "Everything for your garage in one place: storage solutions, cabinets, floors, climate control and garage doors.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
 body += pattern("solutions") + cta()
 write("page-solutions", "Solutions hub page", body)
 
@@ -752,7 +752,7 @@ print("pages written:", len(list(PAT.glob("page-*.php"))))
 body = grp(cols([
     im(UP + "2017/07/Garage-Organization-Garage-King-1.png", "The Garage King team under an overhead storage rack"),
     pa("Organize your garage!", cls="gk-eyebrow")
-    + hd(2, "Garage renovations built as an investment, from floors to storage")
+    + hd(2, "Complete Garage Solutions, Built as an Investment, from Storage to Garage Doors")
     + pa(POSITION)
     + pa("We offer the highest quality garage products, installed by our own crew.")
     + pa("We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage storage solutions to the test.")
@@ -816,10 +816,10 @@ body = page_hero("Full Garage Renovation", "General contractor services", "One c
 body += grp(draft_note("Justin gave only the line: Full Garage Renovation General Contractor Services. The text below is general and needs his real details.",
                        ["What work The Garage King manages as general contractor (electrical, drywall, painting, concrete, insulation and others)", "Whether the crew does the work or subcontracts it",
                         "License and insurance details", "Photos of a full renovation, start to finish", "How a project is priced and scheduled"])
-            + cols([pa("A full garage renovation brings the storage, floors, doors and finishes together in one plan, managed by The Garage King as your general contractor.")
+            + cols([pa("A full garage renovation brings the storage, cabinets, floors and garage doors together in one plan, managed by The Garage King as your general contractor.")
                     + pa("Instead of coordinating several companies, you work with one team that plans the whole garage, schedules the work and stands behind the result.")
                     + btns(btn("Book a Free Design Consultation", "/schedule-quote")),
-                    ul(["One team and one plan for the whole garage", "Storage, floors, doors and finishes planned together", "General contractor services",
+                    ul(["One team and one plan for the whole garage", "Storage, cabinets, floors and garage doors planned together", "General contractor services",
                         "Scope of work: details from the client"], cls="gk-checks")]),
             width="1180px", pad="60")
 body += pattern("cta-band")

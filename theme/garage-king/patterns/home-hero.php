@@ -17,7 +17,7 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 
 <!-- wp:group {"className":"gk-hero__details gk-hero__details--desktop","layout":{"type":"constrained"}} -->
 <div class="wp-block-group gk-hero__details gk-hero__details--desktop"><!-- wp:paragraph {"textColor":"muted","fontSize":"medium","style":{"layout":{"selfStretch":"fixed","flexSize":"36rem"}}} -->
-<p class="has-muted-color has-text-color has-medium-font-size">Full garage renovations, including floors, doors and storage solution systems, built as a lasting investment and professionally installed for Greater Austin and Greater San Antonio homeowners. Most storage installations are finished in a single day.</p>
+<p class="has-muted-color has-text-color has-medium-font-size">Full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment and professionally installed for Greater Austin and Greater San Antonio homeowners. Most storage installations are finished in a single day.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"style":{"spacing":{"blockGap":"1.5rem"}}} -->
@@ -34,7 +34,7 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 <!-- /wp:cover -->
 <!-- wp:group {"align":"full","backgroundColor":"black","className":"gk-hero__details gk-hero__details--mobile","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull gk-hero__details gk-hero__details--mobile has-black-background-color has-background"><!-- wp:paragraph {"textColor":"muted","fontSize":"medium","style":{"layout":{"selfStretch":"fixed","flexSize":"36rem"}}} -->
-<p class="has-muted-color has-text-color has-medium-font-size">Full garage renovations, including floors, doors and storage solution systems, built as a lasting investment and professionally installed for Greater Austin and Greater San Antonio homeowners. Most storage installations are finished in a single day.</p>
+<p class="has-muted-color has-text-color has-medium-font-size">Full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment and professionally installed for Greater Austin and Greater San Antonio homeowners. Most storage installations are finished in a single day.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"style":{"spacing":{"blockGap":"1.5rem"}}} -->

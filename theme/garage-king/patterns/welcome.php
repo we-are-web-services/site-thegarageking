@@ -19,10 +19,10 @@
 <p class="gk-eyebrow">Organize your garage!</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Garage renovations built as an investment, from floors to storage</h2>
+<h2 class="wp-block-heading">Complete Garage Solutions, Built as an Investment, from Storage to Garage Doors</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>The boutique, family owned and operated expert in full garage renovations, including floors, doors and storage solution systems, built as a lasting investment in your home.</p>
+<p>The boutique, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>We offer the highest quality garage products, installed by our own crew.</p>

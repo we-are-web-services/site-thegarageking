@@ -49,7 +49,7 @@
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "2rem", "left": "2rem"}}}} -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:paragraph -->
-<p>A full garage renovation brings the storage, floors, doors and finishes together in one plan, managed by The Garage King as your general contractor.</p>
+<p>A full garage renovation brings the storage, cabinets, floors and garage doors together in one plan, managed by The Garage King as your general contractor.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>Instead of coordinating several companies, you work with one team that plans the whole garage, schedules the work and stands behind the result.</p>
@@ -68,7 +68,7 @@
 <li>One team and one plan for the whole garage</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Storage, floors, doors and finishes planned together</li>
+<li>Storage, cabinets, floors and garage doors planned together</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li>General contractor services</li>
