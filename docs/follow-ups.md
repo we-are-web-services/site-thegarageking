@@ -86,7 +86,7 @@ Compared against everything above. Items already built need no action; new reque
 ## H. From Justin's Dec 3 notes (David, 2026-12-11)
 
 **Quality message checklist** (convey an investment in quality work without saying "budget"; most of it already has a place in the build, the details are what is missing):
-- [ ] Lead each page with the problem solved before the products (plan agreed with David 2026-12-11; see the home page and Garage Storage page first)
+- [ ] **Pitch to Justin, then do after launch (David, 2026-12-11):** lead each page with the problem solved before the products. Needs Justin's input for every page (the problem his customers describe, in their words). Plan: Home hero and each product page open with the problem in two sentences, then how the crew solves it, then specs and photos; product names stay in titles and menus for search; the quote form's first question becomes "What's the problem in your garage?"
 - [ ] "Starting at" prices stay on the Pricing page (done); keep them, they filter by themselves
 - [ ] Our Process page: real steps, who comes to the house, how long, what you do not have to do (needs Justin's details)
 - [ ] Warranty and workmanship guarantee: terms and length (needs Justin)
