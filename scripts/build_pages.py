@@ -138,13 +138,17 @@ def pattern(slug):
     return f'<!-- wp:pattern {{"slug":"garage-king/{slug}"}} /-->\n'
 
 
+# The team photo has heads near the top edge: keep the top in view when the hero crops it.
+TOP_FOCUS = ' style="object-position:50% 30%"'
+
+
 def page_hero(title, eyebrow, lead, img):
     inner = ((pa(eyebrow, "amber", cls="gk-eyebrow") if eyebrow else "") + hd(1, title, "white") + (pa(lead, "muted", size="medium") if lead else ""))
     return (f'<!-- wp:cover {{"url":"{ea(img)}","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh",'
             f'"contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{{"type":"constrained"}}}} -->\n'
             f'<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh">'
             f'<span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span>'
-            f'<img class="wp-block-cover__image-background" alt="" src="{ea(img)}" data-object-fit="cover"/>'
+            f'<img class="wp-block-cover__image-background" alt="" src="{ea(img)}" data-object-fit="cover"{TOP_FOCUS if "IMG_4456" in img else ""}/>'
             f'<div class="wp-block-cover__inner-container">{inner}</div></div>\n<!-- /wp:cover -->\n')
 
 
