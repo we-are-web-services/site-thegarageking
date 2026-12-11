@@ -30,8 +30,8 @@
 <!-- wp:paragraph -->
 <p>The professional, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home.</p>
 <!-- /wp:paragraph -->
-<!-- wp:list {"className":"gk-checks"} -->
-<ul class="gk-checks"><!-- wp:list-item -->
+<!-- wp:list {"className":"gk-checks gk-checks--facts"} -->
+<ul class="gk-checks gk-checks--facts"><!-- wp:list-item -->
 <li>Toll free: <a href="tel:+18446945464">844-MY-GKING (844-694-5464)</a></li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->

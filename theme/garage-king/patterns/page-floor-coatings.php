@@ -68,19 +68,19 @@
 <!-- /wp:heading -->
 <!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>Prepare the surface</li>
+<li>Prepare the Surface</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Repair cracks</li>
+<li>Repair Cracks</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Apply the base coat</li>
+<li>Apply the Base Coat</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Broadcast the colour flake</li>
+<li>Broadcast the Colour Flake</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Seal with a clear top coat</li>
+<li>Seal with a Clear Top Coat</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

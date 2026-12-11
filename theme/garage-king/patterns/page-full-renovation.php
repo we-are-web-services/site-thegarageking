@@ -65,16 +65,16 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>One team and one plan for the whole garage</li>
+<li>One Team and One Plan for the Whole Garage</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Storage, cabinets, floors and garage doors planned together</li>
+<li>Storage, Cabinets, Floors and Garage Doors Planned Together</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>General contractor services</li>
+<li>General Contractor Services</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Scope and price confirmed in writing before work begins</li>
+<li>Scope and Price Confirmed in Writing Before Work Begins</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

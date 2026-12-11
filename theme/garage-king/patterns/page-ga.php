@@ -15,22 +15,22 @@
 <!-- /wp:paragraph -->
 <!-- wp:list {"className":"gk-checks gk-checks--light"} -->
 <ul class="gk-checks gk-checks--light"><!-- wp:list-item -->
-<li>Motorized overhead storage racks</li>
+<li>Motorized Overhead Storage Racks</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Overhead storage solutions</li>
+<li>Overhead Storage Solutions</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li>Slatwall</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Steel cabinets</li>
+<li>Steel Cabinets</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Floor coatings</li>
+<li>Floor Coatings</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Garage ventilation</li>
+<li>Garage Ventilation</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

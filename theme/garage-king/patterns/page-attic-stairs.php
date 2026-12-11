@@ -68,19 +68,19 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>Access to the attic without a ladder</li>
+<li>Access to the Attic Without a Ladder</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Operated at the press of a button</li>
+<li>Operated at the Press of a Button</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Pairs with attic lifts, overhead storage and slatwall</li>
+<li>Pairs with Attic Lifts, Overhead Storage and Slatwall</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Professional installation by our own crew</li>
+<li>Professional Installation by Our Own Crew</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Sized to your attic opening, confirmed in your written price</li>
+<li>Sized to Your Attic Opening, Confirmed in Your Written Price</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

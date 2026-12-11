@@ -82,7 +82,26 @@ def im(url, alt, cap=None, cls="gk-photo"):
             f'<img src="{ea(url)}" alt="{ea(alt)}"/>{fc}</figure>\n<!-- /wp:image -->\n')
 
 
+SMALL = {"a", "an", "and", "as", "at", "but", "by", "for", "in", "of", "on", "or", "the", "to", "with", "per", "nor", "lb."}
+
+
+def tc(text):
+    """Title Case for short phrases: every word capitalized, small words lowercase (never the first)."""
+    if "<" in text or text.endswith("."):
+        return text
+    out = []
+    for i, w in enumerate(text.split(" ")):
+        if i and w.lower() in SMALL:
+            out.append(w.lower())
+        else:
+            out.append("-".join(x[:1].upper() + x[1:] for x in w.split("-")))
+    return " ".join(out)
+
+
 def ul(items, cls=""):
+    # Site rule: complete sentences end with a period; phrases are Title Case with no period, never mixed.
+    if "gk-checks" in cls and "gk-checks--facts" not in cls:
+        items = [tc(x) for x in items]
     a = f' {{"className":"{cls}"}}' if cls else ""
     c = f' class="{cls}"' if cls else ""
     li = "".join(f"<!-- wp:list-item -->\n<li>{x}</li>\n<!-- /wp:list-item -->\n" for x in items)
@@ -578,7 +597,7 @@ body += grp(cols([
     + pa(POSITION)
     + ul([f'Toll free: <a href="tel:{TOLL_TEL}">{TOLL} (844-694-5464)</a>', f'Austin: <a href="tel:{AUS_TEL}">{AUS}</a>', f'San Antonio: <a href="tel:{SA_TEL}">{SA}</a>',
           f'Email: <a href="mailto:{EMAIL}">{EMAIL}</a>', "E-fax: (512) 879-9111", "Business hours: Monday to Friday, 8 am to 4 pm",
-          "Austin showroom, by appointment only: 12900 Trails End Rd, Ste. 2A, Leander, TX 78641"], cls="gk-checks") + badges(),
+          "Austin showroom, by appointment only: 12900 Trails End Rd, Ste. 2A, Leander, TX 78641"], cls="gk-checks gk-checks--facts") + badges(),
     hd(2, "Send us a message") + "<!-- wp:shortcode -->\n[gk_quote_form source=\"contact\"]\n<!-- /wp:shortcode -->\n",
 ]), width="1180px")
 write("page-contact", "Contact page", body)

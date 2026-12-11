@@ -68,19 +68,19 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>No ladder and no carrying heavy items overhead</li>
+<li>No Ladder and No Carrying Heavy Items Overhead</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Uses attic space that is hard to reach otherwise</li>
+<li>Uses Attic Space That Is Hard to Reach Otherwise</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Pairs with motorized and fixed overhead storage, slatwall and steel cabinets for a complete garage</li>
+<li>Pairs with Motorized and Fixed Overhead Storage, Slatwall and Steel Cabinets for a Complete Garage</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Professional installation by our own crew</li>
+<li>Professional Installation by Our Own Crew</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Sized to your attic and what you store, confirmed in your written price</li>
+<li>Sized to Your Attic and What You Store, Confirmed in Your Written Price</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

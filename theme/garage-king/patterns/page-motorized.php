@@ -38,19 +38,19 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>Wireless remote with keyed lockout</li>
+<li>Wireless Remote with Keyed Lockout</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Super duty seat belt webbing with 1,500 lb. break strength per corner</li>
+<li>Super Duty Seat Belt Webbing with 1,500 lb. Break Strength per Corner</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Four-point outside corner lift system for platform stability</li>
+<li>Four-Point Outside Corner Lift System for Platform Stability</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>No ladder, no lifting heavy bins overhead</li>
+<li>No Ladder, No Lifting Heavy Bins Overhead</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Backed by our workmanship guarantee and product warranty</li>
+<li>Backed by Our Workmanship Guarantee and Product Warranty</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

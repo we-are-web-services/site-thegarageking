@@ -68,16 +68,16 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>Open the door and keep the bugs out</li>
+<li>Open the Door and Keep the Bugs Out</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Pairs with new garage doors and ventilation</li>
+<li>Pairs with New Garage Doors and Ventilation</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Professional installation by our own crew</li>
+<li>Professional Installation by Our Own Crew</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Sized to your door, confirmed in your written price</li>
+<li>Sized to Your Door, Confirmed in Your Written Price</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->

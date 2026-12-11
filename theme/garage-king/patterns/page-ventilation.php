@@ -38,16 +38,16 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>Cools the garage up to 20 degrees, the attic up to 40</li>
+<li>Cools the Garage Up to 20 Degrees, the Attic Up to 40</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Thermostat controlled</li>
+<li>Thermostat Controlled</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Pairs with storage for a usable workshop or hobby space</li>
+<li>Pairs with Storage for a Usable Workshop or Hobby Space</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Installed by our own crew and set up to suit your garage</li>
+<li>Installed by Our Own Crew and Set Up to Suit Your Garage</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
