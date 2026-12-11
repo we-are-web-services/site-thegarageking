@@ -19,7 +19,12 @@ $qa = array(
 <!-- wp:details -->
 <details class="wp-block-details"><summary><?php echo esc_html( $q[0] ); ?></summary><!-- wp:paragraph {"placeholder":"Answer"} -->
 <p><?php echo esc_html( $q[1] ); ?></p>
-<!-- /wp:paragraph --></details>
+<!-- /wp:paragraph --><?php if ( false !== stripos( $q[1], 'contact form' ) ) : ?>
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contact-us">Complete Our Contact Form</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --><?php endif; ?></details>
 <!-- /wp:details -->
 <?php endforeach; ?>
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->

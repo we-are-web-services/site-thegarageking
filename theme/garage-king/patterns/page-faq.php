@@ -39,7 +39,13 @@
 <!-- wp:details -->
 <details class="wp-block-details"><summary>What areas do you serve?</summary><!-- wp:paragraph -->
 <p>We serve all Greater Austin, Greater San Antonio and surrounding areas. Don't see your town? Complete our contact form and we will let you know if we can provide for your needs and service area.</p>
-<!-- /wp:paragraph --></details>
+<!-- /wp:paragraph --><!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contact-us">Complete Our Contact Form</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</details>
 <!-- /wp:details -->
 <!-- wp:details -->
 <details class="wp-block-details"><summary>How do overhead racks attach?</summary><!-- wp:paragraph -->
@@ -59,7 +65,13 @@
 <!-- wp:details -->
 <details class="wp-block-details"><summary>Do you repair garage doors, or only install new ones?</summary><!-- wp:paragraph -->
 <p>We offer garage door repair and service, door replacement and new door installation. Complete our contact form to tell us what your door is doing.</p>
-<!-- /wp:paragraph --></details>
+<!-- /wp:paragraph --><!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contact-us">Complete Our Contact Form</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</details>
 <!-- /wp:details -->
 <!-- wp:details -->
 <details class="wp-block-details"><summary>How do I know if my garage door needs repair or replacement?</summary><!-- wp:paragraph -->
@@ -74,7 +86,13 @@
 <!-- wp:details -->
 <details class="wp-block-details"><summary>How do I get a price?</summary><!-- wp:paragraph -->
 <p>Our regular pricing is on the Pricing page. For a plan and written price for your garage, complete our contact form and book a free consultation, by phone or video.</p>
-<!-- /wp:paragraph --></details>
+<!-- /wp:paragraph --><!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contact-us">Complete Our Contact Form</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</details>
 <!-- /wp:details -->
 </div>
 <!-- /wp:group -->

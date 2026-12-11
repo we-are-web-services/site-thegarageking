@@ -189,12 +189,13 @@ def gallery(urls, alt):
 
 
 def details(q, a):
+    extra = btns(btn("Complete Our Contact Form", "/contact-us", outline=True)) if "ontact form" in a else ""
     return (f"<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>{e(q)}</summary>"
-            f"<!-- wp:paragraph -->\n<p>{e(a)}</p>\n<!-- /wp:paragraph --></details>\n<!-- /wp:details -->\n")
+            f"<!-- wp:paragraph -->\n<p>{e(a)}</p>\n<!-- /wp:paragraph -->{extra}</details>\n<!-- /wp:details -->\n")
 
 
 def details_long(q, paras):
-    inner = "".join(pa(x) for x in paras)
+    inner = "".join(x if x.startswith("<!--") else pa(x) for x in paras)
     return f"<!-- wp:details -->\n<details class=\"wp-block-details\"><summary>{e(q)}</summary>{inner}</details>\n<!-- /wp:details -->\n"
 
 
@@ -393,7 +394,7 @@ body = page_hero("Slatwall Garage Storage and Organization", "Slatwall", "A full
 body += grp(
     cols([
         pa("Slatwall is a heavy duty storage and organization system designed to carry heavy loads of weight while providing a dust free durable surface. It will give your garage a fully finished look, with complete flexibility of storage. It quickly covers up messy drywall work or unsightly concrete block walls.")
-        + pa("Slatwall is sold by the case of four 12″ × 96″ panels, with a hidden fastening system, and it accepts heavy duty shelves and accessories. Complete our contact form to learn how we can help organize your garage.") + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("See Pricing", "/garage-storage-pricing", outline=True)),
+        + pa("Slatwall is sold by the case of four 12″ × 96″ panels, with a hidden fastening system, and it accepts heavy duty shelves and accessories. Complete our contact form to learn how we can help organize your garage.") + btns(btn("Book a Free Design Consultation", "/schedule-quote"), btn("Complete Our Contact Form", "/contact-us", outline=True), btn("See Pricing", "/garage-storage-pricing", outline=True)),
         im(UP + "2013/01/slatwall.jpg", "Slatwall panels with storage accessories"),
     ]) + hd(2, "Current Options")
     + cols([
@@ -426,7 +427,7 @@ write("page-slatwall", "Slatwall page", body)
 body = page_hero("Steel Cabinets", "Garage Cabinets", "Coming soon: a new cabinet line built for quality, durability and security.", UP + "2012/03/Slatwall-Garage-King-882x563.jpg")
 body += grp(
     pa("Cabinets coming soon! We are in research and development of a new cabinet line that we are confident will continue to lead the industry for quality, durability, and security.")
-    + pa("Complete our contact form to hear about the storage solution systems available right now, including overhead storage and slatwall, or to find out when our steel cabinets will be back.")
+    + pa("Complete our contact form to hear about the storage solution systems available right now, including overhead storage and slatwall, or to find out when our steel cabinets will be back.") + btns(btn("Complete Our Contact Form", "/contact-us"))
     + btns(btn("Book a Free Design Consultation", "/schedule-quote")), width="820px")
 body += grp(hd(2, "Recent Installs") + photos([("steel-cabinets-wall.jpg", "A wall of gray steel cabinets"),
                                                  ("steel-cabinets-open.jpg", "Gray steel cabinets with the doors open and shelves showing"),
@@ -511,7 +512,7 @@ body += grp(hd(2, "Details") + details_long("What Is Included with Each Product"
                 "Garage climate control: cools your garage up to 20 degrees and the attic up to 40 degrees, with a thermostat and two premium aluminum intake vents with insect screens."])
             + details_long("Accessories and Add-Ons", [f"{tc(a)}: {tc(b)}" for a, b in EXTRAS])
             + details_long("What Counts as a Conventional Garage", ["A 9′ ceiling height (typically no additional charge for ceilings under 11′)", "A flat ceiling, rather than cathedral, vaulted, gable or sloped", "A garage attached to a home built after 2004",
-                                                                      "Have a taller ceiling? We specialize in tall ceilings. Complete our contact form for a customized quote."])
+                                                                      "Have a taller ceiling? We specialize in tall ceilings. Complete our contact form for a customized quote.", btns(btn("Complete Our Contact Form", "/contact-us", outline=True))])
             + details_long("Full Regular Price List", [f"{tc(a)}: {tc(b)}" for a, b in PRICES]), width="900px", pad="50")
 body += grp(hd(2, "Current Offers", color="white", align="center")
             + pa("Limited-time offers on racks, slatwall and cabinet packages. Book your free design consultation to claim them.", "muted", align="center")
@@ -853,7 +854,7 @@ body += grp(hd(2, "Three Ways We Can Help", color="white")
                         card("New Installation", "A new door for a new garage or a renovation, planned together with your storage, cabinets and floor.")])
             + btns(btn("Book a Free Design Consultation", "/schedule-quote"), center=True), bg="ink", color="white")
 body += grp(cols([hd(2, "Part of a Complete Garage Renovation") + pa("A finished garage includes the door. Because we are already planning your storage, we can plan your door at the same time, with one crew and one written price.")
-                  + pa("Complete our contact form to tell us about your door, and we will reply within 24 hours."),
+                  + pa("Complete our contact form to tell us about your door, and we will reply within 24 hours.") + btns(btn("Complete Our Contact Form", "/contact-us")),
                   hd(3, "Common Questions") + details("Do you repair garage doors, or only install new ones?", "We offer repair and service, replacement and new installation.")
                   + details("How do I know if I need a repair or a new door?", "Noise, a stuck or slow door or an uneven door is often a repair. An older, damaged or badly worn door is often better replaced. We will look at it with you and give a written price either way.")]),
             width="1180px", pad="60")
