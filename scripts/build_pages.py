@@ -354,7 +354,7 @@ def offers_block(heading_color="white"):
 
 
 SIZES = ["8×4 Enduro Deck", "8×3", "8×2", "6×4", "6×3", "6×2", "4×4", "4×3", "4×2"]
-TAG = "Can't find a thing? Ask the Garage King!"
+TAG = "Can't find a thing? Ask The Garage King!"
 POSITION = "The professional, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home."
 OFFER = "Complete our contact form to book your free design consultation and hear our current offers."
 SERVICE_AREA = "We serve all Greater Austin, Greater San Antonio and surrounding areas."

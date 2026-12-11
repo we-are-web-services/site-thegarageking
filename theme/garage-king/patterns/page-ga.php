@@ -185,7 +185,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className": "gk-cta", "layout": {"type": "constrained"}, "align": "full", "backgroundColor": "amber", "textColor": "black", "style": {"spacing": {"padding": {"top": "var:preset|spacing|50", "bottom": "var:preset|spacing|50"}}}} -->
 <div class="wp-block-group alignfull gk-cta has-amber-background-color has-background has-black-color has-text-color" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"level": 2, "textAlign": "center", "textColor": "black"} -->
-<h2 class="wp-block-heading has-text-align-center has-black-color has-text-color">Can't find a thing? Ask the Garage King!</h2>
+<h2 class="wp-block-heading has-text-align-center has-black-color has-text-color">Can't find a thing? Ask The Garage King!</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align": "center"} -->
 <p class="has-text-align-center">Schedule your free, no-obligation consultation today!</p>
