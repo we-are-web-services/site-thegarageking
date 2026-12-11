@@ -561,9 +561,9 @@ REV = [
     ("Returned call promptly. Visited for an estimate. And all carpentry work was done quickly and professionally. Also, they hooked me up with a painter to complete the project as well. I highly recommend them!!", "Austin, TX"),
 ]
 GREV = [
-    ("The pricing, product quality and installation were all excellent. I would highly recommend Garage King for your next garage organization project.", "Britt D."),
+    ("The pricing, product quality and installation were all excellent. I would highly recommend The Garage King for your next garage organization project.", "Britt D."),
     ("Great experience end to end! Quick and thorough estimate and they were able to schedule install right away. Installation was professionally completed and as promised. Beautiful workmanship & great product.", "Sidney L."),
-    ("Highly recommend the Garage Kings. I wanted hanging storage in my garage. Justin was very thorough and detail-oriented, explaining everything he was thinking and listening to what I wanted. I couldn't be more pleased.", "Terry B."),
+    ("Highly recommend The Garage King. I wanted hanging storage in my garage. Justin was very thorough and detail-oriented, explaining everything he was thinking and listening to what I wanted. I couldn't be more pleased.", "Terry B."),
     ("Positive, Professionalism, Punctuality, Quality. I had a couple of great video calls to decide what I wanted, and then on install day the installer was thoughtful and made sure I got everything installed exactly where I wanted it. Great experience from start to finish!", "Joshua M."),
     ("The entire team was superb. It was easy to talk to them. They showed up quick and did a good job. Completed in a timely manner. We love our new racks. Will definitely use them again and refer to anyone who needs additional storage space in their garage.", "Gigi N."),
     ("One of the nicest groups I have worked with! On time. Professional. And very very helpful with the details leading up to the installation. I recommended them to my friends.", "Anna C."),
