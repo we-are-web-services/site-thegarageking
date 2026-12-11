@@ -94,7 +94,8 @@ def tc(text):
         if i and w.lower() in SMALL:
             out.append(w.lower())
         else:
-            out.append("-".join(x[:1].upper() + x[1:] for x in w.split("-")))
+            lead = "(" if w.startswith("(") else ""
+            out.append(lead + "-".join(x[:1].upper() + x[1:] for x in w[len(lead):].split("-")))
     return " ".join(out)
 
 
@@ -461,13 +462,13 @@ FIN_LINKS = btns(btn("See Financing Options", "#financing", outline=True), cente
 
 def calc_block():
     rows = [("motorized", "Motorized overhead storage", 4600, "each", "number"), ("racks", "Fixed overhead storage", 1480, "each", "number"),
-            ("slatwall", "Slatwall (case of four 12″ × 96″ panels)", 1480, "per case", "number"), ("deluxe", "Deluxe Cabinet Package", 8380, "each", "number"), ("floor", "Garage floors", 7, "per square foot (a one car garage is about 250)", "number"),
+            ("slatwall", "Slatwall (case of four 12″ × 96″ panels)", 1480, "per case", "number"), ("deluxe", "Deluxe Cabinet Package", 8380, "each", "number"), ("floor", "Garage floors", 7, "per square foot (a one car garage is about 250 square feet)", "number"),
             ("vent", "Garage climate control, two car garage", 3380, "each", "number"),
             ("hooks", "Deluxe hook bundle", 650, "each", "number")]
-    out = "".join(f'<div class="gk-calc__row"><label for="gk-c-{k}">{e(n)}<span class="gk-calc__unit">${p:,} {e(u)}</span></label>'
+    out = "".join(f'<div class="gk-calc__row"><label for="gk-c-{k}">{e(tc(n))}<span class="gk-calc__unit">{e(tc(f"${p:,} {u}"))}</span></label>'
                   f'<input id="gk-c-{k}" type="number" inputmode="numeric" min="0" step="1" value="0" data-price="{p}"></div>' for k, n, p, u, _ in rows)
     html = (f'<div class="gk-calc" data-gk-calc><div class="gk-calc__rows">{out}</div>'
-            '<div class="gk-calc__total"><span>Estimated total at regular prices</span><strong data-gk-calc-total>$0</strong></div>'
+            '<div class="gk-calc__total"><span>Estimated Total at Regular Prices</span><strong data-gk-calc-total>$0</strong></div>'
             '<p class="gk-calc__note">An estimate only, at regular prices, for a conventional garage, with professional installation included. Current offers and combination packages are applied when you book, and your written price is confirmed after your free design consultation.</p></div>')
     return f"<!-- wp:html -->\n{html}\n<!-- /wp:html -->\n"
 
