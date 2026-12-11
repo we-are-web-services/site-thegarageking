@@ -149,7 +149,7 @@
 .gk-logo--onlight { color: #0b0b0b; }
 .gk-logo:hover .gk-logo__name { color: var(--gk-amber); }
 .gk-logo--text .gk-logo__text { gap: calc(var(--s) * 0.35); }
-@media (max-width: 600px) { .gk-header .gk-logo { --gk-logo-size: 1rem; } .gk-header .gk-logo__rule { display: none; } .gk-header .gk-logo__mark { height: calc(var(--s) * 2.6); } }
+@media (max-width: 600px) { .gk-header .gk-logo { --gk-logo-size: 1rem; } .gk-header .gk-logo__tag { font-size: calc(var(--s) * 0.52); } .gk-header .gk-logo__mark { height: calc(var(--s) * 2.6); } }
 
 /* Keep the header on one row on laptop widths */
 @media (min-width: 782px) and (max-width: 1400px) {
