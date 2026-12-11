@@ -148,7 +148,7 @@ def page_hero(title, eyebrow, lead, img):
             f'"contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{{"type":"constrained"}}}} -->\n'
             f'<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh">'
             f'<span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span>'
-            f'<img class="wp-block-cover__image-background" alt="" src="{ea(img)}" data-object-fit="cover"{TOP_FOCUS if "IMG_4456" in img else ""}/>'
+            f'<img class="wp-block-cover__image-background" alt="" src="{ea(img)}" data-object-fit="cover"{TOP_FOCUS if ("IMG_4456" in img or "IMG_4462" in img) else ""}/>'
             f'<div class="wp-block-cover__inner-container">{inner}</div></div>\n<!-- /wp:cover -->\n')
 
 
@@ -655,7 +655,7 @@ body += grp("".join(details(q, a) for q, a in FAQ), width="820px")
 body += pattern("cta-band")
 write("page-faq", "FAQ page", body)
 
-body = page_hero("About The Garage King", "Family Owned and Operated Since 2004", "", UP + "2021/04/20101129-IMG_4456-scaled.jpg").replace("min-height:46vh", "min-height:36vh").replace('"minHeight":46', '"minHeight":36')
+body = page_hero("About The Garage King", "Family Owned and Operated Since 2004", "", UP + "2021/04/20101129-IMG_4462-1-scaled.jpg").replace("min-height:46vh", "min-height:36vh").replace('"minHeight":46', '"minHeight":36')
 body += grp(cols([
     hd(2, "Independent, Not a Franchise") + pa(POSITION)
     + pa("We strive to offer the highest quality products and a finish built to last. We are experts at what we do and we will work with you to come up with the best solution for your garage, from storage and cabinets to floors, garage doors and a full renovation.")
@@ -728,7 +728,7 @@ simple_product("page-ventilation", "Garage Climate Control", "Garage Ventilation
                pics_title="Garage Door Vents We Install", per=2)
 
 # ---------- Project Stories (placeholder) ----------
-body = page_hero("Project Stories", "Coming Soon", "Before and after stories from real Greater Austin and Greater San Antonio garages.", UP + "2021/04/20101129-IMG_4456-scaled.jpg")
+body = page_hero("Project Stories", "Coming Soon", "Before and after stories from real Greater Austin and Greater San Antonio garages.", "gk-local:garage-complete-1.jpg")
 body += grp(hd(2, "Coming Soon", align="center")
             + pa("We are putting together project stories: the garage we started with, the plan, and the finished result. In the meantime, see photos of our work or complete our contact form to start planning yours.", align="center")
             + btns(btn("See Our Photo Gallery", "/garage-storage-photos"), btn("Book a Free Design Consultation", "/schedule-quote", outline=True), center=True), width="720px")
