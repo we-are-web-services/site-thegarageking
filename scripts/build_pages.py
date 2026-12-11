@@ -139,7 +139,7 @@ def pattern(slug):
 
 
 def page_hero(title, eyebrow, lead, img):
-    inner = (pa(eyebrow, "amber", cls="gk-eyebrow") + hd(1, title, "white") + (pa(lead, "muted", size="medium") if lead else ""))
+    inner = ((pa(eyebrow, "amber", cls="gk-eyebrow") if eyebrow else "") + hd(1, title, "white") + (pa(lead, "muted", size="medium") if lead else ""))
     return (f'<!-- wp:cover {{"url":"{ea(img)}","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh",'
             f'"contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{{"type":"constrained"}}}} -->\n'
             f'<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh">'
@@ -847,7 +847,7 @@ body += pattern("cta-band")
 write("page-full-renovation", "Full Garage Renovation", body)
 
 # Garage door installation and repairs. The client's notes only say "bookmark a page for Garage Door Installation and Repairs".
-body = page_hero("Garage Doors", "Garage Doors", "Repair, replacement and new installation, from a team that already knows your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
+body = page_hero("Garage Doors", "", "Repair, replacement and new installation, from a team that already knows your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
 body += grp(hd(2, "Three Ways We Can Help", color="white")
             + card_row([card("Repair and Service", "A door that is noisy, slow, off its track or uneven. We find the cause and fix it, including springs, cables, rollers, openers and weather seals."),
                         card("Replacement", "An older, damaged or worn door replaced with a new one, installed and tested by our crew."),
@@ -864,7 +864,7 @@ body += pattern("cta-band")
 write("page-garage-doors", "Garage Doors", body)
 
 # Floor coatings. Price from the client's public Latest Deals document; the steps are the generic ones in the client's Website Content Outline.
-body = page_hero("Garage Floors", "Garage Floors", "Finish the floor.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
+body = page_hero("Garage Floors", "", "Finish the floor.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
 body += grp(draft_note("The steps and comparison below are generic, from the client's Website Content Outline. Justin needs to confirm how The Garage King actually does floors and supply the details below.",
                        ["The coating system used (epoxy, polyaspartic, polyurea, a combination)", "The real installation steps and how long the job takes", "Colour and flake options, with photos of finished floors",
                         "Cure time, durability and warranty", "Why the coating beats a hardware-store kit, in the client's words"])
