@@ -31,7 +31,7 @@
 .gk-rating strong { color: var(--gk-amber); }
 
 /* Side spacing on phones and tablets: full-width sections keep their text off the screen edge */
-.wp-block-group.alignfull:not(.gk-header__bar):not(.gk-trust):not(.gk-hero__details) { padding-left: clamp(1.25rem, 5vw, 2.5rem); padding-right: clamp(1.25rem, 5vw, 2.5rem); }
+.wp-block-group.alignfull:not(main):not(.gk-header__bar):not(.gk-trust):not(.gk-hero__details) { padding-left: clamp(1.25rem, 5vw, 2.5rem); padding-right: clamp(1.25rem, 5vw, 2.5rem); }
 
 /* Trust bar */
 .gk-trust p { margin: 0; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; }
@@ -209,7 +209,7 @@
 
 /* Before and after slider */
 .gk-ba-figure { margin: 1.5rem auto; max-width: 520px; }
-.gk-ba { position: relative; aspect-ratio: 9 / 16; max-height: 80vh; overflow: hidden; background: #161616; --gk-pos: 50%; }
+.gk-ba { position: relative; aspect-ratio: 9 / 16; width: min(100%, calc(80vh * 9 / 16)); margin: 0 auto; overflow: hidden; background: #161616; --gk-pos: 50%; }
 .gk-ba img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .gk-ba__before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--gk-pos)) 0 0); }
 .gk-ba__handle { position: absolute; top: 0; bottom: 0; left: var(--gk-pos); width: 4px; margin-left: -2px; background: var(--gk-amber); pointer-events: none; }
