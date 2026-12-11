@@ -362,7 +362,7 @@ SERVICE_CTA = "Don't see your town? Complete our contact form for a consultation
 
 # ---------- Overhead racks (current page copy) ----------
 body = page_hero("Fixed Overhead Storage", "Overhead Storage Racks",
-                 "Storage solution systems for large, bulky items, up and out of the way.", UP + "2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-Image.jpg")
+                 "Storage solution systems for large, bulky items, up and out of the way.", "gk-local:overhead-racks-long-run.jpg")
 body += grp(
     cols([
         pa("Our overhead storage solutions are great for storing large bulky items up and out of the way. Typically these items are used seasonally and would otherwise take up valuable floor space preventing parking, walking, and cleaning.")
@@ -394,7 +394,7 @@ body += pattern("cta-band")
 write("page-overhead-racks", "Overhead racks page", body)
 
 # ---------- Slatwall ----------
-body = page_hero("Slatwall Garage Storage and Organization", "Slatwall", "A fully finished look, with complete flexibility of storage. A storage solution system built around your garage.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
+body = page_hero("Slatwall Garage Storage and Organization", "Slatwall", "A fully finished look, with complete flexibility of storage. A storage solution system built around your garage.", "gk-local:slatwall-barnwood-hooks.jpg")
 body += grp(
     cols([
         pa("Slatwall is a heavy duty storage and organization system designed to carry heavy loads of weight while providing a dust free durable surface. It will give your garage a fully finished look, with complete flexibility of storage. It quickly covers up messy drywall work or unsightly concrete block walls.")
@@ -428,7 +428,7 @@ body += pattern("cta-band")
 write("page-slatwall", "Slatwall page", body)
 
 # ---------- Steel cabinets (existing URL /steel-cabinets) ----------
-body = page_hero("Steel Cabinets", "Garage Cabinets", "Coming soon: a new cabinet line built for quality, durability and security.", UP + "2012/03/Slatwall-Garage-King-882x563.jpg")
+body = page_hero("Steel Cabinets", "Garage Cabinets", "Coming soon: a new cabinet line built for quality, durability and security.", "gk-local:steel-cabinets-workbench.jpg")
 body += grp(
     pa("Cabinets coming soon! We are in research and development of a new cabinet line that we are confident will continue to lead the industry for quality, durability, and security.")
     + pa("Complete our contact form to hear about the storage solution systems available right now, including overhead storage and slatwall, or to find out when our steel cabinets will be back.") + btns(btn("Complete Our Contact Form", "/contact-us"))
@@ -483,7 +483,7 @@ def start_card(title, price, text, href):
     return card(title, text, href).replace("</div>\n<!-- /wp:column -->", pa(price, "amber", cls="gk-offer-price") + "</div>\n<!-- /wp:column -->")
 
 
-body = page_hero("Garage Pricing", "Pricing and Offers", "Clear starting prices, a simple estimate tool, then a free design consultation to plan your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
+body = page_hero("Garage Pricing", "Pricing and Offers", "Clear starting prices, a simple estimate tool, then a free design consultation to plan your garage.", "gk-local:steel-cabinets-bamboo-counter.jpg")
 def group_head(title):
     return hd(3, title, color="amber")
 
@@ -593,7 +593,7 @@ body += pattern("cta-band")
 write("page-testimonials", "Testimonials page", body)
 
 # ---------- Contact ----------
-body = page_hero("Contact Us", "Get in Touch", "Complete the form to schedule your free consultation, by phone or video.", UP + "2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg")
+body = page_hero("Contact Us", "Get in Touch", "Complete the form to schedule your free consultation, by phone or video.", "gk-local:motorized-rack-net-long.jpg")
 body += grp(cols([
     hd(2, "Get in Touch")
     + pa("Complete the form and we will reach out within 24 hours. You can then schedule your free consultation, by phone or video.")
@@ -619,13 +619,13 @@ def privacy_blocks(blocks):
     return out
 
 
-body = (page_hero("Privacy Policy", "Legal", "", UP + "2012/03/Slatwall-Garage-King-882x563.jpg")
+body = (page_hero("Privacy Policy", "Legal", "", UP + "2021/04/Copy-of-20170623_122354-scaled.jpg")
         .replace("min-height:46vh", "min-height:28vh").replace('"minHeight":46', '"minHeight":28')
         + grp(privacy_blocks(priv), width="820px"))
 write("page-privacy", "Privacy policy page", body)
 
 # ---------- Pages built from the client's Website Content Outline & Questionnaire (not on the current site) ----------
-body = page_hero("Our Process", "From First Call to Finished Garage", "Four steps from first call to a complete, professionally finished garage.", "gk-local:garage-complete-2.jpg")
+body = page_hero("Our Process", "From First Call to Finished Garage", "Four steps from first call to a complete, professionally finished garage.", "gk-local:motorized-two-racks-dark.jpg")
 steps = [("form", "Tell Us About Your Garage", "Complete the short form and choose a time that suits you. The consultation is free and there is no obligation."),
          ("phone", "Get a Plan and a Written Price", "On a phone or video call we look at your ceiling height, your space and what you want to store. You get a clear recommendation and a written price."),
          ("wrench", "We Install It, and We Do It Right", "Our own crew arrives in the window we give you, protects your home and completes the work to a professional standard, taking the time it takes. The schedule for your project is confirmed in your written plan."),
@@ -650,7 +650,7 @@ FAQ = [("How are you different from other companies that offer the same products
        ("How do I know if my garage door needs repair or replacement?", "A door that is noisy, off its track, slow to open or uneven is often a repair. An older, damaged or badly worn door is often better replaced. We will look at it with you and give a written price either way."),
        ("Can you add a garage door to my storage or renovation project?", "Yes. A garage door is part of a complete garage renovation, so we can plan it together with your storage, cabinets and floor."),
        ("How do I get a price?", "Our regular pricing is on the Pricing page. For a plan and written price for your garage, complete our contact form and book a free consultation, by phone or video.")]
-body = page_hero("Frequently Asked Questions", "FAQ", "", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg").replace("min-height:46vh", "min-height:30vh").replace('"minHeight":46', '"minHeight":30')
+body = page_hero("Frequently Asked Questions", "FAQ", "", "gk-local:slatwall-whitewood-hooks.jpg").replace("min-height:46vh", "min-height:30vh").replace('"minHeight":46', '"minHeight":30')
 body += grp("".join(details(q, a) for q, a in FAQ), width="820px")
 body += pattern("cta-band")
 write("page-faq", "FAQ page", body)
@@ -668,11 +668,11 @@ body += grp(draft_note("The company story and the team are not supplied yet. The
 body += pattern("cta-band")
 write("page-about", "About page", body)
 
-body = page_hero("Service Areas", "Greater Austin and Greater San Antonio", SERVICE_AREA, UP + "2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-Image.jpg")
+body = page_hero("Service Areas", "Greater Austin and Greater San Antonio", SERVICE_AREA, UP + "2021/04/20190227_103359-scaled.jpg")
 body += pattern("service-area") + cta()
 write("page-service-areas", "Service areas page", body)
 
-body = page_hero("Book a Free Design Consultation", "Step 1 of 2", "Tell us about your garage. After you submit, you pick a time for your free consultation, by phone or video.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg").replace("min-height:46vh", "min-height:34vh").replace('"minHeight":46', '"minHeight":34')
+body = page_hero("Book a Free Design Consultation", "Step 1 of 2", "Tell us about your garage. After you submit, you pick a time for your free consultation, by phone or video.", "gk-local:slatwall-graphite-panel.jpg").replace("min-height:46vh", "min-height:34vh").replace('"minHeight":46', '"minHeight":34')
 body += grp(cols([
     hd(2, "Your Details") + "<!-- wp:shortcode -->\n[gk_quote_form source=\"quote\"]\n<!-- /wp:shortcode -->\n",
     hd(2, "What Happens Next")
@@ -691,7 +691,7 @@ body = grp(hd(1, "Almost there!", align="center")
 write("page-thank-you", "Thank you page", body)
 
 # ---------- Solutions hub and product pages without a page on the current site ----------
-body = page_hero("Garage Solutions", "Garage Storage and Garage Doors", "Everything for your garage in one place: storage solutions, cabinets, floors, climate control and garage doors.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
+body = page_hero("Garage Solutions", "Garage Storage and Garage Doors", "Everything for your garage in one place: storage solutions, cabinets, floors, climate control and garage doors.", "gk-local:garage-complete-4.jpg")
 body += pattern("solutions") + cta()
 write("page-solutions", "Solutions hub page", body)
 
@@ -710,7 +710,7 @@ simple_product("page-motorized", "Motorized Overhead Storage", "Automated Overhe
                ["Are you in need of garage storage space but want to avoid having to climb up a ladder? Our automated, remote-controlled storage solution systems allow you to effortlessly lower the platform with the simple press of a button.",
                 "This feature makes it easy for you to load or unload the storage rack and safely return it to the ceiling where it will be out of the way."],
                ["Wireless remote with keyed lockout", "Super duty seat belt webbing with 1,500 lb. break strength per corner", "Four-point outside corner lift system for platform stability", "No ladder, no lifting heavy bins overhead", "Backed by our workmanship guarantee and product warranty"],
-               UP + "2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg",
+               "gk-local:motorized-racks-pair-dark.jpg",
                pics=[("motorized-rack-net-long.jpg", "A motorized overhead rack with a safety net, lowered in a garage"),
                      ("motorized-racks-pair-white.jpg", "Two white motorized overhead racks above a garage"),
                      ("motorized-racks-pair-dark.jpg", "Two dark motorized overhead racks on a garage ceiling"),
@@ -720,7 +720,7 @@ simple_product("page-motorized", "Motorized Overhead Storage", "Automated Overhe
 simple_product("page-ventilation", "Garage Climate Control", "Garage Ventilation and Cooling", "Cool the garage down so you can actually use it.",
                ["A garage that is too hot to use in the Texas summer is wasted space. Our garage ventilation system cools your garage up to 20 degrees and your attic up to 40 degrees.",
                 "Each system includes a thermostat and two premium aluminum intake vents with insect screens and an auxiliary frame for a double skin insulated door (insulation not included). Reflective garage door insulation is available as an add-on."],
-               ["Cools the garage up to 20 degrees, the attic up to 40", "Thermostat controlled", "Pairs with storage for a usable workshop or hobby space", "Installed by our own crew and set up to suit your garage"], UP + "2021/04/20190718_125822-scaled.jpg",
+               ["Cools the garage up to 20 degrees, the attic up to 40", "Thermostat controlled", "Pairs with storage for a usable workshop or hobby space", "Installed by our own crew and set up to suit your garage"], "gk-local:garage-door-vent-closeup.jpg",
                pics=[("garage-door-vents-stone.jpg", "A garage door with louvered intake vents at the bottom"),
                      ("garage-door-vent-louver.jpg", "A louvered intake vent on a garage door"),
                      ("garage-door-vent-closeup.jpg", "A close-up of a louvered garage door vent"),
@@ -794,7 +794,7 @@ write("reviews-carousel", "Reviews carousel", body)
 
 # ---------- Draft pages: built from what the page needs; real content comes from the client ----------
 # Lifts. The client's notes only say "add Lifts as a product/service". The ads records say attic lifts are sold, so this draft assumes attic lifts.
-body = page_hero("Motorized Attic Lifts", "Attic Lifts", "Bring your storage down to you, and put the attic to work.", UP + "2021/04/20190227_103359-scaled.jpg")
+body = page_hero("Motorized Attic Lifts", "Attic Lifts", "Bring your storage down to you, and put the attic to work.", "gk-local:motorized-rack-lowered.jpg")
 body += grp(draft_note("This page assumes \"lifts\" means attic lifts, which lower storage from the attic to the garage floor. Justin needs to confirm what the product is and supply the details below.",
                        ["Which lift products The Garage King sells (attic lifts, other lifts)", "Sizes, weight capacity and attic opening requirements",
                         "Brands and warranty", "How long an installation takes and what the crew does", "Photos or a short video of a lift installed and working", "Price, or a custom quote"])
@@ -809,7 +809,7 @@ write("page-lifts", "Motorized Attic Lifts", body)
 
 
 # Motorized Attic Stairs, Garage Screens and Full Garage Renovation (Justin's hierarchy, 2026-12-01). Names only so far: no client content yet.
-body = page_hero("Motorized Attic Stairs", "Attic Stairs", "Safe, easy access to the attic, at the press of a button.", UP + "2021/04/20190227_103359-scaled.jpg")
+body = page_hero("Motorized Attic Stairs", "Attic Stairs", "Safe, easy access to the attic, at the press of a button.", "gk-local:motorized-racks-pair-white.jpg")
 body += grp(draft_note("Justin gave only the name, Motorized Attic Stairs. The text below is general and needs his real details.",
                        ["What the product is, the brand and how it works", "Sizes, weight capacity and attic opening requirements", "Warranty", "How long an installation takes", "Photos or a short video of the stairs installed and working", "Price, or a custom quote"])
             + cols([pa("Motorized attic stairs give you safe, easy access to the attic without a ladder or a pull-down stair.")
@@ -821,7 +821,7 @@ body += grp(draft_note("Justin gave only the name, Motorized Attic Stairs. The t
 body += pattern("cta-band")
 write("page-attic-stairs", "Motorized Attic Stairs", body)
 
-body = page_hero("Garage Screens", "", "Fresh air and a bug free garage, with the door open.", UP + "2021/04/20190718_125822-scaled.jpg")
+body = page_hero("Garage Screens", "", "Fresh air and a bug free garage, with the door open.", "gk-local:overhead-rack-vaulted-ceiling.jpg")
 body += grp(draft_note("Justin gave only the name, Garage Screens, under Garage Doors. The text below is general and needs his real details.",
                        ["What the product is (retractable or fixed screens for the door opening), the brand and how it works", "Sizes and the doors it fits", "Warranty", "How long an installation takes",
                         "Photos or a short video of a screen installed", "Price, or a custom quote"])
@@ -848,7 +848,7 @@ body += pattern("cta-band")
 write("page-full-renovation", "Full Garage Renovation", body)
 
 # Garage door installation and repairs. The client's notes only say "bookmark a page for Garage Door Installation and Repairs".
-body = page_hero("Garage Doors", "", "Repair, replacement and new installation, from a team that already knows your garage.", UP + "2021/04/20190718_125822-scaled.jpg")
+body = page_hero("Garage Doors", "", "Repair, replacement and new installation, from a team that already knows your garage.", "gk-local:overhead-racks-two-car.jpg")
 body += grp(hd(2, "Three Ways We Can Help", color="white")
             + card_row([card("Repair and Service", "A door that is noisy, slow, off its track or uneven. We find the cause and fix it, including springs, cables, rollers, openers and weather seals."),
                         card("Replacement", "An older, damaged or worn door replaced with a new one, installed and tested by our crew."),
@@ -865,7 +865,7 @@ body += pattern("cta-band")
 write("page-garage-doors", "Garage Doors", body)
 
 # Floor coatings. Price from the client's public Latest Deals document; the steps are the generic ones in the client's Website Content Outline.
-body = page_hero("Garage Floors", "", "Finish the floor.", UP + "2012/03/Slatwall-Garage-GK-w-Car-Parked-1000x563.jpg")
+body = page_hero("Garage Floors", "", "Finish the floor.", "gk-local:garage-complete-3.jpg")
 body += grp(draft_note("The steps and comparison below are generic, from the client's Website Content Outline. Justin needs to confirm how The Garage King actually does floors and supply the details below.",
                        ["The coating system used (epoxy, polyaspartic, polyurea, a combination)", "The real installation steps and how long the job takes", "Colour and flake options, with photos of finished floors",
                         "Cure time, durability and warranty", "Why the coating beats a hardware-store kit, in the client's words"])
@@ -913,7 +913,7 @@ TERMS = [("h", "Terms of Use"),
  ("p", "How we handle your information is described in our Privacy Policy. We do not share mobile numbers with third parties for their marketing."),
  ("h", "Contact"),
  ("p", "The Garage King LLC, info@thegarageking.com, 844-694-5464.")]
-body = (page_hero("Terms of Use and SMS Terms", "Legal", "", UP + "2012/03/Slatwall-Garage-King-882x563.jpg")
+body = (page_hero("Terms of Use and SMS Terms", "Legal", "", UP + "2021/04/20190227_141618-scaled.jpg")
         .replace("min-height:46vh", "min-height:28vh").replace('"minHeight":46', '"minHeight":28')
         + grp(draft_note("These are standard website terms and text-message terms, written as a draft. This is not legal advice. Justin (or his attorney) must review and approve them before launch.",
                          ["Confirm The Garage King LLC is the right legal name and Texas the right governing law", "Confirm the business sends the text messages described (appointment confirmations)",
