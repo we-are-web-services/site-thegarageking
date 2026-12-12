@@ -15,22 +15,22 @@
 <!-- /wp:paragraph -->
 <!-- wp:list {"className":"gk-checks gk-checks--light"} -->
 <ul class="gk-checks gk-checks--light"><!-- wp:list-item -->
-<li>Motorized overhead storage racks</li>
+<li>Motorized Overhead Storage Racks</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Overhead storage solutions</li>
+<li>Overhead Storage Solutions</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li>Slatwall</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Steel cabinets</li>
+<li>Steel Cabinets</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Floor coatings</li>
+<li>Floor Coatings</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Garage ventilation</li>
+<li>Garage Ventilation</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
@@ -56,7 +56,7 @@
 <h2 class="wp-block-heading has-text-align-center">Transforming garages for over 20 years</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align": "center"} -->
-<p class="has-text-align-center">4.9 Google rating</p>
+<p class="has-text-align-center">4.9 Google Rating</p>
 <!-- /wp:paragraph -->
 <!-- wp:columns {"className":"gk-reviews"} -->
 <div class="wp-block-columns gk-reviews"><!-- wp:column {"className":"gk-review"} -->
@@ -64,7 +64,7 @@
 <p>★★★★★</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>The pricing, product quality and installation were all excellent. I would highly recommend Garage King for your next garage organization project.</p>
+<p>The pricing, product quality and installation were all excellent. I would highly recommend The Garage King for your next garage organization project.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"fontSize": "small", "className": "gk-review__who"} -->
 <p class="gk-review__who has-small-font-size">Britt D.</p>
@@ -88,7 +88,7 @@
 <p>★★★★★</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Highly recommend the Garage Kings. I wanted hanging storage in my garage. Justin was very thorough and detail-oriented, explaining everything he was thinking and listening to what I wanted. I couldn't be more pleased.</p>
+<p>Highly recommend The Garage King. I wanted hanging storage in my garage. Justin was very thorough and detail-oriented, explaining everything he was thinking and listening to what I wanted. I couldn't be more pleased.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"fontSize": "small", "className": "gk-review__who"} -->
 <p class="gk-review__who has-small-font-size">Terry B.</p>
@@ -133,7 +133,7 @@
 <!-- /wp:column -->
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Garage cabinets</h3>
+<h3 class="wp-block-heading">Garage Cabinets</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>Durable, fully welded steel cabinets designed to fit any garage, to organize your tools, equipment and accessories.</p>
@@ -185,7 +185,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className": "gk-cta", "layout": {"type": "constrained"}, "align": "full", "backgroundColor": "amber", "textColor": "black", "style": {"spacing": {"padding": {"top": "var:preset|spacing|50", "bottom": "var:preset|spacing|50"}}}} -->
 <div class="wp-block-group alignfull gk-cta has-amber-background-color has-background has-black-color has-text-color" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"level": 2, "textAlign": "center", "textColor": "black"} -->
-<h2 class="wp-block-heading has-text-align-center has-black-color has-text-color">Can't find a thing? Ask the Garage King!</h2>
+<h2 class="wp-block-heading has-text-align-center has-black-color has-text-color">Can't find a thing? Ask The Garage King!</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align": "center"} -->
 <p class="has-text-align-center">Schedule your free, no-obligation consultation today!</p>

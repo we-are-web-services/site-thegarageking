@@ -6,9 +6,9 @@
  * Inserter: no
  */
 ?>
-<!-- wp:cover {"url":"<?php echo gk_placeholder( '2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2012/03/Overhead-Garage-Storage-Racks-Two-Car-Layout-High-Ceilings-Image.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Automated overhead storage solution</p>
+<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/motorized-racks-pair-dark.jpg' ) ); ?>","dimRatio":72,"overlayColor":"black","minHeight":50,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:50vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/motorized-racks-pair-dark.jpg' ) ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
+<p class="gk-eyebrow has-amber-color has-text-color">Automated Overhead Storage Solution</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
 <h1 class="wp-block-heading has-white-color has-text-color">Motorized Overhead Storage</h1>
@@ -38,19 +38,19 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>Wireless remote with keyed lockout</li>
+<li>Wireless Remote with Keyed Lockout</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Super duty seat belt webbing with 1,500 lb. break strength per corner</li>
+<li>Super Duty Seat Belt Webbing with 1,500 lb. Break Strength per Corner</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Four-point outside corner lift system for platform stability</li>
+<li>Four-Point Outside Corner Lift System for Platform Stability</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>No ladder, no lifting heavy bins overhead</li>
+<li>No Ladder, No Lifting Heavy Bins Overhead</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>A short captioned demo video will go here</li>
+<li>Backed by Our Workmanship Guarantee and Product Warranty</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
@@ -60,9 +60,11 @@
 <!-- /wp:columns -->
 </div>
 <!-- /wp:group -->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "1180px"}, "align": "full", "style": {"spacing": {"padding": {"top": "var:preset|spacing|50", "bottom": "var:preset|spacing|50"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading -->
-<h2 class="wp-block-heading">Motorized racks in real garages</h2>
+<h2 class="wp-block-heading">Motorized Racks in Real Garages</h2>
 <!-- /wp:heading -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-gallery"} -->
 <div class="wp-block-columns gk-gallery"><!-- wp:column -->

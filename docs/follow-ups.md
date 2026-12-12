@@ -82,3 +82,36 @@ Compared against everything above. Items already built need no action; new reque
 - **Forms (David, 2026-11-20):** the quote, ads and contact forms on the new site are GHL forms embedded on the pages, not the `gk-leads` forms, so the website project swaps the form shortcodes for the GHL embeds and the contact form sends visitors to the booking page (the page with the GHL calendar), as the live Gravity Forms forms do. `gk-leads` stays in the repo, unused for these forms. Detail: `docs/lead-capture-and-ghl-plan.md`.
 - **Cautions:** keep `/ga` and the existing thank-you address; any new page that records a conversion needs the same tracking (form and booking) carried over and tested; the GHL move and the tracking clean-up come before launch (`docs/lead-capture-and-ghl-plan.md`).
 - **Which campaigns and pages, and the order:** the ad side is in `waws-ads` `clients/the-garage-king/decisions.md` (A-10). Scope and price are quoted per job (not in the rate card); not yet decided.
+
+## H. From Justin's Dec 3 notes (David, 2026-12-11)
+
+**Quality message checklist** (convey an investment in quality work without saying "budget"; most of it already has a place in the build, the details are what is missing):
+- [ ] **Pitch to Justin, then do after launch (David, 2026-12-11):** lead each page with the problem solved before the products. Needs Justin's input for every page (the problem his customers describe, in their words). Plan: Home hero and each product page open with the problem in two sentences, then how the crew solves it, then specs and photos; product names stay in titles and menus for search; the quote form's first question becomes "What's the problem in your garage?"
+- [ ] "Starting at" prices stay on the Pricing page (done); keep them, they filter by themselves
+- [ ] Our Process page: real steps, who comes to the house, how long, what you do not have to do (needs Justin's details)
+- [ ] Warranty and workmanship guarantee: terms and length (needs Justin)
+- [ ] Financing: provider and terms, worded as spreading the cost of an investment (needs Justin)
+- [ ] Project Stories with real before and after photos and named products and brands (needs Justin's photos)
+- [ ] Same crew start to finish, owner involved (already on the home page "King difference" band; add a photo of the team with permission)
+- [ ] Design consultation first, no quick-fix wording (done in the buttons; check new copy keeps it)
+- [ ] Garage doors: confirm the brand (Raynor or Ranier, asked at the Dec 11 meeting) and show it on the Garage Doors page
+- [ ] No "cheap", "budget", "affordable" or "luxury" anywhere (checked 2026-12-11 in the theme and build script)
+
+**Storage or Garage Doors (to build, David to confirm):** two clear choices near the top of Home, and the same question as the first field of the quote form, so the lead arrives already sorted (and tagged in Go High Level).
+
+**Rank Math at launch (David, 2026-12-11):** install Rank Math SEO at launch (standard for new builds, `waws-hub` `docs/standard-plugins.md`) and complete every page's SEO then, to match Justin's message: the hierarchy (Your Garage Authority, then Garage Storage, Overhead Storage, Slatwall, Cabinets and Floors, with the sub-services under each), the investment wording, and the keywords "garage organization" and "garage authority" (the tagline no longer carries "organization", so the page titles and descriptions must). For each page: title, meta description, focus keyword, social share image, and schema (LocalBusiness on Home and Contact, FAQ on the FAQ page, Review where real reviews exist). When Rank Math is active, turn off the theme's own description, share tags and LocalBusiness output in `functions.php` so nothing is duplicated. Not in the Playground build.
+
+**Decided 2026-12-11 (David), after the scan of every page's wording:**
+- Offers, discounts, "savings" framing and "Four simple steps"-style wording stay where they are: they are a normal part of the business (offers, the off-site storage comparison, landing page tone). "Boutique" is replaced by "Professional" everywhere. "Most storage installations are done in one day" is replaced by wording about complete, professional work and a schedule confirmed in the written plan. Landing pages (`/ga`, the channel landing page) are left alone for now. Text placeholders were replaced with wording that fits the message (trust bar, Earl package, before/after captions, FAQ warranty answer, "details from the client" bullets, "(draft)" headings).
+
+**Return to (left alone on purpose, David 2026-12-11):**
+- [x] Done 2026-12-11 (David said fix them): Pricing, Testimonials and hub headings, Welcome, Our Work and About text, "Sound familiar?" fourth problem (now a worn floor and a noisy door), search descriptions. Original list:  Pricing H1 "Garage Storage Pricing", Testimonials H1 and intro, the Garage Storage Solutions hub H1 (also shows Garage Doors), Welcome text ("put our garage storage solutions to the test"), Our Work text ("garage organizers"), About text "from storage and floors to doors", the "Sound familiar?" band (four problems, none about floors, cabinets or doors; the heat item), FAQ search description, "Most storage installations" wording was fixed
+- [ ] Landing pages `/ga` and the channel landing page: all storage; "We want to hang with you!", "famous... exclusive Enduro Deck"; redo with the ad pages (section G)
+- [ ] Offers: the four "Sample offer" cards and the sample-offer note are the expired October promotion (ended 2026-10-19); replace with real current offers or remove before launch; the pop-up wording is also a placeholder
+- [ ] Steel Cabinets says "coming soon" but Pricing shows the $8,380 Deluxe Cabinet Package and an offer: ask Justin
+- [ ] "We specialize in tall ceilings" is still on Pricing (Justin removed "specialize" wording on 12/1)
+- [ ] "4.9 Google rating" (home, trust bar, reviews) has no Google listing we could find; "Transforming garages for over 20 years" on `/ga` should match "since 2004"; the trust bar's "garages completed" number was replaced by "Family owned and operated" and the real number can return if Justin supplies it
+- [ ] Privacy Policy shows raw Divi code (`[et_pb_section ...]`) at the top and bottom of the page text: clean before launch
+- [ ] The dashed "Draft: needs real content from Justin" boxes stay until each page has its real details; they are removed at launch (`docs/launch-checklist.md`)
+- [ ] The FAQ's note that the client approves the final text was removed from the page; the client still approves the FAQ before launch
+

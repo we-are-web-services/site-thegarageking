@@ -1,16 +1,13 @@
 <?php
 /**
- * Title: Garage doors
+ * Title: Garage Doors
  * Slug: garage-king/page-garage-doors
  * Categories: garage-king
  * Inserter: no
  */
 ?>
-<!-- wp:cover {"url":"<?php echo gk_placeholder( '2021/04/20190718_125822-scaled.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2021/04/20190718_125822-scaled.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Garage doors</p>
-<!-- /wp:paragraph -->
-<!-- wp:heading {"level": 1, "textColor": "white"} -->
+<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/overhead-racks-two-car.jpg' ) ); ?>","dimRatio":72,"overlayColor":"black","minHeight":50,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:50vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/overhead-racks-two-car.jpg' ) ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:heading {"level": 1, "textColor": "white"} -->
 <h1 class="wp-block-heading has-white-color has-text-color">Garage Doors</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted", "fontSize": "medium"} -->
@@ -20,12 +17,12 @@
 <!-- /wp:cover -->
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained"}, "align": "full", "backgroundColor": "ink", "textColor": "white", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-ink-background-color has-background has-white-color has-text-color" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"level": 2, "textColor": "white"} -->
-<h2 class="wp-block-heading has-white-color has-text-color">Three ways we can help</h2>
+<h2 class="wp-block-heading has-white-color has-text-color">Three Ways We Can Help</h2>
 <!-- /wp:heading -->
 <!-- wp:columns {"className": "gk-cards", "style": {"spacing": {"blockGap": {"top": "1.25rem", "left": "1.25rem"}}}} -->
 <div class="wp-block-columns gk-cards"><!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color">Repair and service</h3>
+<h3 class="wp-block-heading has-white-color has-text-color">Repair and Service</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">A door that is noisy, slow, off its track or uneven. We find the cause and fix it, including springs, cables, rollers, openers and weather seals.</p>
@@ -43,7 +40,7 @@
 <!-- /wp:column -->
 <!-- wp:column {"className":"gk-card"} -->
 <div class="wp-block-column gk-card"><!-- wp:heading {"level":3,"textColor":"white"} -->
-<h3 class="wp-block-heading has-white-color has-text-color">New installation</h3>
+<h3 class="wp-block-heading has-white-color has-text-color">New Installation</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted"} -->
 <p class="has-muted-color has-text-color">A new door for a new garage or a renovation, planned together with your storage, cabinets and floor.</p>
@@ -64,7 +61,7 @@
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "2rem", "left": "2rem"}}}} -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading -->
-<h2 class="wp-block-heading">Part of a complete garage renovation</h2>
+<h2 class="wp-block-heading">Part of a Complete Garage Renovation</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
 <p>A finished garage includes the door. Because we are already planning your storage, we can plan your door at the same time, with one crew and one written price.</p>
@@ -72,11 +69,17 @@
 <!-- wp:paragraph -->
 <p>Complete our contact form to tell us about your door, and we will reply within 24 hours.</p>
 <!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contact-us">Complete Our Contact Form</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
 </div>
 <!-- /wp:column -->
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level": 3} -->
-<h3 class="wp-block-heading">Common questions</h3>
+<h3 class="wp-block-heading">Common Questions</h3>
 <!-- /wp:heading -->
 <!-- wp:details -->
 <details class="wp-block-details"><summary>Do you repair garage doors, or only install new ones?</summary><!-- wp:paragraph -->
@@ -94,6 +97,8 @@
 <!-- /wp:columns -->
 </div>
 <!-- /wp:group -->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "820px"}, "align": "full", "style": {"spacing": {"padding": {"top": "var:preset|spacing|50", "bottom": "var:preset|spacing|50"}}}} -->
 <div class="wp-block-group alignfull gk-section" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:group {"className":"gk-draft","layout":{"type":"constrained"}} -->
 <div class="wp-block-group gk-draft"><!-- wp:paragraph {"className": "gk-draft__tag"} -->

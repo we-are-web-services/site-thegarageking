@@ -19,20 +19,26 @@
 <p class="gk-eyebrow">Organize your garage!</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Luxury garage renovations, from floors to storage</h2>
+<h2 class="wp-block-heading">Complete Garage Solutions, Built as an Investment, from Storage to Garage Doors</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>The boutique, family owned and operated expert in luxury full garage renovations, including floors, doors and storage solution systems.</p>
+<p>The professional, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>We offer the highest quality garage products, installed by our own crew.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage storage solutions to the test.</p>
+<p>We are experts at what we do and we will work with you to come up with the best solution for your garage. Let us show you how we put our garage solutions to the test.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className": "gk-offer"} -->
 <p class="gk-offer">Complete our contact form to book your free design consultation and hear our current offers.</p>
 <!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/schedule-quote">Book a Free Design Consultation</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "1rem", "left": "1rem"}}}, "className": "gk-badges"} -->
 <div class="wp-block-columns gk-badges"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:image {"sizeSlug":"large","className":"gk-badge"} -->

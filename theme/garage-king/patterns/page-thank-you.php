@@ -14,7 +14,7 @@
 <p class="has-text-align-center">We received your details and will reply within 24 hours.</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 2, "textAlign": "center"} -->
-<h2 class="wp-block-heading has-text-align-center">Step 2 of 2: schedule your free consultation</h2>
+<h2 class="wp-block-heading has-text-align-center">Step 2 of 2: Schedule Your Free Consultation</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"align": "center"} -->
 <p class="has-text-align-center">Choose a time now to hear your current offers. If you join from a computer we can review garage layouts and pricing with you, and if you would like, we can even take a look at your garage on video.</p>
@@ -27,7 +27,7 @@
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/garage-storage-photos">See our work</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/garage-storage-photos">See Our Work</a></div>
 <!-- /wp:button -->
 </div>
 <!-- /wp:buttons -->

@@ -6,9 +6,9 @@
  * Inserter: no
  */
 ?>
-<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/garage-complete-2.jpg' ) ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/garage-complete-2.jpg' ) ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">General contractor services</p>
+<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/garage-complete-2.jpg' ) ); ?>","dimRatio":72,"overlayColor":"black","minHeight":50,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:50vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/garage-complete-2.jpg' ) ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
+<p class="gk-eyebrow has-amber-color has-text-color">General Contractor Services</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
 <h1 class="wp-block-heading has-white-color has-text-color">Full Garage Renovation</h1>
@@ -49,7 +49,7 @@
 <!-- wp:columns {"style": {"spacing": {"blockGap": {"top": "2rem", "left": "2rem"}}}} -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:paragraph -->
-<p>A full garage renovation brings the storage, floors, doors and finishes together in one plan, managed by The Garage King as your general contractor.</p>
+<p>A full garage renovation brings the storage, cabinets, floors and garage doors together in one plan, managed by The Garage King as your general contractor.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>Instead of coordinating several companies, you work with one team that plans the whole garage, schedules the work and stands behind the result.</p>
@@ -65,16 +65,16 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>One team and one plan for the whole garage</li>
+<li>One Team and One Plan for the Whole Garage</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Storage, floors, doors and finishes planned together</li>
+<li>Storage, Cabinets, Floors and Garage Doors Planned Together</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>General contractor services</li>
+<li>General Contractor Services</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Scope of work: details from the client</li>
+<li>Scope and Price Confirmed in Writing Before Work Begins</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
@@ -84,4 +84,6 @@
 <!-- /wp:columns -->
 </div>
 <!-- /wp:group -->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:pattern {"slug":"garage-king/cta-band"} /-->

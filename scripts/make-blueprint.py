@@ -22,7 +22,7 @@ PAGES = {
     "overhead-racks": ("Fixed Overhead Storage", "page-overhead-racks", "", ""),
     "slatwall": ("Slatwall", "page-slatwall", "", ""),
     "steel-cabinets": ("Steel Cabinets", "page-steel-cabinets", "", ""),
-    "garage-storage-solutions": ("Garage Storage Solutions", "page-solutions", "", ""),
+    "garage-storage-solutions": ("Garage Solutions", "page-solutions", "", ""),
     "motorized-overhead-racks": ("Motorized Overhead Storage", "page-motorized", "", ""),
     "garage-floor-coatings": ("Garage Floors", "page-floor-coatings", "", ""),
     "garage-exhaust-fans": ("Garage Climate Control", "page-ventilation", "", ""),

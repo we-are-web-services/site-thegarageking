@@ -3,6 +3,39 @@
  * The Garage King block theme.
  */
 
+// Logo: Justin's crown "G" mark (traced to a vector from his logo files, assets/images/logo/gk-mark.svg) with the name and
+// tagline as live text in the site's own fonts. Variants follow his logo set: "mid" (text centred on the mark), "top",
+// "bottom" (text aligned to the top or bottom of the mark), "text" (no mark) and "mark" (the G alone).
+function gk_logo( $variant = 'mid', $tagline = true ) {
+	$variant = in_array( $variant, array( 'mid', 'top', 'bottom', 'text', 'mark' ), true ) ? $variant : 'mid';
+	$svg     = '';
+	if ( 'text' !== $variant ) {
+		$file = get_theme_file_path( 'assets/images/logo/gk-mark.svg' );
+		$svg  = file_exists( $file ) ? preg_replace( '/<svg /', '<svg class="gk-logo__mark" aria-hidden="true" focusable="false" ', trim( file_get_contents( $file ) ), 1 ) : '';
+		$svg  = preg_replace( '/ role="img" aria-label="[^"]*"/', '', $svg );
+	}
+	$html  = '<a class="gk-logo gk-logo--' . esc_attr( $variant ) . '" href="' . esc_url( home_url( '/' ) ) . '" aria-label="' . esc_attr( get_bloginfo( 'name' ) ) . ' home">' . $svg;
+	if ( 'mark' !== $variant ) {
+		$html .= '<span class="gk-logo__text"><span class="gk-logo__name">The Garage King</span>';
+		if ( $tagline ) {
+			$html .= '<span class="gk-logo__rule"><span class="gk-logo__bar"></span><span class="gk-logo__tag">Your Garage Authority</span></span>';
+		}
+		$html .= '</span>';
+	}
+	return $html . '</a>';
+}
+add_shortcode( 'gk_logo', function ( $atts ) {
+	$atts = shortcode_atts( array( 'variant' => 'mid', 'tagline' => 'yes' ), $atts, 'gk_logo' );
+	return gk_logo( $atts['variant'], 'no' !== $atts['tagline'] );
+} );
+
+// Browser-tab icon: the crown G, unless a Site Icon is set in the dashboard.
+add_action( 'wp_head', function () {
+	if ( ! has_site_icon() ) {
+		echo '<link rel="icon" type="image/svg+xml" href="' . esc_url( get_theme_file_uri( 'assets/images/logo/gk-mark.svg' ) ) . '">' . "\n";
+	}
+}, 1 );
+
 // Photos that used to be linked from the client's current public site now live in the theme (assets/images/old-site, resized),
 // so they keep working when the old site is replaced. Falls back to the old address only for a file that is not in the theme.
 function gk_placeholder( $path ) {
@@ -15,8 +48,8 @@ function gk_placeholder( $path ) {
 }
 
 add_action( 'wp_enqueue_scripts', function () {
-	wp_enqueue_style( 'gk-fonts', get_theme_file_uri( 'assets/fonts/fonts.css' ), array(), wp_get_theme()->get( 'Version' ) );
-	wp_enqueue_style( 'garage-king', get_theme_file_uri( 'assets/theme.css' ), array(), wp_get_theme()->get( 'Version' ) );
+	wp_enqueue_style( 'gk-fonts', get_theme_file_uri( 'assets/fonts/fonts.css' ), array(), filemtime( get_theme_file_path( 'assets/fonts/fonts.css' ) ) );
+	wp_enqueue_style( 'garage-king', get_theme_file_uri( 'assets/theme.css' ), array(), filemtime( get_theme_file_path( 'assets/theme.css' ) ) );
 	wp_enqueue_script( 'gk-carousel', get_theme_file_uri( 'assets/carousel.js' ), array(), wp_get_theme()->get( 'Version' ), true );
 	wp_enqueue_script( 'gk-calc', get_theme_file_uri( 'assets/calc.js' ), array(), wp_get_theme()->get( 'Version' ), true );
 	if ( gk_popup_enabled() ) {
@@ -103,7 +136,7 @@ add_action( 'template_redirect', function () {
  */
 function gk_seo_descriptions() {
 	return array(
-		'home'                             => 'The boutique, family owned and operated expert in luxury full garage renovations, including floors, doors and storage solution systems. Serving Greater Austin and Greater San Antonio.',
+		'home'                             => 'The professional, family owned and operated expert in full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment in your home. Serving Greater Austin and Greater San Antonio.',
 		'overhead-racks'                   => 'Strong, lightweight steel overhead storage racks in nine sizes, installed by The Garage King for all ceiling heights.',
 		'motorized-overhead-racks'         => 'Motorized overhead storage racks that lower with the press of a button, with a wireless remote and safety net, installed by The Garage King.',
 		'slatwall'                         => 'Heavy duty slatwall garage organization in four finishes, installed by The Garage King in Greater Austin and Greater San Antonio.',
@@ -113,11 +146,11 @@ function gk_seo_descriptions() {
 		'garage-screens'                   => 'Garage screens from The Garage King: open the door for fresh air and keep insects out.',
 		'full-garage-renovation'           => 'Full garage renovation and general contractor services from The Garage King in Greater Austin and Greater San Antonio.',
 		'garage-storage-pricing'           => 'Regular pricing for motorized and fixed overhead storage, slatwall, steel cabinets, garage floors, attic lifts, attic stairs, climate control, garage doors and screens, and full garage renovation, and current offers.',
-		'garage-storage-photos'            => 'Photos of recent garage storage installations by The Garage King in Greater Austin and Greater San Antonio.',
+		'garage-storage-photos'            => 'Photos of recent garage projects by The Garage King in Greater Austin and Greater San Antonio.',
 		'garage-storage-solutions'         => 'Garage storage, garage doors and full garage renovation from The Garage King: motorized and fixed overhead storage, slatwall, steel cabinets, garage floors, attic lifts and stairs, doors and screens.',
 		'how-it-works'                     => 'How a garage renovation with The Garage King works, from your free design consultation to installation.',
-		'faq'                              => 'Answers to common questions about garage storage installations by The Garage King.',
-		'about'                            => 'The Garage King is a boutique, family owned and operated expert in luxury full garage renovations.',
+		'faq'                              => 'Answers to common questions about garage projects by The Garage King.',
+		'about'                            => 'The Garage King is a professional, family owned and operated expert in full garage renovations, built as a lasting investment in your home.',
 		'testimonials'                     => 'Reviews from The Garage King customers in Greater Austin and Greater San Antonio.',
 		'service-areas'                    => 'The Garage King serves all Greater Austin, Greater San Antonio and surrounding areas.',
 		'contact-us'                       => 'Contact The Garage King to book a free design consultation for your garage.',

@@ -8,7 +8,7 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 ?>
 <!-- wp:cover {"url":"<?php echo $img; ?>","dimRatio":100,"overlayColor":"black","minHeight":86,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--home","layout":{"type":"constrained"}} -->
 <div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--home" style="min-height:86vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-100 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo $img; ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"className":"gk-eyebrow","textColor":"amber"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Boutique, family owned and operated</p>
+<p class="gk-eyebrow has-amber-color has-text-color">Professional, Family Owned and Operated</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"textColor":"white"} -->
@@ -17,7 +17,7 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 
 <!-- wp:group {"className":"gk-hero__details gk-hero__details--desktop","layout":{"type":"constrained"}} -->
 <div class="wp-block-group gk-hero__details gk-hero__details--desktop"><!-- wp:paragraph {"textColor":"muted","fontSize":"medium","style":{"layout":{"selfStretch":"fixed","flexSize":"36rem"}}} -->
-<p class="has-muted-color has-text-color has-medium-font-size">Luxury full garage renovations, including floors, doors and storage solution systems, professionally installed for Greater Austin and Greater San Antonio homeowners. Most storage installations are finished in a single day.</p>
+<p class="has-muted-color has-text-color has-medium-font-size">Full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment and professionally installed for Greater Austin and Greater San Antonio homeowners. Every project is planned around your garage and finished with complete, professional workmanship.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"style":{"spacing":{"blockGap":"1.5rem"}}} -->
@@ -27,14 +27,14 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 <!-- wp:paragraph {"textColor":"white","className":"gk-rating"} -->
-<p class="gk-rating has-white-color has-text-color">★★★★★ <strong>4.9</strong> Google rating</p>
+<p class="gk-rating has-white-color has-text-color">★★★★★ <strong>4.9</strong> Google Rating</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover -->
 <!-- wp:group {"align":"full","backgroundColor":"black","className":"gk-hero__details gk-hero__details--mobile","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull gk-hero__details gk-hero__details--mobile has-black-background-color has-background"><!-- wp:paragraph {"textColor":"muted","fontSize":"medium","style":{"layout":{"selfStretch":"fixed","flexSize":"36rem"}}} -->
-<p class="has-muted-color has-text-color has-medium-font-size">Luxury full garage renovations, including floors, doors and storage solution systems, professionally installed for Greater Austin and Greater San Antonio homeowners. Most storage installations are finished in a single day.</p>
+<p class="has-muted-color has-text-color has-medium-font-size">Full garage renovations, including storage solution systems, cabinets, floors and garage doors, built as a lasting investment and professionally installed for Greater Austin and Greater San Antonio homeowners. Every project is planned around your garage and finished with complete, professional workmanship.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"style":{"spacing":{"blockGap":"1.5rem"}}} -->
@@ -44,7 +44,7 @@ $img = esc_url( get_theme_file_uri( 'assets/images/hero-justin-workbench.jpg' ) 
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 <!-- wp:paragraph {"textColor":"white","className":"gk-rating"} -->
-<p class="gk-rating has-white-color has-text-color">★★★★★ <strong>4.9</strong> Google rating</p>
+<p class="gk-rating has-white-color has-text-color">★★★★★ <strong>4.9</strong> Google Rating</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

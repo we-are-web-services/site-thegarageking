@@ -8,7 +8,7 @@
 $pk = array(
 	array( 'The Emerson', 'Buy two racks, get one case of slatwall free.', '$2,960' ),
 	array( 'The Duke', 'Buy four cases of slatwall or four racks, get two cases of slatwall or two racks free.', '$5,920' ),
-	array( 'The Earl', 'Contents and price to come from the client.', 'To be confirmed' ),
+	array( 'The Earl', 'Contents and price are confirmed when you book your free design consultation.', 'Ask Us' ),
 );
 ?>
 <!-- wp:group {"align":"full","backgroundColor":"ink","textColor":"white","className":"gk-section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
@@ -16,7 +16,7 @@ $pk = array(
 <p class="gk-eyebrow has-amber-color has-text-color">Pricing</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"textColor":"white"} -->
-<h2 class="wp-block-heading has-white-color has-text-color">Packages and pricing</h2>
+<h2 class="wp-block-heading has-white-color has-text-color">Packages and Pricing</h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor":"muted"} -->
 <p class="has-muted-color has-text-color">Three popular combinations, and our regular pricing, so you know what to expect before you book.</p>
@@ -40,7 +40,7 @@ $pk = array(
 <!-- /wp:columns -->
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/garage-storage-pricing">See regular pricing</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/garage-storage-pricing">See Regular Pricing</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 </div>

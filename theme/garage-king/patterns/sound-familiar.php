@@ -13,6 +13,6 @@
 <div class="wp-block-columns gk-problems"><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"align":"center"} --><p class="has-text-align-center"><strong>The car lives in the driveway.</strong><br>There is no room left to park inside.</p><!-- /wp:paragraph --></div><!-- /wp:column -->
 <!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"align":"center"} --><p class="has-text-align-center"><strong>Where are the holiday decorations?</strong><br>Everything is buried in bins.</p><!-- /wp:paragraph --></div><!-- /wp:column -->
 <!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"align":"center"} --><p class="has-text-align-center"><strong>Ladders for everything.</strong><br>Reaching storage shouldn't be a workout.</p><!-- /wp:paragraph --></div><!-- /wp:column -->
-<!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"align":"center"} --><p class="has-text-align-center"><strong>Too hot to use.</strong><br>A Texas summer turns the garage into an oven.</p><!-- /wp:paragraph --></div><!-- /wp:column --></div>
+<!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"align":"center"} --><p class="has-text-align-center"><strong>A worn floor and a noisy door.</strong><br>The garage shouldn't be the part of the house that looks neglected.</p><!-- /wp:paragraph --></div><!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->

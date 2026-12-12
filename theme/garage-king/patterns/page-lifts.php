@@ -6,9 +6,9 @@
  * Inserter: no
  */
 ?>
-<!-- wp:cover {"url":"<?php echo gk_placeholder( '2021/04/20190227_103359-scaled.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2021/04/20190227_103359-scaled.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Attic lifts</p>
+<!-- wp:cover {"url":"<?php echo esc_url( get_theme_file_uri( 'assets/images/motorized-rack-lowered.jpg' ) ); ?>","dimRatio":72,"overlayColor":"black","minHeight":50,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:50vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo esc_url( get_theme_file_uri( 'assets/images/motorized-rack-lowered.jpg' ) ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
+<p class="gk-eyebrow has-amber-color has-text-color">Attic Lifts</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
 <h1 class="wp-block-heading has-white-color has-text-color">Motorized Attic Lifts</h1>
@@ -68,19 +68,19 @@
 <!-- wp:column -->
 <div class="wp-block-column"><!-- wp:list {"className":"gk-checks"} -->
 <ul class="gk-checks"><!-- wp:list-item -->
-<li>No ladder and no carrying heavy items overhead</li>
+<li>No Ladder and No Carrying Heavy Items Overhead</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Uses attic space that is hard to reach otherwise</li>
+<li>Uses Attic Space That Is Hard to Reach Otherwise</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Pairs with motorized and fixed overhead storage, slatwall and steel cabinets for a complete garage</li>
+<li>Pairs with Motorized and Fixed Overhead Storage, Slatwall and Steel Cabinets for a Complete Garage</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Professional installation by our own crew</li>
+<li>Professional Installation by Our Own Crew</li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
-<li>Sizes, capacity and requirements: details from the client</li>
+<li>Sized to Your Attic and What You Store, Confirmed in Your Written Price</li>
 <!-- /wp:list-item -->
 </ul>
 <!-- /wp:list -->
@@ -90,4 +90,6 @@
 <!-- /wp:columns -->
 </div>
 <!-- /wp:group -->
+<!-- wp:pattern {"slug":"garage-king/brand-sign"} /-->
+
 <!-- wp:pattern {"slug":"garage-king/cta-band"} /-->

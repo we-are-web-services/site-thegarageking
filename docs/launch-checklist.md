@@ -21,3 +21,6 @@ Follow the hub's ground rules: say exactly what will change, back up first, wait
 11. **Replace the sample content:** the before and after slider uses a sample pair of photos (`sample-before-slatwall.jpg`, `sample-after-slatwall.jpg`); the offers and the pop-up are samples (see `docs/later-scope.md`, "Built 2026-10-28").
 12. **Terms of Use and SMS Terms** are standard draft language, not legal advice. Justin (or his attorney) must approve them, and confirm the legal name, Texas law, the text messages described, and the mobile-number sharing statement.
 
+## SEO at launch (added 2026-12-11)
+- [ ] Install Rank Math; complete title, description, focus keyword and schema for every page (plan: `docs/follow-ups.md` section H)
+- [ ] Disable the theme's own meta, share tags and LocalBusiness output (`functions.php`) once Rank Math is active

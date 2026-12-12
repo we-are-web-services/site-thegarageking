@@ -6,12 +6,12 @@
  * Inserter: no
  */
 ?>
-<!-- wp:cover {"url":"<?php echo gk_placeholder( '2021/04/20190225_134757-scaled.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":46,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
-<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:46vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2021/04/20190225_134757-scaled.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
+<!-- wp:cover {"url":"<?php echo gk_placeholder( '2021/04/20190225_134757-scaled.jpg' ); ?>","dimRatio":72,"overlayColor":"black","minHeight":50,"minHeightUnit":"vh","contentPosition":"center left","align":"full","className":"gk-hero gk-hero--page","layout":{"type":"constrained"}} -->
+<div class="wp-block-cover alignfull has-custom-content-position is-position-center-left gk-hero gk-hero--page" style="min-height:50vh"><span aria-hidden="true" class="wp-block-cover__background has-black-background-color has-background-dim-72 has-background-dim"></span><img class="wp-block-cover__image-background" alt="" src="<?php echo gk_placeholder( '2021/04/20190225_134757-scaled.jpg' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:paragraph {"textColor": "amber", "className": "gk-eyebrow"} -->
 <p class="gk-eyebrow has-amber-color has-text-color">Reviews</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level": 1, "textColor": "white"} -->
-<h1 class="wp-block-heading has-white-color has-text-color">Garage Storage Testimonials</h1>
+<h1 class="wp-block-heading has-white-color has-text-color">Garage Testimonials</h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"textColor": "muted", "fontSize": "medium"} -->
 <p class="has-muted-color has-text-color has-medium-font-size">A few of the many testimonials from our happy clients.</p>
@@ -20,7 +20,7 @@
 <!-- /wp:cover -->
 <!-- wp:group {"className": "gk-section", "layout": {"type": "constrained", "contentSize": "1180px"}, "align": "full", "backgroundColor": "grey", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-grey-background-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"align": "center"} -->
-<p class="has-text-align-center">The following are just a few of the many garage storage testimonials from our happy clients. We strive to provide best-in-class service to each and every one of our clients.</p>
+<p class="has-text-align-center">The following are just a few of the many testimonials from our happy clients. We strive to provide best-in-class service to each and every one of our clients.</p>
 <!-- /wp:paragraph -->
 <!-- wp:columns {"className":"gk-reviews"} -->
 <div class="wp-block-columns gk-reviews"><!-- wp:column {"className":"gk-review"} -->
@@ -28,7 +28,7 @@
 <p>★★★★★</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>The pricing, product quality and installation were all excellent. I would highly recommend Garage King for your next garage organization project.</p>
+<p>The pricing, product quality and installation were all excellent. I would highly recommend The Garage King for your next garage organization project.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"fontSize": "small", "className": "gk-review__who"} -->
 <p class="gk-review__who has-small-font-size">Britt D.</p>
@@ -52,7 +52,7 @@
 <p>★★★★★</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Highly recommend the Garage Kings. I wanted hanging storage in my garage. Justin was very thorough and detail-oriented, explaining everything he was thinking and listening to what I wanted. I couldn't be more pleased.</p>
+<p>Highly recommend The Garage King. I wanted hanging storage in my garage. Justin was very thorough and detail-oriented, explaining everything he was thinking and listening to what I wanted. I couldn't be more pleased.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"fontSize": "small", "className": "gk-review__who"} -->
 <p class="gk-review__who has-small-font-size">Terry B.</p>

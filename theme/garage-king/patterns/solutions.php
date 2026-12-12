@@ -13,23 +13,21 @@ $groups = array(
 		array( '05', 'Garage Floors', 'A finished floor that looks like a showroom.', '/garage-floor-coatings' ),
 		array( '06', 'Motorized Attic Lifts', 'Bring your storage down from the attic at the press of a button.', '/lifts' ),
 		array( '07', 'Motorized Attic Stairs', 'Safe, easy access to the attic, without a ladder.', '/attic-stairs' ),
-		array( '08', 'Garage Climate Control', 'Cool the garage down so you can actually use it.', '/garage-exhaust-fans' ),
 	),
-	'Garage Doors' => array(
-		array( '01', 'Garage Doors', 'Repair, replacement and new installation, from a team that already knows your garage.', '/garage-door-installation-repairs' ),
-		array( '02', 'Garage Screens', 'Open the door for fresh air and keep the bugs out.', '/garage-screens' ),
-	),
-	'Also offering' => array(
-		array( '01', 'Full Garage Renovation', 'General contractor services: one crew, one plan and one written price for the whole garage.', '/full-garage-renovation' ),
+	'Also Offering' => array(
+		array( '01', 'Garage Climate Control', 'Cool the garage down so you can actually use it.', '/garage-exhaust-fans' ),
+		array( '02', 'Garage Doors', 'Repair, replacement and new installation, from a team that already knows your garage.', '/garage-door-installation-repairs' ),
+		array( '03', 'Garage Screens', 'Open the door for fresh air and keep the bugs out.', '/garage-screens' ),
+		array( '04', 'Full Garage Renovation', 'General contractor services: one crew, one plan and one written price for the whole garage.', '/full-garage-renovation' ),
 	),
 );
 ?>
 <!-- wp:group {"align":"full","backgroundColor":"black","textColor":"white","className":"gk-section","layout":{"type":"constrained"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-group alignfull gk-section has-white-color has-black-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"className":"gk-eyebrow","textColor":"amber"} -->
-<p class="gk-eyebrow has-amber-color has-text-color">Our solutions</p>
+<p class="gk-eyebrow has-amber-color has-text-color">Our Solutions</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"textColor":"white"} -->
-<h2 class="wp-block-heading has-white-color has-text-color">Storage solution systems, built for the Texas heat</h2>
+<h2 class="wp-block-heading has-white-color has-text-color">Everything Your Garage Needs, From Storage to Garage Doors</h2>
 <!-- /wp:heading -->
 <?php foreach ( $groups as $group_title => $cards ) : ?>
 <!-- wp:heading {"level":3,"textColor":"amber"} -->
